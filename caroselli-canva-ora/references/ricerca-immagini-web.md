@@ -14,9 +14,9 @@ Gerarchia dei visual (vale per ogni slide):
 3. **Stock Canva scelto dall'utente** nell'editor: solo se l'utente lo preferisce o se per una slide il web non ha dato niente di adatto.
 4. **`generate-image` di Canva**: ultima risorsa (qualità bassa, consuma crediti).
 
-Unica foto di template ammessa: la folla della slide di chiusura (bonus p.6), regola fissa decisa dal team.
+Nessuna foto di template è ammessa, nemmeno nella slide di chiusura.
 
-Si cercano sul web anche gli **sfondi neutri** delle slide di approfondimento: texture e astratti scuri della famiglia visiva del carosello (es. *black crumpled paper texture*, *dark concrete texture*, *black and white blurred banknotes macro*, *dark fabric texture*). Per due slide neutre consecutive scegli immagini della stessa serie (stesso autore o stessa ricerca) o la stessa immagine con ritagli diversi.
+Si cercano sul web anche gli **sfondi neutri** delle slide di approfondimento: texture e astratti scuri della famiglia visiva del carosello (es. le famiglie usate nei caroselli pubblicati: **nero + oro** — *black gold texture*, *black concrete texture*, *gold brush strokes black*, *black folded paper* — oppure **gradiente con grana** — *grainy gradient dark amber teal*, *noise gradient texture* —; e ancora *black crumpled paper texture*, *dark concrete texture*, *black and white blurred banknotes macro*, *dark fabric texture*). Per due slide neutre consecutive scegli immagini della stessa serie (stesso autore o stessa ricerca) o la stessa immagine con ritagli diversi.
 
 ## 2. Banche immagini ammesse
 
@@ -72,7 +72,7 @@ Per la **copertina** scegli l'immagine più forte e più semplice: un soggetto, 
 
 ## 6. Cosa non fare
 
-- Non riusare foto dei template, dei caroselli di riferimento o delle copie di servizio (eccezione: folla della chiusura).
+- Non riusare foto dei template, dei caroselli di riferimento o delle copie di servizio .
 - Non scaricare le immagini in locale per poi ricaricarle su siti esterni.
 - Non usare foto di cui non conosci la licenza.
 - Non lasciare slide con la foto del template "in attesa": se non trovi niente, usa lo stock scelto dall'utente o l'AI, e dillo.
@@ -83,6 +83,6 @@ Per la **copertina** scegli l'immagine più forte e più semplice: un soggetto, 
 
 - [ ] Ogni slide con immagine ha una foto scelta sul suo concept (o dell'utente).
 - [ ] Solo banche ammesse; licenza verificata; fonte nelle note del relatore.
-- [ ] Nessuna foto di template residua (salvo la folla della chiusura).
+- [ ] Nessuna foto di template residua, chiusura compresa.
 - [ ] Testo leggibile su ogni slide (miniatura controllata).
 - [ ] Nessun logo, marchio, politico o persona riconoscibile in contesto ambiguo.

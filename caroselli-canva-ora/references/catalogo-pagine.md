@@ -191,7 +191,7 @@ Le note presentatore (notes) di p1 contengono il testo di 4 slide (comodo come e
 - Da cambiare: testo.
 
 ## bonus p6 - closing + CTA (id PB0s3bC2NlvQQDJg)
-- Verdetto: CLEAN. E' la chiusura canonica (claim giallo + CTA + LINK IN BIO) su foto di folla.
+- Verdetto: **non più usata come chiusura** (la CTA si fa sempre dal modello `DAHbZG4u9gU` p.2, vedi `chiusura-cta.md`). Resta utilizzabile come slide-sintesi con frase gialla grande, sostituendo la foto.
 - Sfondo: shape (non rect) con riempimento immagine `-LBsXHklRcqNH9mM0` 3286x1688 (left -1399) replaceable (folla/palazzetto, mediaId MAGknDn8pYw), bg pagina #2d312e; shape gradiente nero `-LBWq8NJYKlWH6TM4` ruotata -65 (velo scuro verso il basso).
 - Logo ORA! diverso e locked: `-LBhw3CZlnD4WFpB3` 271x83 @ (404,1332), mediaId MAHBaDDvgXk.
 - Testi:

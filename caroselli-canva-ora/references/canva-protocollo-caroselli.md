@@ -1,6 +1,6 @@
 # Protocollo Canva MCP per i caroselli
 
-Indice: 1. Regole generali · 2. Assemblare il carosello · 3. Leggere il design · 4. Transazione di modifica · 5. Testo · 6. Immagini · 7. Freccia di avanzamento · 8. Pulizia delle pagine · 9. Commit, anteprime, export · 10. Rete e ambienti cloud · 11. Errori frequenti · Checklist finale
+Indice: 1. Regole generali · 2. Assemblare il carosello · 3. Leggere il design · 4. Transazione di modifica · 5. Testo · 6. Immagini · 7. Nessuna freccia di avanzamento · 8. Pulizia delle pagine · 9. Commit, anteprime, export · 10. Rete e ambienti cloud · 11. Errori frequenti · Checklist finale
 
 Tutto ciò che segue è stato **verificato con una prova reale** sui brand template ORA! (26/11/2026), salvo dove è scritto "non verificato". Per i protocolli generali del team (transazioni, cartelle, scontorno) vale anche `riferimenti/03-ORA-e-Canva/ora-canva/references/canva-api-protocollo.md`.
 
@@ -34,7 +34,8 @@ Subito dopo, per ciascuno:
 4. Blocchi successivi: `merge-designs(type:"modify_existing_design", design_id:<carosello>, operations:[{type:"insert_pages", source:{…}}])` senza `after_page_number` = in coda.
    Per inserire all'inizio: `after_page_number: 0`. Prima di ogni `merge-designs` chiudi le transazioni aperte sul design.
 5. Se serve riordinare: `move_pages` (una chiamata) oppure `reorder_page` dentro la transazione (non verificato).
-6. `move-item-to-folder` del carosello in `FAHZ-Xyh_6Y`.
+6. **Ultimo blocco, sempre**: la slide CTA dal modello `DAHbZG4u9gU` pagina 2 (`insert_pages` con `design_id:"DAHbZG4u9gU"`, `page_numbers:[2]`), vedi `chiusura-cta.md`.
+7. `move-item-to-folder` del carosello in `FAHZ-Xyh_6Y`.
 
 `merge-designs` chiede conferma all'utente a ogni chiamata: l'approvazione del piano copre queste unioni, ma lo strumento può comunque mostrare la richiesta. Meno blocchi = meno richieste: a parità di resa scegli pagine dallo stesso template per slide consecutive.
 
@@ -120,25 +121,16 @@ Canva non riduce il testo: la casella cresce verso il basso, oltre gli elementi 
 - **Pagina senza cornice**: `insert_fill(page_id, …, left:0, top:0, width:1080, height:1440)` poi `layer_element(position:"back")`. `insert_fill` mette l'immagine davanti a tutto e non la ritaglia alla pagina: va sempre mandata dietro. Su pagine che hanno già una cornice usa `update_fill`, non `insert_fill`.
 - **Persone scontornate dei template** (`isMediaReplaceable:false`): non si sostituiscono → `delete_element`. Se serve una persona scontornata nuova: `remove-background` su una foto caricata a piena risoluzione, poi `insert_fill` e livelli; controlla capelli, spalle, mani.
 
-## 7. Freccia di avanzamento
+## 7. Nessuna freccia di avanzamento
 
-I template 3:4 non hanno la freccia: va disegnata su tutte le slide tranne l'ultima, in basso a destra, fuori dalla zona del logo (x 376–704).
-
-Posizione: `left 952, top 1331, 76×76`. **Verificata** nel carosello di prova del 26/11/2026: la variante a contorno funziona (cerchio vuoto). Bianca (#ffffff) su fondo scuro, nera (#000000) su fondo giallo/chiaro.
-
-Due forme, poi raggruppate:
-1. Cerchio (contorno): `insert_shape(page_id, left:952, top:1331, width:76, height:76, view_box_width:100, view_box_height:100, path:"M50 4 A46 46 0 1 1 49.99 4 Z", stroke_color:"#ffffff", stroke_weight:5)` senza `color`.
-2. Freccia: `insert_shape(page_id, left:952, top:1331, width:76, height:76, view_box_width:100, view_box_height:100, path:"M26 45 H56 V32 L76 50 L56 68 V55 H26 Z", color:"#ffffff")`.
-3. `group_elements` con i due `locator_id`, in una **chiamata successiva** (i `locator_id` delle forme si conoscono solo dalla risposta dell'inserimento).
-
-Su fondo giallo/chiaro usa le stesse forme in nero (#000000).
+Decisione del team (26/11/2026): **nessuna freccia di avanzamento** e nessun contatore sulle slide. Se una pagina ne contiene una (per esempio un carosello creato con una versione precedente della skill: gruppo di due forme bianche, cerchio + freccia, in basso a destra a left 952, top 1331, 76×76), eliminala con `delete_element` sul gruppo.
 
 ## 8. Pulizia delle pagine
 
 Ogni pagina presa da un template porta con sé elementi del vecchio tema. Per ogni pagina, prima di scrivere:
 - loghi di testate (TODAY, Il Sole 24 ORE…): tienili solo se la nuova slide cita la stessa testata; altrimenti `delete_element` (o sostituisci con il logo della testata giusta fornito dall'utente);
 - persone scontornate, punti interrogativi disegnati, etichette scritte a mano del vecchio tema: elimina o riscrivi;
-- immagini di sfondo dei template: **sempre** sostituite (§6), comprese le copie ritagliate della stessa foto in primo piano e gli sfondi astratti (sfocato blu/oro di bonus p.2–5, che è anche sfondo della pagina: sostituisci la cornice ruotata e copri lo sfondo pagina con la nuova immagine o con il rettangolo nero); unica eccezione la folla della chiusura;
+- immagini di sfondo dei template: **sempre** sostituite (§6), comprese le copie ritagliate della stessa foto in primo piano e gli sfondi astratti (sfocato blu/oro di bonus p.2–5, che è anche sfondo della pagina: sostituisci la cornice ruotata e copri lo sfondo pagina con la nuova immagine o con il rettangolo nero);
 - caselle di testo in più rispetto al piano: `delete_element`;
 - note del relatore: sostituite (§4).
 
@@ -177,6 +169,6 @@ Soluzioni: lavorare dall'app desktop / Claude Code sul computer dell'utente (ret
 - [ ] Caselle bicolore modificate con `find_and_replace_text`; giallo al posto giusto.
 - [ ] Nessuna foto, testata o persona residua dei template.
 - [ ] Note del relatore sostituite su ogni pagina.
-- [ ] Freccia su tutte le slide tranne l'ultima.
+- [ ] Nessuna freccia di avanzamento.
 - [ ] Miniature controllate pagina per pagina; anteprima mostrata e commit approvato.
 - [ ] Elenco dei design di servizio pronto per l'utente.

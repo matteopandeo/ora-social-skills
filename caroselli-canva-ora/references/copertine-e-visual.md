@@ -1,10 +1,10 @@
 # Copertine e visual: la parte creativa
 
-Indice: 1. Cosa insegnano le copertine migliori · 2. Regole della copertina · 3. Le 5 formule di copertina · 4. Come costruirle con i template · 5. Il concept visivo di ogni slide · 6. Dal concept alla foto (stock → AI) · 7. Esempio completo · Checklist finale
+Indice: 1. Cosa insegnano le copertine migliori · 2. Regole della copertina · 3. Le formule di copertina · 4. Come costruirle con i template · 5. Il concept visivo di ogni slide · 6. Dal concept alla foto (stock → AI) · 7. Esempio completo · Checklist finale
 
 La copertina decide se il carosello viene aperto. Il testo delle slide interne lo scrive l'utente; la **copertina e le immagini** sono il punto in cui la skill deve metterci creatività. Leggi questo file **prima** di scrivere il piano.
 
-Le copertine di riferimento sono in `references/copertine-migliori/` (le più importanti pubblicate su Instagram, scelte dal team). Guardale prima di proporre una copertina.
+Le copertine di riferimento sono in `references/copertine-migliori/`; caroselli completi pubblicati (copertina, slide interne, chiusura) in `references/caroselli-pubblicati/` (le più importanti pubblicate su Instagram, scelte dal team). Guardale prima di proporre una copertina.
 
 ---
 
@@ -36,7 +36,7 @@ Lezioni:
 - **Se la slide 1 dell'utente è lunga** (più di ~14 parole o un paragrafo), anche se è "approvata": proponi nel piano una copertina condensata **usando le sue parole** (titolo + frase chiave), e sposta il resto del testo, intatto, in una slide 2. È una **proposta creativa**: segnalala e lascia all'utente la scelta di tenerla o no.
 - **Sempre 2 proposte di copertina** nel piano, con formula, testo e concept visivo diversi; l'utente sceglie.
 
-## 3. Le 5 formule di copertina
+## 3. Le formule di copertina
 
 | Formula | Struttura | Quando usarla |
 |---|---|---|
@@ -45,6 +45,18 @@ Lezioni:
 | **C. Contrasto** | due metà: frase bianca + parola gialla / frase bianca + parola gialla | confronti, ingiustizie, prima/dopo, noi/loro (`03`) |
 | **D. Frase con parole gialle + parola enorme + etichette** | frase in maiuscolo con 2–4 parole gialle, poi 1–3 parole enormi bianche, poi etichette gialle con testo nero | proposte, richieste ("devono…", "serve…") (`04`) |
 | **E. Solo tipografia** | come A, su fondo scuro astratto | temi delicati o quando l'immagine distrarrebbe (`01`) |
+
+### Altre formule dai caroselli pubblicati (`caroselli-pubblicati/`)
+
+| Formula | Struttura | Esempio | Quando |
+|---|---|---|---|
+| **F. Notizia serif + sottotitolo** | titolo della notizia in serif bold bianco (~88 px, 3 righe, centrato) + sottotitolo sans 48 px con 2 parole in grassetto bianco; niente giallo | "Trump sanziona la Corte Penale Internazionale" / "L'ennesimo **attacco** al **diritto internazionale**" | commento a una notizia con un soggetto riconoscibile: **solo con foto fornita dall'utente**; può avere un elemento disegnato a mano (cerchio, freccia curva) che indica il soggetto |
+| **H. Tre livelli tipografici** | parola piccola (85 px) / tema (110 px) / verdetto giallo enorme (~200 px), righe quasi a contatto, centrato a metà pagina | "DDL / ANTISEMITISMO / **TROPPE AMBIGUITÀ**" | temi delicati, fondo scuro senza foto |
+| **I. Domanda** | domanda in maiuscolo con la parte chiave in giallo + seconda domanda più piccola | "PER QUANTO ANCORA SIAMO **DISPOSTI A TOLLERARE** TUTTO QUESTO?" | indignazione, cronaca |
+| **J. Contesto giallo + verdetto bianco** | frase di contesto in giallo minuscolo (più piccola) + verdetto bianco heavy maiuscolo | "Alle risorse devono accompagnarsi le riforme. / CHE OGGI MANCANO COMPLETAMENTE" | quando il verdetto è una negazione o una mancanza |
+| **G. Tesi lunga** | tesi tutta maiuscola su pagina piena con verdetto giallo in coda + ~35 parole di corpo | "GLI SCONTRI, LE AGGRESSIONI… SONO UN **CAMPANELLO D'ALLARME**." | **solo se l'utente la chiede**: è l'eccezione alla regola "≤ 14 parole" |
+
+Copertine **senza foto** sono ammesse anche per la cronaca forte, non solo per i temi delicati, purché lo sfondo sia di una famiglia brand (§5: nero + oro, gradiente con grana).
 
 ## 4. Come costruirle con i template
 
@@ -93,6 +105,9 @@ Ogni slide ha la sua immagine, pensata per **quella** slide. Metodo:
    - un'**immagine di enfasi** quando l'immagine rafforza il messaggio (concept, punti 1–3);
    - oppure uno **sfondo neutro** quando la slide è solo approfondimento e l'immagine distrarrebbe: texture o astratto scuro (carta, cemento, tessuto, macro sfocata di monete o documenti…) **della stessa famiglia**, cercato sul web come le altre foto. Mai gli sfondi dei template (lo sfocato blu/oro di bonus p.2–5 non si usa).
    - **Continuità**: se dopo una slide neutra ne viene un'altra di approfondimento, il suo sfondo si **abbina** al precedente: stessa serie di texture, stessa immagine con un ritaglio diverso, o un'immagine di enfasi con lo stesso trattamento. Il lettore che scorre deve percepire un unico carosello, non pagine prese da posti diversi.
+   - **Famiglie già usate dal team** (caroselli pubblicati): **nero + oro** (texture di cemento, diagonali, pennellate, carta piegata, strisce gialle solo negli angoli, mai sotto il testo), oppure **gradiente scuro ambra/verde-acqua con grana**, identico su tutte le slide. Si possono ricreare cercando texture simili sul web (`ricerca-immagini-web.md`). Variante: lo stesso fondo su tutte le slide, oppure 4–5 texture diverse della stessa palette.
+   - **Caroselli solo tipografici** (nessuna foto, solo fondi della famiglia) sono una scelta legittima per i caroselli lunghi di argomentazione: decidilo nel piano.
+   - **Barra gialla verticale** facoltativa: rettangolo #ffd957 di ~8 px di larghezza a x ≈ 56, alto quanto il blocco titolo+corpo (`insert_shape`), come nel carosello sul DDL antisemitismo.
    - Ritmo consigliato: enfasi nelle slide chiave (copertina, dato forte, conseguenza, chiusura), neutri abbinati nelle slide di testo denso.
 
 ## 6. Dal concept alla foto (stock → AI)
@@ -127,7 +142,7 @@ Primo carosello di prova (26/11/2026). La copertina costruita era un titolo con 
 | "Patrimonio non vuol dire liquidità" | liquidità | monete congelate nel ghiaccio (*coins frozen in ice*) |
 | "Spostamento di capitali, elusione…" | spostamento | valigetta di contanti su un nastro aeroportuale (*briefcase cash airport conveyor*) |
 | "L'ennesimo buco nell'acqua" | buco nell'acqua | sasso che affonda in acqua scura (*stone splash dark water*) |
-| Chiusura | — | foto della folla del template (regola fissa) |
+| Chiusura CTA (`DAHbZG4u9gU` p.2) | — | carta nera stropicciata della stessa serie delle slide neutre |
 
 ---
 

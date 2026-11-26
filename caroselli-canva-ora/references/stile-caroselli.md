@@ -10,7 +10,7 @@ Le regole vengono dall'analisi dei 4 brand template di riferimento e degli 8 car
 
 - **Formato unico: 3:4, 1080×1440.** È lo standard attuale della griglia verticale di Instagram. Non mescolare mai pagine di formati diversi nello stesso carosello e non usare il 4:5 (1080×1350) se l'utente non lo chiede espressamente.
 - **Logo ((ORA!))**: in basso al centro su **tutte** le pagine, già presente nei template (circa left 376, top 1319, 328×100). Non si sposta, non si ridimensiona, non si copre: nessun testo sotto y ≈ 1300.
-- **Freccia di avanzamento**: cerchio con freccia → in basso a destra su **tutte le slide tranne l'ultima**. Bianca su fondo scuro, nera su fondo giallo/chiaro. Nessun contatore ("03/07") e nessuna scritta "scorri". Come disegnarla: `canva-protocollo-caroselli.md` §7.
+- **Nessuna freccia di avanzamento** e nessun contatore di pagina ("03/07") né scritta "scorri": nei caroselli pubblicati non ci sono.
 - **Margini**: testo tra x 108 e x 972 (casella standard 864 px), niente testo entro 108 px dal bordo superiore.
 - **Sfondi**: foto a tutta pagina con sfumatura scura sopra (nera o blu #193267) che garantisce il contrasto del testo bianco. Le sfumature dei template restano dove sono: si cambia la foto sotto, non le sfumature.
 
@@ -25,7 +25,9 @@ Il carosello ORA! tipico (esplicativo, commento a una notizia, proposta) segue q
 3. **2–4 slide di problema / dati / spiegazione**: un'idea per slide.
 4. **Confronto** (facoltativo): due categorie, prima/dopo, noi/loro, dato italiano vs media UE.
 5. **Proposta** ("LA PROPOSTA DI ORA!", "Cosa deve fare l'Italia?"): cosa chiediamo.
-6. **Chiusura**: frase-sintesi in giallo + CTA + LINK IN BIO.
+6. **Chiusura CTA**: sempre, dal modello `DAHbZG4u9gU` p.2 (`chiusura-cta.md`).
+
+**Ritmo** (dai caroselli pubblicati): non impaginare tutte le slide uguali. Alterna la posizione del blocco di testo (alto / centro / basso), l'ordine (titolo sopra o sotto il corpo) e la posizione del giallo; dopo 3–4 slide dense inserisci una slide **leggera** (solo titolo o una frase grande). Verso la fine il peso grafico può diminuire.
 
 Lunghezza: segui il contenuto, indicativamente **6–12 slide**, **massimo 16**. Mai slide riempitive.
 
@@ -39,7 +41,7 @@ Lunghezza: segui il contenuto, indicativamente **6–12 slide**, **massimo 16**.
 | Dati | titolo + 2–3 numeri in giallo grassetto + riga Fonte | 25–70 |
 | Confronto | titolo + due card affiancate/impilate con etichetta | 40–90 |
 | Proposta | etichetta "LA PROPOSTA DI ORA!" + titolo + 2–4 punti | 50–110 |
-| Chiusura + CTA | frase-sintesi gialla in maiuscolo + CTA + LINK IN BIO | 14–40 |
+| Chiusura CTA | commento (≤ 75 car.) + slogan (≤ 35 car.) + CTA fissa | 15–30 |
 
 La pagina di template giusta per ogni funzione è nel `catalogo-pagine.md`.
 
@@ -47,7 +49,7 @@ La pagina di template giusta per ogni funzione è nel `catalogo-pagine.md`.
 
 Misurata sui template 1080×1440 (corpo 56 px, interlinea 1.15, casella larga 864 px ≈ 30–32 caratteri per riga):
 
-- **Corpo**: massimo **~430 caratteri** per slide (≈ 13 righe) se la slide ha solo testo; **~190–290** se c'è anche un titolo o un elenco.
+- **Corpo**: a 56 px massimo **~430 caratteri** per slide (≈ 13 righe) se la slide ha solo testo; **~190–290** se c'è anche un titolo o un elenco. I caroselli pubblicati arrivano a **~560 caratteri** con corpo a 46–52 px: è il limite massimo, da usare solo se il testo approvato lo richiede (`format_text` sul corpo, mai sotto 44 px).
 - **Titolo** heavy maiuscolo 74–85 px: massimo **~70 caratteri** (4 righe).
 - **Titolo notizia** (serif) 75 px: massimo **~60–65 caratteri** (3 righe).
 - **Etichetta su box nero / tag giallo**: 1 riga, **≤ 30 caratteri**.
@@ -91,7 +93,8 @@ Comportamento predefinito: **il testo dell'utente resta intatto**. Sono ammessi 
 ## 8. Evidenziazione in giallo
 
 - **1–2 parole o frasi brevi per paragrafo/slide** in giallo #ffd957 grassetto: il concetto chiave, il numero, la parola che regge l'argomento. Mai frasi intere, mai più di 2 per paragrafo.
-- Nei titoli: una parola gialla (es. "COSA DEVE FARE L'**ITALIA**?").
+- **Nei titoli** (schema dominante nei caroselli pubblicati): titolo su due righe, **prima riga bianca = l'oggetto**, **seconda riga gialla = il giudizio** (3–7 parole). Es.: "L'ANTISEMITISMO / **VA COMBATTUTO**", "IL RISCHIO È / **L'AUTOCENSURA**". Va bene anche una sola parola gialla ("COSA DEVE FARE L'**ITALIA**?") quando il titolo è breve.
+- **Nel corpo**: 1–2 tratti di **3–9 parole** in giallo grassetto per slide (non parole isolate a caso); una slide ogni tanto può non averne.
 - Vincolo tecnico: il giallo su una **parte** di casella si ottiene solo su caselle che hanno già un tratto giallo, sostituendo i pezzi con `find_and_replace_text` (vedi `canva-protocollo-caroselli.md` §5). Una casella **intera** si può invece colorare di giallo con `format_text` (verdetti di copertina, titoli brevi). Per questo il piano sceglie pagine con caselle bicolore quando serve l'evidenziazione nel corpo.
 
 ## 9. Dati e fonti
@@ -111,12 +114,7 @@ Le regole della copertina, le 5 formule tratte dalle copertine migliori e come c
 
 ## 11. Chiusura e CTA
 
-Ultima slide, sempre:
-- Frase-sintesi in **giallo maiuscolo** (es. "I GIOVANI NON RESTANO PER 200 EURO IN PIÙ. RESTANO DOVE VEDONO UN FUTURO.").
-- **CTA standard** (predefinita): **"Iscriviti e partecipa"** (giallo grassetto) + "per approfondire e sostenere le nostre proposte." + pillola **LINK IN BIO**.
-- CTA adattata solo se il tema chiede un'azione specifica (firma una petizione, vieni all'evento, leggi il programma: "Leggi il programma completo sul sito https://ora-italia.it/…"). Nel piano indica sempre se usi la standard o una variante, e perché.
-- Nessuna freccia di avanzamento sull'ultima slide.
-- **Foto della chiusura: regola fissa.** Sulla slide di chiusura (bonus p.6) la foto della folla del template **resta**: è una foto generica di partecipazione, adatta alla CTA di iscrizione. È l'unica foto di template che si riusa.
+Regole complete in **`chiusura-cta.md`**. In sintesi: ultima slide **sempre** dal modello `DAHbZG4u9gU` pagina 2, anche se l'utente non l'ha scritta; cambiano solo commento, slogan e foto (della famiglia visiva); restano fissi "**Iscriviti e partecipa**" (giallo) + "per approfondire e sostenere le nostre proposte." + pillola **LINK IN BIO** a solo bordo + logo.
 
 ## 12. Visual
 
@@ -128,7 +126,7 @@ Metodo completo (concept per slide, ricerche stock IT/EN, prompt AI di riserva) 
 
 Regole:
 - **Ogni slide ha un'immagine pensata per il suo contenuto** (metafora, oggetto concreto, gioco di parole letterale, scena divisa per i confronti). Mai foto generiche "a tema" se esiste un'idea migliore.
-- **Mai riciclare le foto dei template o dei caroselli di riferimento**: erano legate ai loro argomenti. Unica eccezione fissa: la foto della folla nella chiusura (§11).
+- **Mai riciclare le foto dei template o dei caroselli di riferimento**: erano legate ai loro argomenti.
 - **Una sola famiglia visiva** per carosello; le slide di solo approfondimento possono avere uno **sfondo neutro** (texture/astratto scuro trovato sul web, della stessa famiglia), abbinato a quello delle slide vicine. Mai gli sfondi dei template, nemmeno quelli astratti (`copertine-e-visual.md` §5).
 - Attenzione alle foto "a strati": alcune pagine (OGM p.1, p.2, ddl p.2) usano la stessa foto ritagliata in 2–3 cornici sovrapposte. Si sostituiscono **tutte** con la stessa immagine, si eliminano le cornici in primo piano, oppure (ddl p.2) si usano per un'immagine divisa. Gli elementi non sostituibili (`isMediaReplaceable:false`, es. il germoglio di OGM p.1) si eliminano se non sono coerenti con il tema.
 - Mai persone reali riconoscibili generate con AI; mai loghi di altri partiti; mai dedurre chi è una persona da una foto.
@@ -139,11 +137,11 @@ Regole:
 ## Checklist finale (prima del commit)
 
 - [ ] Tutte le pagine 1080×1440, logo in basso al centro, scoperto.
-- [ ] Freccia su tutte le slide tranne l'ultima; nessun contatore.
+- [ ] Nessuna freccia di avanzamento né contatore.
 - [ ] Nessun testo uscito dalla casella o sovrapposto ad altri elementi (controllato sulle miniature).
 - [ ] Testo dell'utente intatto salvo le modifiche segnalate nel piano.
 - [ ] 1–2 evidenziazioni gialle per slide, non di più.
 - [ ] Ogni numero ha la riga "Fonte:".
 - [ ] Maiuscole accentate e apostrofi corretti; niente emoji.
 - [ ] Nessuna foto o elemento residuo dei template (testate, persone scontornate, etichette scritte a mano di altri temi).
-- [ ] Ultima slide: sintesi gialla + CTA + LINK IN BIO.
+- [ ] Ultima slide: CTA dal modello `DAHbZG4u9gU` p.2 (commento + slogan + CTA fissa + LINK IN BIO).
