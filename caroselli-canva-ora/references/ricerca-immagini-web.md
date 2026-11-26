@@ -16,6 +16,8 @@ Gerarchia dei visual (vale per ogni slide):
 
 Unica foto di template ammessa: la folla della slide di chiusura (bonus p.6), regola fissa decisa dal team.
 
+Si cercano sul web anche gli **sfondi neutri** delle slide di approfondimento: texture e astratti scuri della famiglia visiva del carosello (es. *black crumpled paper texture*, *dark concrete texture*, *black and white blurred banknotes macro*, *dark fabric texture*). Per due slide neutre consecutive scegli immagini della stessa serie (stesso autore o stessa ricerca) o la stessa immagine con ritagli diversi.
+
 ## 2. Banche immagini ammesse
 
 | Banca | Per cosa | Licenza | URL diretto dell'immagine |

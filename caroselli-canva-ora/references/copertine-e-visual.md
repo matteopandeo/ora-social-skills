@@ -89,7 +89,11 @@ Ogni slide ha la sua immagine, pensata per **quella** slide. Metodo:
    - **persona generica espressiva** (preoccupata, soddisfatta, in fila) per i temi sociali.
 3. **Controlla la composizione**: zona scura o vuota dove andrà il testo; soggetto fuori dalle caselle di testo e dal logo.
 4. **Coerenza**: stessa famiglia fotografica in tutto il carosello (realistica, editoriale, toni caldi/scuri). La copertina ha l'immagine più forte.
-5. **Sfondi neutri** (bokeh scuro di bonus p.2–5, fondo nero astratto): solo per scelta esplicita, cioè temi delicati o una slide di puro testo che deve respirare, mai per default. Nel piano scrivi il perché.
+5. **Famiglia visiva e sfondi neutri.** Tutto il carosello ha **una sola famiglia visiva**, decisa dalla copertina: tono (scuro/caldo/freddo), colore (bianco e nero, desaturato, una tinta dominante), trattamento (fotografia realistica, macro, texture). Ogni slide di dettaglio ha:
+   - un'**immagine di enfasi** quando l'immagine rafforza il messaggio (concept, punti 1–3);
+   - oppure uno **sfondo neutro** quando la slide è solo approfondimento e l'immagine distrarrebbe: texture o astratto scuro (carta, cemento, tessuto, macro sfocata di monete o documenti…) **della stessa famiglia**, cercato sul web come le altre foto. Mai gli sfondi dei template (lo sfocato blu/oro di bonus p.2–5 non si usa).
+   - **Continuità**: se dopo una slide neutra ne viene un'altra di approfondimento, il suo sfondo si **abbina** al precedente: stessa serie di texture, stessa immagine con un ritaglio diverso, o un'immagine di enfasi con lo stesso trattamento. Il lettore che scorre deve percepire un unico carosello, non pagine prese da posti diversi.
+   - Ritmo consigliato: enfasi nelle slide chiave (copertina, dato forte, conseguenza, chiusura), neutri abbinati nelle slide di testo denso.
 
 ## 6. Dal concept alla foto (stock → AI)
 
@@ -133,5 +137,5 @@ Primo carosello di prova (26/11/2026). La copertina costruita era un titolo con 
 - [ ] Copertina con ≤ 14 parole, TEMA bianco + VERDETTO giallo, nessun paragrafo.
 - [ ] Ogni slide con immagine ha concept + 2–3 ricerche stock (IT/EN) + prompt AI di riserva.
 - [ ] Nessuna foto generica "a tema" (calcolatrice, Parlamento, monete) se esiste una metafora migliore.
-- [ ] Sfondi neutri solo con un motivo scritto.
+- [ ] Famiglia visiva dichiarata; sfondi neutri cercati nella stessa famiglia e abbinati tra slide consecutive; nessuno sfondo dei template.
 - [ ] Temi delicati: solo tipografia, niente ironia visiva.

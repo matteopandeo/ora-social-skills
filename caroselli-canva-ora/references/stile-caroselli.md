@@ -129,7 +129,7 @@ Metodo completo (concept per slide, ricerche stock IT/EN, prompt AI di riserva) 
 Regole:
 - **Ogni slide ha un'immagine pensata per il suo contenuto** (metafora, oggetto concreto, gioco di parole letterale, scena divisa per i confronti). Mai foto generiche "a tema" se esiste un'idea migliore.
 - **Mai riciclare le foto dei template o dei caroselli di riferimento**: erano legate ai loro argomenti. Unica eccezione fissa: la foto della folla nella chiusura (§11).
-- **Sfondi neutri** (bokeh scuro di bonus p.2–5, fondo nero astratto) solo per scelta motivata: temi delicati o slide di puro testo che deve respirare.
+- **Una sola famiglia visiva** per carosello; le slide di solo approfondimento possono avere uno **sfondo neutro** (texture/astratto scuro trovato sul web, della stessa famiglia), abbinato a quello delle slide vicine. Mai gli sfondi dei template, nemmeno quelli astratti (`copertine-e-visual.md` §5).
 - Attenzione alle foto "a strati": alcune pagine (OGM p.1, p.2, ddl p.2) usano la stessa foto ritagliata in 2–3 cornici sovrapposte. Si sostituiscono **tutte** con la stessa immagine, si eliminano le cornici in primo piano, oppure (ddl p.2) si usano per un'immagine divisa. Gli elementi non sostituibili (`isMediaReplaceable:false`, es. il germoglio di OGM p.1) si eliminano se non sono coerenti con il tema.
 - Mai persone reali riconoscibili generate con AI; mai loghi di altri partiti; mai dedurre chi è una persona da una foto.
 - Foto scure o scurite: il testo bianco deve restare leggibile; il soggetto non finisce sotto il testo né sotto il logo.

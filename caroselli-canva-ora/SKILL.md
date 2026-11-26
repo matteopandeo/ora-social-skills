@@ -69,7 +69,8 @@ Le immagini le cerchi tu dopo l'approvazione del piano (`ricerca-immagini-web.md
 Regole del piano:
 - **Pagina template**: scelta dal catalogo per funzione **e** per capienza. Il testo deve stare nella capienza della casella; se non ci sta, dividi su due slide. Copertine: pagina indicata dalla formula in `copertine-e-visual.md` §4 (ddl p.2, bonus p.1, OGM p.6, OGM p.2, OGM p.1). Slide interne, scelte di partenza: contesto OGM p.2, spiegazione OGM p.3/p.5, elenco bonus p.2, dati bonus p.3, confronto OGM p.4, proposta OGM p.6, chiusura bonus p.6. Mai ddl p.3 e OGM p.10 (incomplete).
 - **Giallo**: 1–2 parole per slide in caselle che hanno già tratti gialli; oppure un'intera casella gialla con `format_text` (va bene per un verdetto o un titolo breve, non per il corpo).
-- **Concept visivo** per ogni slide: "foto utente <nome>", oppure concept + ricerca in inglese. "Sfondo neutro" solo con un motivo scritto (tema delicato, slide di puro testo che deve respirare). Mai foto generiche "a tema" se esiste una metafora migliore.
+- **Famiglia visiva** (una riga sopra la tabella): tono, colore e trattamento comuni a tutto il carosello, decisi a partire dalla copertina (es. "foto scure quasi in bianco e nero, soggetti singoli, luce dura").
+- **Concept visivo** per ogni slide: "foto utente <nome>", oppure **immagine di enfasi** (concept + ricerca in inglese), oppure **sfondo neutro della famiglia** (texture o astratto scuro, + ricerca) per le slide di solo approfondimento. Due slide neutre consecutive usano sfondi abbinati (stessa serie o stessa immagine con ritagli diversi). Mai foto generiche "a tema" se esiste una metafora migliore.
 - **Note**: ogni intervento sul testo dell'utente (refuso corretto, testo scritto da te, accorciamento minimo con originale → nuova versione, slide divisa in due), ogni dato senza fonte (chiedila), ogni scelta di CTA diversa dalla standard.
 - Sotto la tabella: numero di slide, template usati, e le domande aperte (solo quelle che bloccano).
 
@@ -89,7 +90,7 @@ Segui `references/canva-protocollo-caroselli.md`:
    - freccia di avanzamento (tutte le slide tranne l'ultima);
    - note del relatore sostituite con il testo completo della slide e la fonte.
    Dopo ogni chiamata **guarda la miniatura**: testo uscito dalla casella, sovrapposizioni, logo coperto, foto sbagliata. Correggi prima di passare alla pagina successiva.
-5. **Nessuna foto di template resta nel carosello** (persone, luoghi, oggetti del vecchio tema, sfondi dei template), salvo la folla della chiusura. Gli sfondi astratti neutri (bokeh scuro di bonus p.2–5) restano solo dove il piano approvato li ha scelti come "sfondo neutro".
+5. **Nessuna immagine di template resta nel carosello**: né foto con soggetto né sfondi astratti (lo sfocato blu/oro di bonus p.2–5 compreso), salvo la folla della chiusura. Ogni sfondo viene dalla famiglia visiva del carosello (`copertine-e-visual.md` §5).
 6. **Copertina**: costruiscila secondo la formula scelta (`copertine-e-visual.md` §4): elimina quello che non serve, ingrandisci e colora le caselle di TEMA e VERDETTO, interlinea stretta, blocco di testo dove l'immagine sarà scura. Controlla la miniatura con particolare cura: è la slide che conta di più.
 7. **Anteprima e salvataggio**: mostra le miniature di tutte le pagine (o descrivile una per una se non puoi mostrarle), poi `edit-design` `finalize:"commit"`. Non dire "salvato" prima del commit riuscito.
 
@@ -161,7 +162,7 @@ Mai:
 
 - [ ] Piano approvato; carosello 1080×1440 nella cartella giusta, con il titolo convenzionale.
 - [ ] Copertina secondo la formula approvata: TEMA bianco + VERDETTO giallo enorme, ≤ 14 parole, nessun paragrafo, testo su zona scura.
-- [ ] Ogni slide con la sua immagine sul concept (utente o web, fonte nelle note) o sfondo neutro motivato; nessuna foto di template salvo la folla della chiusura.
+- [ ] Tutte le slide nella stessa famiglia visiva: immagine di enfasi sul concept oppure sfondo neutro della famiglia (utente o web, fonte nelle note); slide consecutive abbinate; nessuna immagine di template salvo la folla della chiusura.
 - [ ] Testo dell'utente intatto salvo gli interventi segnalati nel piano.
 - [ ] Ogni casella entro la sua capienza; nessuna sovrapposizione; logo scoperto.
 - [ ] 1–2 parole gialle per slide; maiuscole accentate corrette; niente emoji.
