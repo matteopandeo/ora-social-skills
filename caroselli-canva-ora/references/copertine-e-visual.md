@@ -98,7 +98,7 @@ Nel piano, per ogni slide con immagine, scrivi:
 - **Stock**: 2–3 ricerche per l'editor Canva, ciascuna in italiano **e** in inglese (lo stock Canva risponde meglio in inglese), concrete e visive: *forbici banconota / scissors cutting euro banknote*.
 - **Prompt AI di riserva** (in inglese) se lo stock non ha niente di buono: soggetto + composizione + luce + "editorial photography, dark moody, space for text at top, no text, no logos, no real people".
 
-Gerarchia invariata: foto dell'utente → stock scelto dall'utente → `generate-image` (ultima risorsa). Se l'utente fornisce foto, adatta il concept alle sue foto.
+Gerarchia: foto dell'utente → **ricerca sul web fatta da te** (`ricerca-immagini-web.md`, livello predefinito) → stock Canva scelto dall'utente → `generate-image` (ultima risorsa). Se l'utente fornisce foto, adatta il concept alle sue foto. Nel piano basta il concept con la ricerca in inglese; le ricerche in italiano per lo stock Canva servono solo se l'utente vuole scegliere lui.
 
 ## 7. Esempio completo: "Patrimoniali ambiziose?"
 

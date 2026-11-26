@@ -122,8 +122,9 @@ Ultima slide, sempre:
 
 Metodo completo (concept per slide, ricerche stock IT/EN, prompt AI di riserva) in **`copertine-e-visual.md`** §5–6. Gerarchia obbligatoria:
 1. **Immagini fornite dall'utente** al lancio della skill.
-2. **Stock Canva scelto dall'utente**: per ogni slide proponi un concept e 2–3 ricerche (italiano e inglese); l'utente sceglie nell'editor; tu posizioni e ritagli.
-3. **`generate-image` di Canva**: solo ultima risorsa, perché la qualità è bassa. Nessuna dicitura AI sulle slide.
+2. **Ricerca sul web** in banche di qualità con licenza libera (`ricerca-immagini-web.md`): livello predefinito se l'utente non dà immagini; la fai tu.
+3. **Stock Canva scelto dall'utente**, se lo preferisce o se il web non dà niente; tu posizioni e ritagli.
+4. **`generate-image` di Canva**: solo ultima risorsa, perché la qualità è bassa. Nessuna dicitura AI sulle slide.
 
 Regole:
 - **Ogni slide ha un'immagine pensata per il suo contenuto** (metafora, oggetto concreto, gioco di parole letterale, scena divisa per i confronti). Mai foto generiche "a tema" se esiste un'idea migliore.

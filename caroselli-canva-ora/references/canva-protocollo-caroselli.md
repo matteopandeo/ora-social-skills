@@ -108,6 +108,7 @@ Canva non riduce il testo: la casella cresce verso il basso, oltre gli elementi 
 ### 6.1 Procurarsi l'asset
 - **URL pubblico**: `upload-asset-from-url(url, name)` → sincrono, `asset.id` (MA…) e `metadata.width/height`.
 - **File sul computer**: `create-upload-url` → URL monouso (scade in ~30 min, uno per file e per tentativo) → `python3 <skill>/scripts/canva_file.py carica FILE --url "<uploadUrl>"` → ID MA… nella risposta. Mai caricare i file su siti esterni per ottenere un link pubblico.
+- **Immagine trovata sul web** (Unsplash, Pexels, Wikimedia Commons, Commissione europea): URL diretto dell'immagine → `upload-asset-from-url`. Come cercare e scegliere: `ricerca-immagini-web.md`.
 - **Immagine in chat** senza file né URL: chiedi all'utente il percorso del file o un link.
 - **Stock Canva**: non c'è ricerca via API. L'utente trascina la foto scelta **sulla slide** nell'editor (meglio: sopra la cornice dello sfondo, così Canva la mette già dentro). Poi rileggi la pagina: se la foto è finita nella cornice, sistemi solo il ritaglio; se è un elemento nuovo, prendi il suo `mediaId`, fai `update_fill` sulla cornice di sfondo e `delete_element` sull'elemento aggiunto.
 - **AI** (ultima risorsa): `generate-image(prompt, aspectRatio)` → `jobId` → `get-generate-image-job` finché SUCCESS → `media_id`. Consuma crediti AI. Rapporto più vicino al 3:4 disponibile; prompt in inglese, stile editoriale fotografico, nessuna persona reale riconoscibile, nessun logo di partito, nessun testo nell'immagine.
