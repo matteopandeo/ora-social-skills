@@ -13,7 +13,7 @@ Tutto ciò che segue è stato **verificato con una prova reale** sui brand templ
 - **Non dichiarare mai salvato** qualcosa prima che il commit sia andato a buon fine.
 - I design non si cancellano via API: i design di servizio (copie intermedie, prove) si segnalano all'utente per il cestino.
 - Gli ID di pagine ed elementi **cambiano a ogni copia/unione**: dopo ogni `merge-designs` rileggi il design. Riconosci gli elementi per tipo, testo e posizione, mai per ID ricordato.
-- **Non usare `add_text` per titoli o corpo**: crea testo nel font predefinito (il font non si può scegliere via API). Il testo si scrive sempre dentro caselle già formattate dei template.
+- **Non usare `add_text` per titoli o corpo** (unica eccezione: la riga "Fonte:", vedi `stile-caroselli.md` §9): crea testo nel font predefinito (il font non si può scegliere via API). Il testo si scrive sempre dentro caselle già formattate dei template.
 - `autofill-design` non serve: i template carosello non hanno campi autofill (`get-brand-template-dataset` → `{}`).
 
 ## 2. Assemblare il carosello

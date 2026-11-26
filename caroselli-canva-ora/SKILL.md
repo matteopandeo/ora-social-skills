@@ -117,6 +117,8 @@ Salta questo passo se tutte le slide con foto hanno un'immagine dell'utente.
 - Freccia di avanzamento in basso a destra su tutte le slide tranne l'ultima; nessun contatore di pagina.
 - Ultima slide: sintesi gialla + **CTA standard** "Iscriviti e partecipa / per approfondire e sostenere le nostre proposte." + LINK IN BIO, adattata solo se il tema chiede un'azione specifica.
 - Nessuna dicitura AI sulle slide.
+- Chiusura su bonus p.6: la foto della folla del template resta sempre (regola fissa).
+- Riga "Fonte:": unica eccezione in cui si usa `add_text` (28 px, bianco, sopra il logo), perché i template non hanno una casella per la fonte.
 
 ## 6. Visual: gerarchia
 
