@@ -10,7 +10,7 @@ Le regole vengono dall'analisi dei 4 brand template di riferimento e degli 8 car
 
 - **Formato unico: 3:4, 1080×1440.** È lo standard attuale della griglia verticale di Instagram. Non mescolare mai pagine di formati diversi nello stesso carosello e non usare il 4:5 (1080×1350) se l'utente non lo chiede espressamente.
 - **Logo ((ORA!))**: in basso al centro su **tutte** le pagine, già presente nei template (circa left 376, top 1319, 328×100). Non si sposta, non si ridimensiona, non si copre: nessun testo sotto y ≈ 1300.
-- **Freccia di avanzamento**: cerchio con freccia → in basso a destra su **tutte le slide tranne l'ultima**. Bianca su fondo scuro, nera su fondo giallo/chiaro. Nessun contatore ("03/07") e nessuna scritta "scorri". Come disegnarla: `canva-protocollo-caroselli.md` §7.
+- **Nessuna freccia di avanzamento** e nessun contatore di pagina ("03/07") né scritta "scorri": nei caroselli pubblicati non ci sono.
 - **Margini**: testo tra x 108 e x 972 (casella standard 864 px), niente testo entro 108 px dal bordo superiore.
 - **Sfondi**: foto a tutta pagina con sfumatura scura sopra (nera o blu #193267) che garantisce il contrasto del testo bianco. Le sfumature dei template restano dove sono: si cambia la foto sotto, non le sfumature.
 
@@ -114,7 +114,7 @@ Le regole della copertina, le 5 formule tratte dalle copertine migliori e come c
 
 ## 11. Chiusura e CTA
 
-Regole complete in **`chiusura-cta.md`**. In sintesi: ultima slide **sempre** dal modello `DAHbZG4u9gU` pagina 2, anche se l'utente non l'ha scritta; cambiano solo commento, slogan e foto (della famiglia visiva); restano fissi "**Iscriviti e partecipa**" (giallo) + "per approfondire e sostenere le nostre proposte." + pillola **LINK IN BIO** a solo bordo + logo. Nessuna freccia sull'ultima slide.
+Regole complete in **`chiusura-cta.md`**. In sintesi: ultima slide **sempre** dal modello `DAHbZG4u9gU` pagina 2, anche se l'utente non l'ha scritta; cambiano solo commento, slogan e foto (della famiglia visiva); restano fissi "**Iscriviti e partecipa**" (giallo) + "per approfondire e sostenere le nostre proposte." + pillola **LINK IN BIO** a solo bordo + logo.
 
 ## 12. Visual
 
@@ -137,7 +137,7 @@ Regole:
 ## Checklist finale (prima del commit)
 
 - [ ] Tutte le pagine 1080×1440, logo in basso al centro, scoperto.
-- [ ] Freccia su tutte le slide tranne l'ultima; nessun contatore.
+- [ ] Nessuna freccia di avanzamento né contatore.
 - [ ] Nessun testo uscito dalla casella o sovrapposto ad altri elementi (controllato sulle miniature).
 - [ ] Testo dell'utente intatto salvo le modifiche segnalate nel piano.
 - [ ] 1–2 evidenziazioni gialle per slide, non di più.

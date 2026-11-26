@@ -38,7 +38,7 @@ Il blocco CTA è allineato a sinistra a x 108, tra y ≈ 995 e 1277, come in tut
 - **Cambiano**: il commento, lo slogan, la foto di sfondo.
 - **Restano identici**: "Iscriviti e partecipa", "per approfondire e sostenere le nostre proposte.", pillola LINK IN BIO (solo bordo, mai piena), logo, sfumature.
 - Una CTA diversa (petizione, evento, programma sul sito) solo se l'utente la chiede espressamente: in quel caso cambia solo il testo dei due elementi CTA, il layout resta.
-- Nessuna freccia di avanzamento su questa slide.
+- Anche per i **temi delicati** la CTA si mette sempre: è l'utente a toglierla su Canva se ritiene il tema delicato. Nella consegna ricordaglielo in una riga quando il tema lo è.
 
 ## 4. Come scrivere commento e slogan
 
@@ -70,5 +70,4 @@ Il blocco CTA è allineato a sinistra a x 108, tra y ≈ 995 e 1277, come in tut
 - [ ] Ultima slide = pagina 2 di `DAHbZG4u9gU`, presente anche se l'utente non l'ha scritta.
 - [ ] Commento ≤ 3 righe, slogan ≤ 2 righe; testo fisso CTA, pillola e logo intatti.
 - [ ] Sfondo della famiglia visiva, scuro dietro il testo; niente folla dei template né segnaposto.
-- [ ] Nessuna freccia di avanzamento sulla CTA.
 - [ ] Se lo slogan è rimasto tutto bianco, l'utente sa che le parole gialle vanno colorate a mano.

@@ -123,16 +123,7 @@ Canva non riduce il testo: la casella cresce verso il basso, oltre gli elementi 
 
 ## 7. Nessuna freccia di avanzamento
 
-I template 3:4 non hanno la freccia: va disegnata su tutte le slide tranne l'ultima, in basso a destra, fuori dalla zona del logo (x 376–704).
-
-Posizione: `left 952, top 1331, 76×76`. **Verificata** nel carosello di prova del 26/11/2026: la variante a contorno funziona (cerchio vuoto). Bianca (#ffffff) su fondo scuro, nera (#000000) su fondo giallo/chiaro.
-
-Due forme, poi raggruppate:
-1. Cerchio (contorno): `insert_shape(page_id, left:952, top:1331, width:76, height:76, view_box_width:100, view_box_height:100, path:"M50 4 A46 46 0 1 1 49.99 4 Z", stroke_color:"#ffffff", stroke_weight:5)` senza `color`.
-2. Freccia: `insert_shape(page_id, left:952, top:1331, width:76, height:76, view_box_width:100, view_box_height:100, path:"M26 45 H56 V32 L76 50 L56 68 V55 H26 Z", color:"#ffffff")`.
-3. `group_elements` con i due `locator_id`, in una **chiamata successiva** (i `locator_id` delle forme si conoscono solo dalla risposta dell'inserimento).
-
-Su fondo giallo/chiaro usa le stesse forme in nero (#000000).
+Decisione del team (26/11/2026): **nessuna freccia di avanzamento** e nessun contatore sulle slide. Se una pagina ne contiene una (per esempio un carosello creato con una versione precedente della skill: gruppo di due forme bianche, cerchio + freccia, in basso a destra a left 952, top 1331, 76×76), eliminala con `delete_element` sul gruppo.
 
 ## 8. Pulizia delle pagine
 
@@ -178,6 +169,6 @@ Soluzioni: lavorare dall'app desktop / Claude Code sul computer dell'utente (ret
 - [ ] Caselle bicolore modificate con `find_and_replace_text`; giallo al posto giusto.
 - [ ] Nessuna foto, testata o persona residua dei template.
 - [ ] Note del relatore sostituite su ogni pagina.
-- [ ] Freccia su tutte le slide tranne l'ultima.
+- [ ] Nessuna freccia di avanzamento.
 - [ ] Miniature controllate pagina per pagina; anteprima mostrata e commit approvato.
 - [ ] Elenco dei design di servizio pronto per l'utente.
