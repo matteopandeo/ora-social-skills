@@ -1,6 +1,6 @@
 ---
 name: "caroselli-canva-ora"
-description: "Crea su Canva i caroselli Instagram di ORA! (3:4, 1080x1440) nello stile dei migliori caroselli del partito, partendo dal testo dell'utente (già diviso per slide o continuo) e dalle sue eventuali immagini. Sceglie per ogni funzione narrativa (copertina, contesto, spiegazione, dati, confronto, proposta, chiusura con CTA) la pagina più adatta dai brand template ORA (OGM, ddl_caccia, bonus_200_euro), le unisce in un unico design, scrive i testi nelle caselle originali mantenendo font, evidenziazioni gialle #ffd957 e logo ((ORA!)) in basso al centro, aggiunge la freccia di avanzamento e lascia testi e immagini sempre modificabili in Canva. Propone sempre 2 copertine nello stile delle copertine migliori (tema bianco + verdetto giallo enorme su un'immagine-metafora) e per ogni slide un concept visivo pensato sul contenuto. Visual in ordine: immagini dell'utente; se mancano, le cerca da sé sul web in banche di qualità con licenza libera (Unsplash, Pexels, Wikimedia Commons, Commissione europea) e le importa in Canva; poi stock Canva scelto dall'utente; generate-image di Canva solo come ultima risorsa. Mai foto dei template. Usala SEMPRE quando l'utente chiede un carosello, delle slide per Instagram, un post a più pagine, o incolla un testo da trasformare in slide, anche se non nomina ORA o Canva. Per le copertine dei reel vale invece ora-canva, per le miniature YouTube copertine-youtube-ora."
+description: "Crea su Canva i caroselli Instagram di ORA! (3:4, 1080x1440) nello stile dei migliori caroselli del partito, partendo dal testo dell'utente (già diviso per slide o continuo) e dalle sue eventuali immagini. Sceglie per ogni funzione narrativa (copertina, contesto, spiegazione, dati, confronto, proposta, chiusura con CTA) la pagina più adatta dai brand template ORA (OGM, ddl_caccia, bonus_200_euro), le unisce in un unico design, scrive i testi nelle caselle originali mantenendo font, evidenziazioni gialle #ffd957 e logo ((ORA!)) in basso al centro e lascia testi e immagini sempre modificabili in Canva. Propone sempre 2 copertine nello stile delle copertine migliori (tema bianco + verdetto giallo enorme su un'immagine-metafora) e per ogni slide un concept visivo pensato sul contenuto. Visual in ordine: immagini dell'utente; se mancano, le cerca da sé sul web in banche di qualità con licenza libera (Unsplash, Pexels, Wikimedia Commons, Commissione europea) e le importa in Canva; poi stock Canva scelto dall'utente; generate-image di Canva solo come ultima risorsa. Mai foto dei template. Usala SEMPRE quando l'utente chiede un carosello, delle slide per Instagram, un post a più pagine, o incolla un testo da trasformare in slide, anche se non nomina ORA o Canva. Per le copertine dei reel vale invece ora-canva, per le miniature YouTube copertine-youtube-ora."
 ---
 
 # ORA! Caroselli Canva
@@ -89,7 +89,6 @@ Segui `references/canva-protocollo-caroselli.md`:
    - pulizia degli elementi del vecchio tema (testate, persone scontornate, etichette, caselle in più);
    - testi: `replace_text` sulle caselle monocolore, `find_and_replace_text` tratto per tratto sulle caselle con il giallo;
    - immagine (dell'utente o trovata sul web): `update_fill` + `crop_media` (soggetto libero da testo e logo), scurita se serve; fonte della foto nelle note del relatore. Se la miniatura non convince, prova la candidata successiva;
-   - freccia di avanzamento (tutte le slide tranne l'ultima);
    - note del relatore sostituite con il testo completo della slide e la fonte.
    Dopo ogni chiamata **guarda la miniatura**: testo uscito dalla casella, sovrapposizioni, logo coperto, foto sbagliata. Correggi prima di passare alla pagina successiva.
 5. **Nessuna immagine di template resta nel carosello**: né foto con soggetto né sfondi astratti (lo sfocato blu/oro di bonus p.2–5 compreso). Ogni sfondo viene dalla famiglia visiva del carosello (`copertine-e-visual.md` §5).
@@ -124,7 +123,7 @@ Segui `references/canva-protocollo-caroselli.md`:
 ## 5. Elementi fissi
 
 - Logo ((ORA!)) già presente in basso al centro: non si tocca e non si copre.
-- Freccia di avanzamento in basso a destra su tutte le slide tranne l'ultima; nessun contatore di pagina.
+- **Nessuna freccia di avanzamento** e nessun contatore di pagina (decisione del team: nei caroselli pubblicati non ci sono). Le frecce disegnate a mano già presenti in alcune pagine dei template (OGM p.3, p.11) sono elementi editoriali e si possono tenere.
 - Ultima slide: **sempre** la slide CTA dal modello `DAHbZG4u9gU` p.2 (commento + slogan variabili, "Iscriviti e partecipa / per approfondire e sostenere le nostre proposte." + LINK IN BIO fissi), anche se l'utente non l'ha scritta. Dettagli: `references/chiusura-cta.md`.
 - Nessuna dicitura AI sulle slide.
 - Riga "Fonte:": unica eccezione in cui si usa `add_text` (28 px, bianco, sopra il logo), perché i template non hanno una casella per la fonte.
@@ -169,7 +168,7 @@ Mai:
 - [ ] 1–2 parole gialle per slide; maiuscole accentate corrette; niente emoji.
 - [ ] Ogni numero con "Fonte:".
 - [ ] Nessun elemento residuo dei template (foto, testate, persone, etichette).
-- [ ] Freccia su tutte le slide tranne l'ultima.
+- [ ] Nessuna freccia di avanzamento né contatore.
 - [ ] Ultima slide = CTA dal modello `DAHbZG4u9gU` p.2, con sfondo della famiglia visiva.
 - [ ] Note del relatore aggiornate.
 - [ ] Elenco dei design di servizio pronto per il cestino.

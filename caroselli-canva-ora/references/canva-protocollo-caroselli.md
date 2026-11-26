@@ -1,6 +1,6 @@
 # Protocollo Canva MCP per i caroselli
 
-Indice: 1. Regole generali · 2. Assemblare il carosello · 3. Leggere il design · 4. Transazione di modifica · 5. Testo · 6. Immagini · 7. Freccia di avanzamento · 8. Pulizia delle pagine · 9. Commit, anteprime, export · 10. Rete e ambienti cloud · 11. Errori frequenti · Checklist finale
+Indice: 1. Regole generali · 2. Assemblare il carosello · 3. Leggere il design · 4. Transazione di modifica · 5. Testo · 6. Immagini · 7. Nessuna freccia di avanzamento · 8. Pulizia delle pagine · 9. Commit, anteprime, export · 10. Rete e ambienti cloud · 11. Errori frequenti · Checklist finale
 
 Tutto ciò che segue è stato **verificato con una prova reale** sui brand template ORA! (26/11/2026), salvo dove è scritto "non verificato". Per i protocolli generali del team (transazioni, cartelle, scontorno) vale anche `riferimenti/03-ORA-e-Canva/ora-canva/references/canva-api-protocollo.md`.
 
@@ -121,7 +121,7 @@ Canva non riduce il testo: la casella cresce verso il basso, oltre gli elementi 
 - **Pagina senza cornice**: `insert_fill(page_id, …, left:0, top:0, width:1080, height:1440)` poi `layer_element(position:"back")`. `insert_fill` mette l'immagine davanti a tutto e non la ritaglia alla pagina: va sempre mandata dietro. Su pagine che hanno già una cornice usa `update_fill`, non `insert_fill`.
 - **Persone scontornate dei template** (`isMediaReplaceable:false`): non si sostituiscono → `delete_element`. Se serve una persona scontornata nuova: `remove-background` su una foto caricata a piena risoluzione, poi `insert_fill` e livelli; controlla capelli, spalle, mani.
 
-## 7. Freccia di avanzamento
+## 7. Nessuna freccia di avanzamento
 
 I template 3:4 non hanno la freccia: va disegnata su tutte le slide tranne l'ultima, in basso a destra, fuori dalla zona del logo (x 376–704).
 
