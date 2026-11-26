@@ -1,0 +1,141 @@
+# Copertine e visual: la parte creativa
+
+Indice: 1. Cosa insegnano le copertine migliori · 2. Regole della copertina · 3. Le 5 formule di copertina · 4. Come costruirle con i template · 5. Il concept visivo di ogni slide · 6. Dal concept alla foto (stock → AI) · 7. Esempio completo · Checklist finale
+
+La copertina decide se il carosello viene aperto. Il testo delle slide interne lo scrive l'utente; la **copertina e le immagini** sono il punto in cui la skill deve metterci creatività. Leggi questo file **prima** di scrivere il piano.
+
+Le copertine di riferimento sono in `references/copertine-migliori/` (le più importanti pubblicate su Instagram, scelte dal team). Guardale prima di proporre una copertina.
+
+---
+
+## 1. Cosa insegnano le copertine migliori
+
+| File | Copertina | Formula | Immagine |
+|---|---|---|---|
+| `01-ddl-antisemitismo` | "DDL ANTISEMITISMO" bianco + "TROPPE AMBIGUITÀ" giallo enorme | Tema + verdetto, solo tipografia | fondo nero astratto con riflessi oro (tema delicato: nessuna foto) |
+| `02-inflazione-contributi` | "Inflazione al 5,5%" serif corsivo bianco + "IL TAGLIO DEI CONTRIBUTI SUL LAVORO" bianco su box rosso scuro + "NON PUÒ ASPETTARE" giallo enorme su box | Numero-notizia + verdetto su box | **metafora**: candelotto di dinamite con scritto "INFLAZIONE" sopra le buste paga in un cassetto |
+| `03-poveri-over65` | "SIAMO SEMPRE PIÙ" bianco + "POVERI" giallo + "TUTTI" bianco + "TRANNE GLI OVER 65" giallo | Contrasto | **immagine divisa**: sopra strada grigia e giovane pensieroso, sotto strada al sole e anziano sorridente col pollice alzato |
+| `04-scuole-attacchi` | "LE SCUOLE DEVONO DOTARSI DI PROCEDURE ADEGUATE PER PROTEGGERE" (parole chiave gialle) + "STUDENTI e PERSONALE" bianco enorme + etichette gialle con testo nero minuscolo | Frase lunga con parole gialle + parola enorme + etichette | **oggetto-simbolo**: portatile con segnale di pericolo e nastro giallo-nero su un banco, aula sfocata dietro |
+| `05-manovra-crescita` | "UN'ALTRA MANOVRA" bianco + "SENZA UNA STRATEGIA PER CRESCERE" giallo + domanda bianca in piccolo | Tema + verdetto + domanda | **oggetto concreto** del tema: cumulo di targhe italiane, scurito in alto |
+
+Lezioni:
+1. **Il testo è l'immagine principale**: occupa il 60–85% della larghezza, corpo 120–200 px, interlinea strettissima (le righe quasi si toccano). Mai una copertina con un paragrafo.
+2. **Due livelli di testo**: TEMA (bianco, più piccolo, 1–3 parole) + VERDETTO (giallo #ffd957, il più grande, 2–5 parole). Il verdetto è un giudizio, non una descrizione: "TROPPE AMBIGUITÀ", "NON PUÒ ASPETTARE", "SENZA UNA STRATEGIA PER CRESCERE".
+3. **Un'immagine = un'idea**: un oggetto o una scena che rende fisico il concetto (la dinamite *è* l'inflazione pronta a esplodere sugli stipendi). Non foto generiche "a tema" (una calcolatrice, il Parlamento, monete).
+4. **L'immagine lascia spazio al testo**: zone scure o sfumate dove sta il testo; soggetto nella parte libera (centro-basso o lati).
+5. **Colore dei box preso dall'immagine**: nella copertina sull'inflazione i box dietro al testo sono rosso scuro come il nastro della dinamite. Di base i box sono neri; quando la foto ha un colore forte, i box possono riprenderlo.
+6. **Persone sì, ma generiche ed espressive** (giovane pensieroso, anziano soddisfatto), scontornate ai bordi. Mai politici o persone reali riconoscibili senza che l'utente lo chieda e fornisca la foto.
+7. **Temi delicati** (antisemitismo, violenza, tragedie): niente metafore ironiche, solo tipografia su fondo scuro sobrio.
+
+## 2. Regole della copertina
+
+- **Testo**: 4–14 parole in tutto. TEMA (bianco) + VERDETTO (giallo, il più grande). Facoltativa una riga secondaria di ≤ 90 caratteri: una domanda ("Dove sono le misure per…?") o un'etichetta.
+- **Numero forte** nel testo? Va in alto in serif corsivo grande ("Inflazione al 5,5%").
+- **Maiuscolo** per tema e verdetto; minuscolo solo per serif ed etichette.
+- **Niente "Fonte:"** e niente paragrafi in copertina.
+- **Se la slide 1 dell'utente è lunga** (più di ~14 parole o un paragrafo), anche se è "approvata": proponi nel piano una copertina condensata **usando le sue parole** (titolo + frase chiave), e sposta il resto del testo, intatto, in una slide 2. È una **proposta creativa**: segnalala e lascia all'utente la scelta di tenerla o no.
+- **Sempre 2 proposte di copertina** nel piano, con formula, testo e concept visivo diversi; l'utente sceglie.
+
+## 3. Le 5 formule di copertina
+
+| Formula | Struttura | Quando usarla |
+|---|---|---|
+| **A. Tema + verdetto** | TEMA bianco / VERDETTO giallo enorme (+ domanda piccola) | quasi sempre; è la più usata (`01`, `05`) |
+| **B. Numero-notizia + verdetto su box** | serif corsivo con il numero o la notizia / riga bianca su box / VERDETTO giallo su box | c'è un dato o una notizia che fa da gancio (`02`) |
+| **C. Contrasto** | due metà: frase bianca + parola gialla / frase bianca + parola gialla | confronti, ingiustizie, prima/dopo, noi/loro (`03`) |
+| **D. Frase con parole gialle + parola enorme + etichette** | frase in maiuscolo con 2–4 parole gialle, poi 1–3 parole enormi bianche, poi etichette gialle con testo nero | proposte, richieste ("devono…", "serve…") (`04`) |
+| **E. Solo tipografia** | come A, su fondo scuro astratto | temi delicati o quando l'immagine distrarrebbe (`01`) |
+
+## 4. Come costruirle con i template
+
+Il font non si può scegliere, ma si possono cambiare **dimensione e colore dell'intera casella** con `format_text` (verificato: `color:#ffd957` colora tutta la casella). Quindi una casella che contiene **solo** il verdetto può diventare gialla ed enorme.
+
+| Formula | Pagina di partenza | Cosa fare |
+|---|---|---|
+| **A** | **ddl p.2** | "una riforma" → TEMA (`format_text` 110–150 px, bianco); "senza basi" → VERDETTO (`format_text` color #ffd957, 150–200 px); allarga le caselle a 900–1000 px e centrale; le 3 etichette nere → domanda/sottotitolo o `delete_element`; logo della testata e titolo serif: `delete_element` (o usali per la formula B). Sposta il blocco al centro-basso o dove l'immagine è scura. |
+| **A** (alternativa) | **OGM p.6** | titolo con un tratto giallo ("COSA DEVE FARE L'**ITALIA**?") → TEMA bianco + VERDETTO nel tratto giallo; `format_text` 120–150 px e `resize_element` 864–980; corpo → solo la domanda breve (≤ 90 caratteri) oppure `delete_element`; blocco CTA: `delete_element`. |
+| **B** | **bonus p.1** | titolo serif → numero/notizia (`format_text` 110–150 px, `font_style:italic`); " ma il punto è " → riga bianca su box o `delete_element`; titolo grande nel gruppo → VERDETTO (`format_text` color #ffd957 e dimensione); barre nere del gruppo: `resize_element`/`position_element` sulle nuove righe e, se la foto ha un colore forte, `recolor_element` con quel colore scuro; persona scontornata, punti interrogativi e logo TODAY: `delete_element`. |
+| **C** | **ddl p.2** | la pagina ha **due cornici foto** (sfondo intero e metà bassa, top ≈ 950): `update_fill` della cornice intera con l'immagine "sopra" e della cornice bassa con l'immagine "sotto", poi `crop_media`; testi come formula A (TEMA/VERDETTO sopra, seconda frase sotto usando le etichette). Persone scontornate: `remove-background` + `insert_fill` ai bordi. (Non ancora provata: verifica le miniature.) |
+| **D** | **OGM p.2** | frase con 4 tratti gialli → la frase con le parole gialle (`find_and_replace_text`), `format_text` 85–100 px; 4 etichette scritte a mano → parole enormi o etichette, oppure `delete_element`. |
+| **E** | **OGM p.1** | "BASTA IDEOLOGIA" (148 px) → TEMA o VERDETTO; sottotitolo su box nero → seconda riga; germoglio e terra: `delete_element`; sfondo scuro (vedi §6). Per il giallo: `format_text color` sull'intera casella del verdetto. |
+
+**Misure verificate** (carosello "Patrimoniali", 26/11/2026, approvate visivamente):
+
+| | Formula A su ddl p.2 | Formula B su bonus p.1 |
+|---|---|---|
+| Riga alta | TEMA 130 px bianco, casella 1000 a left 40, top 570, interlinea 0.9 | serif corsivo 120 px bianco, 1000 a left 40, top 140, su 2 righe |
+| Riga centrale | VERDETTO 160 px #ffd957, 1000 a left 40, top 678, una riga | etichetta su nero 60 px, una riga, larghezza 1000, top 760 |
+| Riga bassa | 2 etichette su nero **56 px** (non 70): larghezze 960 (left 60, top 862) e 640 (left 220, top 945); la terza eliminata | VERDETTO "CON UNA\nTASSA SOLA" 140 px giallo, interlinea 0.95, top 845, **a capo esplicito**; barre nere riallineate: 720×147 (left 180, top 850) e 890×147 (left 95, top 994) |
+| Note | la cornice foto bassa di ddl p.2 (top ≈ 950) **copre** il testo sotto quella quota: porta testi ed etichette in primo piano (`layer_element front`) | per spostare le barre nere serve `ungroup_elements`; dopo, hanno coordinate di pagina |
+
+Altre regole verificate:
+- Nei titoli usa l'**a capo esplicito** ("\n") dove vuoi spezzare, invece di affidarti all'andata a capo automatica.
+- Il font scritto a mano delle etichette (OGM p.2, p.3, p.4) **non ha le maiuscole accentate**: "SANITÀ" diventa "SANIT ,". Scrivi "SANITA’" con l'apostrofo, come fa già il template ("SOSTENIBILITA’").
+- Un'eventuale transazione aperta va chiusa (`cancel` o `commit`) prima di `merge-designs` o `delete_pages`.
+- `merge-designs` accetta `after_page_number: 0` per inserire pagine all'inizio.
+
+Dopo le modifiche: interlinea stretta (`format_text line_height` 0.85–0.95 per i titoli), nessun testo sotto y ≈ 1300 (logo), margini laterali ≥ 50 px per i titoli enormi.
+
+## 5. Il concept visivo di ogni slide
+
+Ogni slide ha la sua immagine, pensata per **quella** slide. Metodo:
+
+1. **Trova la parola chiave** della slide (di solito la parola gialla).
+2. **Trasformala in qualcosa di fisico**, in uno di questi modi:
+   - **oggetto-metafora**: un oggetto quotidiano che *è* il problema (dinamite = inflazione pronta a esplodere sugli stipendi);
+   - **gioco di parole letterale**: "forbice" → forbici che tagliano una banconota; "buco nell'acqua" → sasso che affonda in acqua scura; "liquidità" → monete congelate in un blocco di ghiaccio; "ricattabili" → catena e lucchetto;
+   - **oggetto concreto del tema**: targhe per la manovra, banchi vuoti per la scuola, buste paga per i salari;
+   - **scena divisa** per i confronti (grigio/sole, vuoto/pieno);
+   - **persona generica espressiva** (preoccupata, soddisfatta, in fila) per i temi sociali.
+3. **Controlla la composizione**: zona scura o vuota dove andrà il testo; soggetto fuori dalle caselle di testo e dal logo.
+4. **Coerenza**: stessa famiglia fotografica in tutto il carosello (realistica, editoriale, toni caldi/scuri). La copertina ha l'immagine più forte.
+5. **Famiglia visiva e sfondi neutri.** Tutto il carosello ha **una sola famiglia visiva**, decisa dalla copertina: tono (scuro/caldo/freddo), colore (bianco e nero, desaturato, una tinta dominante), trattamento (fotografia realistica, macro, texture). Ogni slide di dettaglio ha:
+   - un'**immagine di enfasi** quando l'immagine rafforza il messaggio (concept, punti 1–3);
+   - oppure uno **sfondo neutro** quando la slide è solo approfondimento e l'immagine distrarrebbe: texture o astratto scuro (carta, cemento, tessuto, macro sfocata di monete o documenti…) **della stessa famiglia**, cercato sul web come le altre foto. Mai gli sfondi dei template (lo sfocato blu/oro di bonus p.2–5 non si usa).
+   - **Continuità**: se dopo una slide neutra ne viene un'altra di approfondimento, il suo sfondo si **abbina** al precedente: stessa serie di texture, stessa immagine con un ritaglio diverso, o un'immagine di enfasi con lo stesso trattamento. Il lettore che scorre deve percepire un unico carosello, non pagine prese da posti diversi.
+   - Ritmo consigliato: enfasi nelle slide chiave (copertina, dato forte, conseguenza, chiusura), neutri abbinati nelle slide di testo denso.
+
+## 6. Dal concept alla foto (stock → AI)
+
+Nel piano, per ogni slide con immagine, scrivi:
+- **Concept**: l'idea in una riga ("candelotto di dinamite con buste paga").
+- **Stock**: 2–3 ricerche per l'editor Canva, ciascuna in italiano **e** in inglese (lo stock Canva risponde meglio in inglese), concrete e visive: *forbici banconota / scissors cutting euro banknote*.
+- **Prompt AI di riserva** (in inglese) se lo stock non ha niente di buono: soggetto + composizione + luce + "editorial photography, dark moody, space for text at top, no text, no logos, no real people".
+
+Gerarchia: foto dell'utente → **ricerca sul web fatta da te** (`ricerca-immagini-web.md`, livello predefinito) → stock Canva scelto dall'utente → `generate-image` (ultima risorsa). Se l'utente fornisce foto, adatta il concept alle sue foto. Nel piano basta il concept con la ricerca in inglese; le ricerche in italiano per lo stock Canva servono solo se l'utente vuole scegliere lui.
+
+## 7. Esempio completo: "Patrimoniali ambiziose?"
+
+Primo carosello di prova (26/11/2026). La copertina costruita era un titolo con un paragrafo sotto su una foto di mani con un ramo: **bocciata** dal team per mancanza di creatività. Come andava fatta:
+
+**Copertina, proposta 1 (formula A, ddl p.2)**
+- TEMA bianco: "PATRIMONIALI" · VERDETTO giallo: "AMBIZIOSE?" · domanda piccola: "Non possiamo finanziare tutto con una tassa sola".
+- Concept: un solo secchio sotto un soffitto che perde da tante parti (sanità, scuola, welfare…). Stock: *secchio perdita soffitto / bucket under leaking ceiling*, *pentola sotto gocce / pot catching drips*.
+- Il resto della slide 1 ("Sanità, scuola, welfare… molto costose") passa intatto in una nuova slide 2.
+
+**Copertina, proposta 2 (formula B, bonus p.1)**
+- serif: "Una tassa per tutto?" · riga su box: "SANITÀ, SCUOLA, WELFARE, TRANSIZIONE…" · VERDETTO giallo: "NON BASTA UNA PATRIMONIALE" (parole dell'utente condensate: da approvare).
+- Concept: un salvadanaio minuscolo davanti a una pila enorme di bollette. Stock: *salvadanaio piccolo bollette / tiny piggy bank pile of bills*.
+
+**Slide interne**
+
+| Slide | Parola chiave | Concept |
+|---|---|---|
+| "Quanto rende davvero una patrimoniale?" | stima | lente d'ingrandimento su banconote (*magnifying glass euro banknotes*) |
+| "Una forbice tra 26 e 60 miliardi" | forbice | forbici che tagliano una banconota (*scissors cutting banknote*) |
+| "La base imponibile conta più dello slogan" | cosa tassare | chiavi di casa, azioni, contanti sul tavolo (*house keys stock certificates cash on table*) |
+| "Patrimonio non vuol dire liquidità" | liquidità | monete congelate nel ghiaccio (*coins frozen in ice*) |
+| "Spostamento di capitali, elusione…" | spostamento | valigetta di contanti su un nastro aeroportuale (*briefcase cash airport conveyor*) |
+| "L'ennesimo buco nell'acqua" | buco nell'acqua | sasso che affonda in acqua scura (*stone splash dark water*) |
+| Chiusura | — | foto della folla del template (regola fissa) |
+
+---
+
+## Checklist finale (prima del piano)
+
+- [ ] 2 proposte di copertina con formule diverse, ciascuna con testo e concept.
+- [ ] Copertina con ≤ 14 parole, TEMA bianco + VERDETTO giallo, nessun paragrafo.
+- [ ] Ogni slide con immagine ha concept + 2–3 ricerche stock (IT/EN) + prompt AI di riserva.
+- [ ] Nessuna foto generica "a tema" (calcolatrice, Parlamento, monete) se esiste una metafora migliore.
+- [ ] Famiglia visiva dichiarata; sfondi neutri cercati nella stessa famiglia e abbinati tra slide consecutive; nessuno sfondo dei template.
+- [ ] Temi delicati: solo tipografia, niente ironia visiva.

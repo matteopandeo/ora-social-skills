@@ -1,6 +1,6 @@
 ---
 name: "ora-canva"
-description: "Metodo di lavoro completo di ORA! su Canva: creare post, caroselli e soprattutto copertine dei reel Instagram (1080x1920) secondo il sistema visivo ORA (Poppins Black + Spline Sans, forme gialle #ffd957, logo ((ORA!)) in posizione fissa, zona sicura 1080x1440), partendo dai template; più modifica sicura dei design, feedback e brand check, applicazione dei commenti dei revisori, creazione in blocco da tabelle, ridimensionamento per i social e uso della Canva CLI. Usala SEMPRE quando l'utente scrive /post, chiede un post, una copertina, un reel, un titolo per un reel, un template, oppure vuole creare, modificare, controllare, ridimensionare o generare in blocco qualunque design Canva, anche se non nomina ORA o le regole di stile."
+description: "Metodo di lavoro completo di ORA! su Canva: creare post e soprattutto copertine dei reel Instagram (1080x1920) secondo il sistema visivo ORA (Poppins Black + Spline Sans, forme gialle #ffd957, logo ((ORA!)) in posizione fissa, zona sicura 1080x1440), partendo dai template; più modifica sicura dei design, feedback e brand check, applicazione dei commenti dei revisori, creazione in blocco da tabelle, ridimensionamento per i social e uso della Canva CLI. Usala SEMPRE quando l'utente scrive /post, chiede un post, una copertina, un reel, un titolo per un reel, un template, oppure vuole creare, modificare, controllare, ridimensionare o generare in blocco qualunque design Canva, anche se non nomina ORA o le regole di stile. Per i caroselli Instagram a più slide vale invece la skill caroselli-canva-ora."
 ---
 
 # ORA! su Canva — metodo di lavoro unificato
@@ -66,6 +66,9 @@ I dettagli sono in `references/canva-api-protocollo.md`. I punti critici:
 6. Controlla che il design sia nella cartella post prodotti (`FAHZ-Xyh_6Y`), salvo indicazione diversa dell'utente, e consegna il link indicando la cartella.
 
 ## 5. Altri flussi Canva
+
+Per i **caroselli Instagram** (3:4, più slide, dai brand template ORA) usa la skill `caroselli-canva-ora`.
+
 
 I dettagli sono in `references/flussi-canva.md`:
 - **Modificare un design esistente** (protocollo transazione → operazioni → commit con approvazione).

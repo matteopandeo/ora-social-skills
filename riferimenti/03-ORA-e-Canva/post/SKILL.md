@@ -1,6 +1,6 @@
 ---
 name: "post"
-description: "Metodo di lavoro di ORA per creare post e caroselli social su Canva partendo dai template di riferimento. Usare quando si chiede /post o di creare un nuovo post."
+description: "Metodo di lavoro di ORA per creare post social su Canva partendo dai template di riferimento. Usare quando si chiede /post o di creare un nuovo post. Per i caroselli Instagram (più slide) vale invece la skill caroselli-canva-ora."
 ---
 
 # /post: metodo di lavoro
@@ -16,6 +16,8 @@ Questa skill non descrive un post preciso. Descrive come lavorare quando si crea
   - Ogni post creato partendo da un template va spostato in questa cartella.
 
 Se la cartella dei template è vuota o non contiene un template adatto, chiedi all'utente quale usare invece di inventarne uno.
+
+**Caroselli**: per i caroselli Instagram a più slide segui la skill `caroselli-canva-ora`.
 
 ## Regole da aggiungere
 
