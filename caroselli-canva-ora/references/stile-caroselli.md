@@ -29,7 +29,7 @@ Il carosello ORA! tipico (esplicativo, commento a una notizia, proposta) segue q
 
 **Ritmo** (dai caroselli pubblicati): non impaginare tutte le slide uguali. Alterna la posizione del blocco di testo (alto / centro / basso), l'ordine (titolo sopra o sotto il corpo) e la posizione del giallo; dopo 3–4 slide dense inserisci una slide **leggera** (solo titolo o una frase grande). Verso la fine il peso grafico può diminuire.
 
-Lunghezza: segui il contenuto, indicativamente **6–12 slide**, **massimo 16**. Mai slide riempitive.
+Lunghezza: segui il contenuto, indicativamente **3–12 slide**, **massimo 16**. I caroselli brevi funzionano: nella batteria di test i due più apprezzati (casi 08 e 11, oltre 6.000 like) hanno **4 slide**, il caso 13 ne ha 3. I commenti a una notizia stanno di solito in 5–6 slide; le serie e i caroselli di dati arrivano a 9. Mai slide riempitive.
 
 ## 3. Funzioni delle slide
 
@@ -88,17 +88,30 @@ Comportamento predefinito: **il testo dell'utente resta intatto**. Sono ammessi 
 - **Niente emoji.** Punti esclamativi rari.
 - Titoli in **MAIUSCOLO** (formato 3:4); corpo in minuscolo normale.
 - Maiuscole accentate corrette: È, PERCHÉ, PIÙ, CITTÀ (mai E', PERCHE', PIU').
-- Rileggi sempre: nei caroselli storici ci sono refusi.
+- Rileggi sempre: nei caroselli storici ci sono refusi. Se una frase dell'utente è un frammento o sembra tagliata (es. caso 07 slide 7), **segnalala** nel piano invece di riscriverla.
+- **Font scritto a mano**: al massimo una chiosa ironica breve per slide ("(iter più semplice)"), mai per testo importante; niente maiuscole accentate (il font non le ha).
 
 ## 8. Evidenziazione in giallo
 
 - **1–2 parole o frasi brevi per paragrafo/slide** in giallo #ffd957 grassetto: il concetto chiave, il numero, la parola che regge l'argomento. Mai frasi intere, mai più di 2 per paragrafo.
 - **Nei titoli** (schema dominante nei caroselli pubblicati): titolo su due righe, **prima riga bianca = l'oggetto**, **seconda riga gialla = il giudizio** (3–7 parole). Es.: "L'ANTISEMITISMO / **VA COMBATTUTO**", "IL RISCHIO È / **L'AUTOCENSURA**". Va bene anche una sola parola gialla ("COSA DEVE FARE L'**ITALIA**?") quando il titolo è breve.
 - **Nel corpo**: 1–2 tratti di **3–9 parole** in giallo grassetto per slide (non parole isolate a caso); una slide ogni tanto può non averne.
+- **Titoli heavy lunghi** (frasi-tesi in maiuscolo, casi 08, 11, 12): ammessi 3–5 tratti gialli brevi nello stesso titolo, sulle parole che reggono la frase.
+- **Numeri**: nelle slide di dati il giallo va sui valori (anche più di 2 per slide), non sul testo intorno.
+- **Slide leggere** (una frase sola): l'enfasi può essere il grassetto bianco invece del giallo (casi 10, 14).
+- Virgolette gialle aperte («) all'inizio di una slide segnalano che una citazione continua dalla slide precedente (caso 14).
 - Vincolo tecnico: il giallo su una **parte** di casella si ottiene solo su caselle che hanno già un tratto giallo, sostituendo i pezzi con `find_and_replace_text` (vedi `canva-protocollo-caroselli.md` §5). Una casella **intera** si può invece colorare di giallo con `format_text` (verdetti di copertina, titoli brevi). Per questo il piano sceglie pagine con caselle bicolore quando serve l'evidenziazione nel corpo.
 
 ## 9. Dati e fonti
 
+- **Come si impaginano i dati** (batteria di test):
+  - **un numero**: blocco grande in giallo + una riga di didascalia sotto (cosa misura, anno);
+  - **due valori**: affiancati con un separatore o due barre (bianca per l'Italia, gialla per il riferimento), etichette sotto (casi 02, 07);
+  - **tre valori**: tre barre o tre righe, anche con le bandierine dei Paesi (caso 07);
+  - **sequenza temporale**: riquadri con freccia (caso 05);
+  - **scarto**: in un box giallo pieno ("12,5 PUNTI DI DISTANZA", caso 07);
+  - **confronto narrativo**: lo stesso numero ripetuto in giallo su slide consecutive, oppure una parola-perno ("INTANTO", "MA ALLORA") che apre la slide del contrasto (casi 08, 09, 11, 12);
+  - **nota di cautela**: card tratteggiata o nota con asterisco quando il dato va interpretato (caso 09). Non servono grafici veri: bastano numeri grandi.
 - Ogni **dato numerico** ha la sua riga **"Fonte: …"** (piccola, in basso, sopra la zona del logo). Più fonti: "Fonti: Eurostat; ISTAT".
 - I template 3:4 non hanno una casella per la fonte: è l'**unica eccezione** in cui si usa `add_text` (28 px, bianco, a sinistra, left 108, top ≈ 1250, larghezza 864, sopra il logo). Se la fonte non è ancora nota, segnaposto "Fonte: [da inserire]" e segnalalo nella consegna.
 - Numeri concreti e confrontabili (54,2% contro 70,8% UE; 700 milioni l'anno → 270 mila beneficiari).

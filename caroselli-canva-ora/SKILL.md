@@ -41,6 +41,8 @@ Regole fisse:
 - **Testo**: già diviso per slide ("Slide 1: …") oppure continuo. Se manca, chiedilo: non inventare contenuti politici.
 - **Immagini** (facoltative): file sul computer, link, oppure nessuna.
 - Facoltativi: tema in due parole (per il titolo), CTA specifica, fonti dei dati.
+- **Foto di persone reali**: se il carosello ruota intorno a una persona (dichiarazione di un politico, citazione), chiedi la foto all'utente: non si cerca sul web e non si genera. Lo stesso per collage di screenshot (commenti, titoli di giornale).
+- **Campagne o rubriche con identità propria** (marchio di campagna, formato diverso, serie con illustrazione ricorrente): chiedi se esiste già un modello della campagna; se sì, non applicare lo stile standard senza conferma.
 
 Se l'utente ha già dato tutto, non fare domande: passa al piano.
 
@@ -53,7 +55,7 @@ Se l'utente ha già dato tutto, non fare domande: passa al piano.
    - **continuo**: lo dividi tu secondo `stile-caroselli.md` §5.
 3. Assegna a ogni slide una **funzione** (copertina, contesto, spiegazione, dati, confronto, proposta, chiusura).
 4. **Copertina**: prepara **2 proposte** con formule diverse (`copertine-e-visual.md` §2–4): TEMA bianco + VERDETTO giallo, ≤ 14 parole, nessun paragrafo. Se la slide 1 dell'utente è lunga, condensala con le sue parole e sposta il resto, intatto, in una slide 2 (proposta da approvare).
-5. **Slide CTA finale: sempre**, anche se l'utente non l'ha scritta (`references/chiusura-cta.md`). Prepara commento (≤ ~75 caratteri) e slogan (≤ ~30–35 caratteri), presi dal testo dell'utente se possibile.
+5. **Slide CTA finale: sempre**, anche se l'utente non l'ha scritta (`references/chiusura-cta.md`). Se l'ultima slide dell'utente è una sintesi breve, **diventa** la slide CTA (commento + slogan con le sue parole); altrimenti la CTA è una slide in più.
 6. **Concept visivo** per ogni slide con immagine (`copertine-e-visual.md` §5–6): parola chiave → metafora/oggetto concreto → ricerche in inglese per il web. Se l'utente ha dato foto, parti dalle sue.
 
 ### Passo 2: piano (da far approvare)

@@ -6,7 +6,12 @@ Indice: 1. Regola · 2. Il modello · 3. Cosa cambia e cosa resta fisso · 4. Co
 
 ## 1. Regola
 
-**Ogni carosello finisce con la slide CTA, sempre**: anche se l'utente non l'ha scritta nella struttura ("Slide 1, Slide 2…"), anche se il testo finisce con una frase che sembra già una chiusura. Se l'ultima slide dell'utente è una sintesi, la CTA è una slide **in più** dopo di essa.
+**Ogni carosello finisce con la slide CTA, sempre**: anche se l'utente non l'ha scritta nella struttura ("Slide 1, Slide 2…").
+
+**Integrata o in più?** Il modello è già una slide "sintesi + CTA" (commento + slogan sopra, CTA sotto), ed è così che il team chiude quasi sempre (6 casi su 7 nella seconda metà della batteria di test):
+- se l'**ultima slide dell'utente è una sintesi breve** che entra in commento (≤ ~60–75 caratteri) + slogan (≤ ~35 caratteri), quella slide **diventa** la slide CTA: le sue parole vanno nel commento e nello slogan, intatte, e il carosello non si allunga. È la scelta predefinita; scrivila nel piano;
+- se l'ultima slide è lunga o è un argomento (non una sintesi), resta com'è e la CTA è una slide **in più** dopo di essa, con commento e slogan presi dalla tesi del carosello (segnalati come tuoi nel piano);
+- se l'utente scrive una CTA specifica (campagna, petizione, URL), usa il suo testo nei due elementi CTA.
 
 La slide si costruisce **sempre** dal modello indicato dal team, non da altre pagine dei template (bonus p.6 e OGM p.6 non si usano più come chiusura).
 
@@ -49,7 +54,7 @@ Il blocco CTA è allineato a sinistra a x 108, tra y ≈ 995 e 1277, come in tut
 
 ## 5. Sfondo
 
-- La foto della CTA appartiene alla **famiglia visiva** del carosello (`copertine-e-visual.md` §5): la stessa serie degli sfondi neutri, oppure una foto a tema sfocata e scura. Cercala sul web come le altre (`ricerca-immagini-web.md`).
+- La foto della CTA appartiene alla **famiglia visiva** del carosello (`copertine-e-visual.md` §5): la stessa serie degli sfondi neutri, oppure una foto a tema sfocata e scura. Soluzione frequente nei caroselli pubblicati: **riprendere l'immagine della copertina** (o della slide precedente) con un ritaglio diverso e più scura, così il carosello si chiude dove era cominciato. Cercala sul web come le altre (`ricerca-immagini-web.md`).
 - Il testo sta a sinistra e in basso: la foto deve essere scura a sinistra e nella metà bassa (le sfumature del modello aiutano).
 - **Non** si usa più la foto della folla dei template, né il segnaposto (cielo e colline) del modello.
 
