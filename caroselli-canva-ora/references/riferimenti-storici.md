@@ -23,6 +23,10 @@ Template di sistema presenti nell'account (`TEMPLATE_carosello_standard`, `_BLU`
 
 In `references/copertine-migliori/` ci sono le 5 copertine più importanti pubblicate su Instagram, scelte dal team come modello di **creatività**: DDL antisemitismo, inflazione/contributi, poveri/over 65, scuole/attacchi, manovra/crescita. L'analisi completa e le formule sono in `copertine-e-visual.md`. Hanno la precedenza sugli 8 caroselli qui sotto per tutto ciò che riguarda copertina e immagini.
 
+## 1c. Caroselli completi pubblicati
+
+In `references/caroselli-pubblicati/` ci sono caroselli completi pubblicati (commento notizia, cronaca solo testo, DDL antisemitismo, post singoli), forniti dal team come training. Insegnano: titoli "oggetto bianco / giudizio giallo", ritmo del blocco di testo, caroselli solo tipografici su fondi brand (nero + oro, gradiente con grana), CTA a sinistra con LINK IN BIO a solo bordo. Le regole ricavate sono in `stile-caroselli.md`, `copertine-e-visual.md` e `chiusura-cta.md`.
+
 ## 2. Gli 8 caroselli storici
 
 | # | Design | Formato | Pagine | Cosa insegna |
