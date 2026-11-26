@@ -1,0 +1,13 @@
+{
+  "_come_si_usa": "Persone che compaiono spesso nelle copertine e le loro foto già scontornate su Canva. Claude aggiunge una voce solo quando l'utente conferma chi è la persona: non si deduce mai l'identità dal volto. asset_scontornato è l'ID MA... dell'immagine senza sfondo; pagina_template indica dove è già usata, se c'è.",
+  "persone": [
+    {
+      "nome": "",
+      "cognome": "",
+      "ruolo": "",
+      "asset_scontornato": "",
+      "pagina_template": null,
+      "note": ""
+    }
+  ]
+}
