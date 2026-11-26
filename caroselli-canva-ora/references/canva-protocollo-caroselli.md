@@ -30,9 +30,11 @@ Subito dopo, per ciascuno:
 
 1. Raggruppa le slide del piano in **blocchi consecutivi provenienti dallo stesso template**.
 2. Primo blocco: `merge-designs(type:"create_new_design", title:"Carosello – <tema> – AAAA-MM-GG", operations:[{type:"insert_pages", source:{type:"design", design_id:<D servizio>, page_numbers:[…]}}])`. La stessa pagina si può ripetere: `page_numbers:[1,2,2,2,5]` produce 5 pagine.
-3. Blocchi successivi: `merge-designs(type:"modify_existing_design", design_id:<carosello>, operations:[{type:"insert_pages", source:{…}}])` senza `after_page_number` = in coda.
-4. Se serve riordinare: `move_pages` (una chiamata) oppure `reorder_page` dentro la transazione (non verificato).
-5. `move-item-to-folder` del carosello in `FAHZ-Xyh_6Y`.
+3. I design di servizio possono sparire tra una sessione e l'altra (l'utente li mette nel cestino): prima di riusarne uno verificalo con `read-design`, altrimenti creane uno nuovo.
+4. Blocchi successivi: `merge-designs(type:"modify_existing_design", design_id:<carosello>, operations:[{type:"insert_pages", source:{…}}])` senza `after_page_number` = in coda.
+   Per inserire all'inizio: `after_page_number: 0`. Prima di ogni `merge-designs` chiudi le transazioni aperte sul design.
+5. Se serve riordinare: `move_pages` (una chiamata) oppure `reorder_page` dentro la transazione (non verificato).
+6. `move-item-to-folder` del carosello in `FAHZ-Xyh_6Y`.
 
 `merge-designs` chiede conferma all'utente a ogni chiamata: l'approvazione del piano copre queste unioni, ma lo strumento può comunque mostrare la richiesta. Meno blocchi = meno richieste: a parità di resa scegli pagine dallo stesso template per slide consecutive.
 

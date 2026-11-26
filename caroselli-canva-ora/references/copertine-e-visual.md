@@ -59,6 +59,21 @@ Il font non si può scegliere, ma si possono cambiare **dimensione e colore dell
 | **D** | **OGM p.2** | frase con 4 tratti gialli → la frase con le parole gialle (`find_and_replace_text`), `format_text` 85–100 px; 4 etichette scritte a mano → parole enormi o etichette, oppure `delete_element`. |
 | **E** | **OGM p.1** | "BASTA IDEOLOGIA" (148 px) → TEMA o VERDETTO; sottotitolo su box nero → seconda riga; germoglio e terra: `delete_element`; sfondo scuro (vedi §6). Per il giallo: `format_text color` sull'intera casella del verdetto. |
 
+**Misure verificate** (carosello "Patrimoniali", 26/11/2026, approvate visivamente):
+
+| | Formula A su ddl p.2 | Formula B su bonus p.1 |
+|---|---|---|
+| Riga alta | TEMA 130 px bianco, casella 1000 a left 40, top 570, interlinea 0.9 | serif corsivo 120 px bianco, 1000 a left 40, top 140, su 2 righe |
+| Riga centrale | VERDETTO 160 px #ffd957, 1000 a left 40, top 678, una riga | etichetta su nero 60 px, una riga, larghezza 1000, top 760 |
+| Riga bassa | 2 etichette su nero **56 px** (non 70): larghezze 960 (left 60, top 862) e 640 (left 220, top 945); la terza eliminata | VERDETTO "CON UNA\nTASSA SOLA" 140 px giallo, interlinea 0.95, top 845, **a capo esplicito**; barre nere riallineate: 720×147 (left 180, top 850) e 890×147 (left 95, top 994) |
+| Note | la cornice foto bassa di ddl p.2 (top ≈ 950) **copre** il testo sotto quella quota: porta testi ed etichette in primo piano (`layer_element front`) | per spostare le barre nere serve `ungroup_elements`; dopo, hanno coordinate di pagina |
+
+Altre regole verificate:
+- Nei titoli usa l'**a capo esplicito** ("\n") dove vuoi spezzare, invece di affidarti all'andata a capo automatica.
+- Il font scritto a mano delle etichette (OGM p.2, p.3, p.4) **non ha le maiuscole accentate**: "SANITÀ" diventa "SANIT ,". Scrivi "SANITA’" con l'apostrofo, come fa già il template ("SOSTENIBILITA’").
+- Un'eventuale transazione aperta va chiusa (`cancel` o `commit`) prima di `merge-designs` o `delete_pages`.
+- `merge-designs` accetta `after_page_number: 0` per inserire pagine all'inizio.
+
 Dopo le modifiche: interlinea stretta (`format_text line_height` 0.85–0.95 per i titoli), nessun testo sotto y ≈ 1300 (logo), margini laterali ≥ 50 px per i titoli enormi.
 
 ## 5. Il concept visivo di ogni slide
