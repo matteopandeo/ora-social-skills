@@ -36,19 +36,21 @@ Non usare: Pixabay (qualità troppo variabile), Google Immagini, foto di giornal
    Verificato (26/11/2026):
    - **Pexels**: l'ID numerico è già nell'indirizzo della pagina (`pexels.com/photo/<descrizione>-<ID>/`), quindi l'URL diretto si costruisce **senza aprire la pagina**: `https://images.pexels.com/photos/<ID>/pexels-photo-<ID>.jpeg?auto=compress&cs=tinysrgb&w=2160`. Import riuscito.
    - **Unsplash**: il link `unsplash.com/photos/<id>/download` **non funziona** (Canva non segue i reindirizzamenti: "fetch_failed"). Serve l'indirizzo `https://images.unsplash.com/photo-<numero>-<codice>`, che si trova solo aprendo la pagina della foto (WebFetch). Se la pagina non si apre, usa Pexels.
-   - Dagli ambienti cloud con rete limitata le banche non si raggiungono con `curl`, ma la ricerca web (WebSearch) funziona e l'import lo fa Canva.
+   - Dagli ambienti cloud con rete limitata le banche non si raggiungono né con `curl` né con WebFetch (ENOTFOUND): funziona solo la ricerca web (WebSearch), che dà titoli e indirizzi delle pagine. In quel caso usa **Pexels** (URL costruito dall'ID) e scrivi "autore non verificato" nelle note; Unsplash richiede di aprire la pagina e lì non è utilizzabile.
+6. **Per vedere le candidate** (la ricerca dà solo titoli): importale con `upload-asset-from-url` e guarda la miniatura di `get-assets`, oppure mettile nella slide dentro la transazione e guarda la miniatura della pagina. Le candidate scartate restano nei caricamenti: elencale all'utente per il cestino.
 5. Per ogni slide tieni **2–3 candidate**: se la prima rende male in slide, passi alla seconda.
 
-Se dopo 3 ricerche il concept non dà risultati buoni, **cambia concept** (più semplice o più generico ma sempre pertinente) prima di passare all'AI.
+Se dopo 3 ricerche il concept non dà risultati buoni, **cambia concept** prima di passare all'AI. I concept troppo letterali o composti ("un secchio sotto tante perdite", "un salvadanaio minuscolo davanti a una montagna di bollette") nelle banche gratuite **spesso non esistono**: funzionano meglio **soggetti singoli e semplici su fondo scuro** che portano lo stesso significato (un rubinetto che gocciola, mani tese nel buio, un salvadanaio solo). Pensa già nel piano a un concept "di riserva" più semplice.
 
 ## 4. Come scegliere
 
 Una foto va bene se:
 - **rappresenta il concept**, non solo il tema generale (una lente su banconote per "quanto rende davvero", non una generica foto di soldi);
 - ha **spazio per il testo**: zone scure, cielo, sfondo sfocato o uniforme dove andranno titolo e corpo;
-- è **verticale o ritagliabile in 3:4** senza perdere il soggetto (per foto orizzontali: soggetto concentrato in una parte);
+- è **verticale o ritagliabile in 3:4** senza perdere il soggetto. Attenzione: una foto orizzontale ritagliata in 3:4 **ingrandisce** il soggetto; se il concept vuole un soggetto piccolo in uno spazio grande, cerca foto verticali;
+- è **scura o in bianco e nero**: rende meglio delle foto chiare sotto le sfumature blu dei template;
 - è **almeno 2000 px** sul lato lungo, nitida, senza filigrane;
-- **non contiene loghi o marchi** riconoscibili, testi leggibili in altre lingue, simboli di partito;
+- **non contiene loghi, marchi o scritte leggibili**, nemmeno sugli oggetti ("SAVE", "FUTURE" su un salvadanaio), né simboli di partito; per i soldi, **euro e non dollari**;
 - **non ritrae politici o persone riconoscibili** in un contesto che le faccia sembrare sostenitrici di ORA!: preferisci persone di spalle, mani, figure lontane, silhouette;
 - è **coerente** con le altre del carosello: realistica, editoriale, toni scuri o caldi; niente illustrazioni vettoriali o foto patinate da pubblicità.
 
@@ -58,8 +60,8 @@ Per la **copertina** scegli l'immagine più forte e più semplice: un soggetto, 
 
 1. `upload-asset-from-url(url, name)` con l'URL diretto e un nome tipo `ORA carosello <tema> – slide N – <concept>`. A scaricare è Canva, quindi funziona anche negli ambienti cloud con rete limitata. La risposta dà `asset.id` e le dimensioni.
 2. Se l'import fallisce (URL non diretto, pagina HTML, immagine troppo grande), riprova con un'altra variante dell'URL (dimensione `w=` più piccola) o passa alla candidata successiva.
-3. Metti l'immagine nella cornice di sfondo con `update_fill` e `crop_media` (protocollo §6). Nelle pagine con la stessa foto in più cornici sovrapposte (OGM p.1, p.2, ddl p.2), metti la nuova immagine in tutte le cornici con lo stesso ritaglio, oppure elimina le cornici in primo piano.
-4. **Leggibilità**: se la foto è chiara dietro il testo, scuriscila. Le pagine con sfumature scure le hanno già; dove mancano, abbassa l'opacità della foto (`update_opacity` 0.45–0.6) su fondo pagina scuro, oppure scegli un ritaglio con la zona scura sotto il testo.
+3. Metti l'immagine nella cornice di sfondo con `update_fill` e `crop_media` (protocollo §6). Le cornici dei template sono spesso **più grandi della pagina** e spostate: prima di `crop_media` portale a 1080×1440 in 0,0 (`resize_element` + `position_element`). Nelle pagine con la stessa foto in più cornici sovrapposte (OGM p.1, p.2, ddl p.2), metti la nuova immagine in tutte le cornici con lo stesso ritaglio, oppure elimina le cornici in primo piano.
+4. **Leggibilità**: se la foto è chiara dietro il testo, scuriscila. Il fondo delle pagine è **bianco**, quindi abbassare l'opacità da sola schiarisce. Procedura verificata: `insert_shape` di un rettangolo nero 1080×1440 (path `M0 0 H100 V100 H0 Z`, viewBox 100×100, `color:#000000`) → `layer_element back` → `update_opacity` della foto 0.65–0.85. Oppure scegli un ritaglio con la zona scura sotto il testo.
 5. **Guarda la miniatura**: soggetto visibile, testo leggibile, niente volti o oggetti tagliati male sotto il testo o il logo. Se non rende, prova la candidata successiva.
 6. Nelle **note del relatore** della slide aggiungi la fonte: `Foto: <banca> – <autore> – <URL pagina>`, più la licenza se è Wikimedia o Commissione europea.
 
