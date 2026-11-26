@@ -1,0 +1,150 @@
+# Stile dei caroselli ORA!: struttura, testo, visual
+
+Indice: 1. Formato e furniture fisse · 2. Arco narrativo · 3. Funzioni delle slide · 4. Densità del testo · 5. Dividere il testo · 6. Margini di riscrittura · 7. Tono e lingua · 8. Evidenziazione in giallo · 9. Dati e fonti · 10. Copertina · 11. Chiusura e CTA · 12. Visual · Checklist finale
+
+Le regole vengono dall'analisi dei 4 brand template di riferimento e degli 8 caroselli storici (vedi `riferimenti-storici.md`) e dalle decisioni prese con il team comunicazione. Se l'utente corregge a mano una slide, rileggila e tratta la correzione come una regola nuova da aggiungere qui.
+
+---
+
+## 1. Formato e furniture fisse
+
+- **Formato unico: 3:4, 1080×1440.** È lo standard attuale della griglia verticale di Instagram. Non mescolare mai pagine di formati diversi nello stesso carosello e non usare il 4:5 (1080×1350) se l'utente non lo chiede espressamente.
+- **Logo ((ORA!))**: in basso al centro su **tutte** le pagine, già presente nei template (circa left 376, top 1319, 328×100). Non si sposta, non si ridimensiona, non si copre: nessun testo sotto y ≈ 1300.
+- **Freccia di avanzamento**: cerchio con freccia → in basso a destra su **tutte le slide tranne l'ultima**. Bianca su fondo scuro, nera su fondo giallo/chiaro. Nessun contatore ("03/07") e nessuna scritta "scorri". Come disegnarla: `canva-protocollo-caroselli.md` §7.
+- **Margini**: testo tra x 108 e x 972 (casella standard 864 px), niente testo entro 108 px dal bordo superiore.
+- **Sfondi**: foto a tutta pagina con sfumatura scura sopra (nera o blu #193267) che garantisce il contrasto del testo bianco. Le sfumature dei template restano dove sono: si cambia la foto sotto, non le sfumature.
+
+Palette osservata: bianco #ffffff / #fafafa, giallo ORA! **#ffd957**, nero #000000, blu #193267. Nessun altro colore senza motivo (un colore di argomento è ammesso solo se già presente nella pagina del template).
+
+## 2. Arco narrativo
+
+Il carosello ORA! tipico (esplicativo, commento a una notizia, proposta) segue questo arco:
+
+1. **Copertina / gancio**: ferma lo scroll (notizia + "ma il punto è" + domanda o verdetto; oppure slogan; oppure meme/metafora visiva).
+2. **Contesto o provocazione**: perché ne parliamo, cosa sta succedendo.
+3. **2–4 slide di problema / dati / spiegazione**: un'idea per slide.
+4. **Confronto** (facoltativo): due categorie, prima/dopo, noi/loro, dato italiano vs media UE.
+5. **Proposta** ("LA PROPOSTA DI ORA!", "Cosa deve fare l'Italia?"): cosa chiediamo.
+6. **Chiusura**: frase-sintesi in giallo + CTA + LINK IN BIO.
+
+Lunghezza: segui il contenuto, indicativamente **6–12 slide**, **massimo 16**. Mai slide riempitive.
+
+## 3. Funzioni delle slide
+
+| Funzione | A cosa serve | Parole indicative |
+|---|---|---|
+| Copertina notizia | titolo della testata (serif) + "ma il punto è" + gancio enorme | 15–25 |
+| Copertina slogan | 2–4 parole enormi in maiuscolo + sottotitolo su box nero | 5–15 |
+| Contesto / premessa | testo corpo + eventuale elenco in anafora ("NON CHI…") | 35–75 |
+| Spiegazione | 2–3 paragrafi brevi, 1–2 parole gialle per paragrafo | 35–75 |
+| Dati | titolo + 2–3 numeri in giallo grassetto + riga Fonte | 25–70 |
+| Confronto | titolo + due card affiancate/impilate con etichetta | 40–90 |
+| Proposta | etichetta "LA PROPOSTA DI ORA!" + titolo + 2–4 punti | 50–110 |
+| Chiusura + CTA | frase-sintesi gialla in maiuscolo + CTA + LINK IN BIO | 14–40 |
+
+La pagina di template giusta per ogni funzione è nel `catalogo-pagine.md`.
+
+## 4. Densità del testo (capienza delle caselle)
+
+Misurata sui template 1080×1440 (corpo 56 px, interlinea 1.15, casella larga 864 px ≈ 30–32 caratteri per riga):
+
+- **Corpo**: massimo **~430 caratteri** per slide (≈ 13 righe) se la slide ha solo testo; **~190–290** se c'è anche un titolo o un elenco.
+- **Titolo** heavy maiuscolo 74–85 px: massimo **~70 caratteri** (4 righe).
+- **Titolo notizia** (serif) 75 px: massimo **~60–65 caratteri** (3 righe).
+- **Etichetta su box nero / tag giallo**: 1 riga, **≤ 30 caratteri**.
+- **Card tratteggiata**: **~90–190 caratteri**.
+
+Le capienze precise per casella sono nel `catalogo-pagine.md`. Canva **non** adatta il testo: una casella troppo piena si allunga verso il basso e copre logo ed elementi sotto. Il controllo si fa **nel piano**, prima di toccare Canva.
+
+## 5. Dividere il testo
+
+**Input già diviso per slide** (es. "Slide 1: …"): ogni slide è già approvata. **Non cambiarla**: non spostare frasi tra slide, non riordinare, non fondere. L'unica eccezione è una slide che fisicamente non entra nella casella: allora la dividi in due slide consecutive (stessa funzione, stesso titolo ripetuto o "…" di continuità) e lo segnali nel piano.
+
+**Testo continuo**: lo dividi tu.
+1. Individua le idee (di solito un paragrafo = un'idea) e assegna a ciascuna una funzione (§3).
+2. Una idea per slide. Taglia **solo ai confini di frase**, mai a metà frase.
+3. Bilancia: le slide di corpo dovrebbero avere lunghezze simili (35–75 parole); evita una slide da 20 parole seguita da una da 110.
+4. Un elenco con più di 4 punti si divide su due slide.
+5. Se un'argomentazione continua sulla slide successiva, chiudi la prima con "…" o ripeti il titolo ("… nel dettaglio").
+6. I numeri vanno su slide dati dedicate, non annegati nel corpo.
+7. Se il testo non ha copertina o chiusura, le scrivi tu (§6).
+
+## 6. Margini di riscrittura
+
+Comportamento predefinito: **il testo dell'utente resta intatto**. Sono ammessi solo questi interventi, e ognuno va **segnalato nel piano** (colonna "Note"):
+
+- **Correggere refusi, accenti e apostrofi**: sì ("trà" → "tra", "PERCHE'" → "PERCHÉ", "E'" → "È", apostrofo tipografico ’ nei titoli).
+- **Scegliere 1–2 parole chiave per slide da evidenziare in giallo**: sì (§8).
+- **Scrivere copertina e CTA se mancano**: sì, nel tono di §7 e §10–11; nel piano marcale come "proposta di Claude".
+- **Accorciare un testo che non entra**: solo il **minimo indispensabile** (togliere un inciso ridondante, un connettivo), mostrando nel piano originale e versione accorciata. Se servirebbe un taglio vero, **dividi su un'altra slide** invece di accorciare.
+- Tutto il resto (riformulare, cambiare il tono, aggiungere argomenti o dati) **non si fa** senza richiesta esplicita.
+
+## 7. Tono e lingua
+
+- Voce **"noi"** inclusiva (proponiamo, chiediamo, sosteniamo, paghiamo noi). Seconda persona solo nella CTA ("Iscriviti", "Che aspetti?").
+- Registro diretto, pragmatico, riformista; frasi brevi; domande retoriche sulla copertina.
+- Figure ricorrenti: domanda binaria ("PIÙ DIFESA EUROPEA O PIÙ SOLDI AGLI USA?"), antitesi ("Meno… / Più…"), anafora ("NON CHI È PRECARIO / NON CHI FA GLI STAGE…"), riformulazione ("Il problema non è X. È Y."), gioco di parole sul nome ("È ORA! di…") con parsimonia.
+- **Niente emoji.** Punti esclamativi rari.
+- Titoli in **MAIUSCOLO** (formato 3:4); corpo in minuscolo normale.
+- Maiuscole accentate corrette: È, PERCHÉ, PIÙ, CITTÀ (mai E', PERCHE', PIU').
+- Rileggi sempre: nei caroselli storici ci sono refusi.
+
+## 8. Evidenziazione in giallo
+
+- **1–2 parole o frasi brevi per paragrafo/slide** in giallo #ffd957 grassetto: il concetto chiave, il numero, la parola che regge l'argomento. Mai frasi intere, mai più di 2 per paragrafo.
+- Nei titoli: una parola gialla (es. "COSA DEVE FARE L'**ITALIA**?").
+- Vincolo tecnico: il giallo su una parte di casella **si ottiene solo** su caselle che hanno già un tratto giallo, sostituendo i pezzi con `find_and_replace_text` (vedi `canva-protocollo-caroselli.md` §5). Per questo il piano sceglie pagine con caselle bicolore quando serve l'evidenziazione.
+
+## 9. Dati e fonti
+
+- Ogni **dato numerico** ha la sua riga **"Fonte: …"** (piccola, in basso, sopra la zona del logo). Più fonti: "Fonti: Eurostat; ISTAT".
+- Numeri concreti e confrontabili (54,2% contro 70,8% UE; 700 milioni l'anno → 270 mila beneficiari).
+- Se l'utente fornisce un numero senza fonte, **chiedi la fonte** nel piano; non inventarla mai.
+
+## 10. Copertina
+
+Formule (in ordine di uso nei migliori caroselli):
+1. **Notizia + "ma il punto è" + domanda**: titolo della testata (serif) → "ma il punto è" su box nero → domanda enorme in maiuscolo.
+2. **Domanda binaria**: "PIÙ X O PIÙ Y?".
+3. **Slogan/verdetto**: "BASTA IDEOLOGIA" + sottotitolo su box nero.
+4. **Notizia + verdetto giallo enorme**: "Approvato il Truffarellum" → "IL TUO VOTO NON CONTA" (formula Truffarellum).
+5. **Numero + costo**: "PER 5 MILIONI DI ITALIANI VOTARE HA UN GRANDE COSTO".
+
+Copertina: 5–25 parole, una sola idea, niente fonte sulla copertina (salvo la testata citata).
+
+## 11. Chiusura e CTA
+
+Ultima slide, sempre:
+- Frase-sintesi in **giallo maiuscolo** (es. "I GIOVANI NON RESTANO PER 200 EURO IN PIÙ. RESTANO DOVE VEDONO UN FUTURO.").
+- **CTA standard** (predefinita): **"Iscriviti e partecipa"** (giallo grassetto) + "per approfondire e sostenere le nostre proposte." + pillola **LINK IN BIO**.
+- CTA adattata solo se il tema chiede un'azione specifica (firma una petizione, vieni all'evento, leggi il programma: "Leggi il programma completo sul sito https://ora-italia.it/…"). Nel piano indica sempre se usi la standard o una variante, e perché.
+- Nessuna freccia di avanzamento sull'ultima slide.
+
+## 12. Visual
+
+Gerarchia obbligatoria (dettagli operativi in `SKILL.md` §6):
+1. **Immagini fornite dall'utente** al lancio della skill.
+2. **Stock Canva scelto dall'utente**: proponi 2–3 parole chiave per slide; l'utente sceglie nell'editor; tu posizioni e ritagli.
+3. **`generate-image` di Canva**: solo ultima risorsa, perché la qualità è bassa. Nessuna dicitura AI sulle slide.
+
+Regole:
+- **Mai riciclare le foto dei template o dei caroselli di riferimento**: erano legate ai loro argomenti. Ogni foto di template con un soggetto (persone, luoghi, oggetti, piante…) va sostituita o la sua cornice eliminata. Unica eccezione: gli sfondi astratti neutri (bokeh scuro di bonus p.2–5), che non raccontano nessun tema e possono restare.
+- Attenzione alle foto "a strati": alcune pagine (OGM p.1, p.2) usano la stessa foto ritagliata in 2–3 cornici sovrapposte per dare profondità. Si sostituiscono **tutte** con la stessa immagine, oppure si eliminano le cornici in primo piano. Elementi non sostituibili (`isMediaReplaceable:false`, es. il germoglio di OGM p.1) si tengono solo se coerenti con il tema, altrimenti si eliminano.
+- Mai persone reali riconoscibili generate con AI; mai loghi di altri partiti.
+- Mai dedurre chi è una persona da una foto: se serve il nome, chiedilo.
+- Foto scure o scurite: il testo bianco deve restare leggibile. Se una foto è troppo chiara o affollata dietro il testo, segnalalo.
+- Ritaglio: il soggetto non deve finire sotto il testo principale né sotto il logo.
+
+---
+
+## Checklist finale (prima del commit)
+
+- [ ] Tutte le pagine 1080×1440, logo in basso al centro, scoperto.
+- [ ] Freccia su tutte le slide tranne l'ultima; nessun contatore.
+- [ ] Nessun testo uscito dalla casella o sovrapposto ad altri elementi (controllato sulle miniature).
+- [ ] Testo dell'utente intatto salvo le modifiche segnalate nel piano.
+- [ ] 1–2 evidenziazioni gialle per slide, non di più.
+- [ ] Ogni numero ha la riga "Fonte:".
+- [ ] Maiuscole accentate e apostrofi corretti; niente emoji.
+- [ ] Nessuna foto o elemento residuo dei template (testate, persone scontornate, etichette scritte a mano di altri temi).
+- [ ] Ultima slide: sintesi gialla + CTA + LINK IN BIO.
