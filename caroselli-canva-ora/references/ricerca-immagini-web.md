@@ -18,6 +18,8 @@ Nessuna foto di template è ammessa, nemmeno nella slide di chiusura.
 
 Si cercano sul web anche gli **sfondi neutri** delle slide di approfondimento: texture e astratti scuri della famiglia visiva del carosello (es. le famiglie usate nei caroselli pubblicati: **nero + oro** — *black gold texture*, *black concrete texture*, *gold brush strokes black*, *black folded paper* — oppure **gradiente con grana** — *grainy gradient dark amber teal*, *noise gradient texture* —; e ancora *black crumpled paper texture*, *dark concrete texture*, *black and white blurred banknotes macro*, *dark fabric texture*). Per due slide neutre consecutive scegli immagini della stessa serie (stesso autore o stessa ricerca) o la stessa immagine con ritagli diversi.
 
+**Stock Canva in automatico: non disponibile** (verificato il 26/11/2026). Il connettore non ha la ricerca nello stock, e `create-design` **non** usa lo stock: genera immagini con l'AI (bassa risoluzione, ~564×1123, non a tutta pagina), consuma crediti AI come `generate-image` e, a crediti esauriti, risponde `quota_cooldown`. Non usarlo come scorciatoia per lo stock. Lo stock Canva resta solo quello scelto a mano dall'utente nell'editor (livello 3).
+
 ## 2. Banche immagini ammesse
 
 | Banca | Per cosa | Licenza | URL diretto dell'immagine |
