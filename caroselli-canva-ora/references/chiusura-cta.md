@@ -6,7 +6,12 @@ Indice: 1. Regola · 2. Il modello · 3. Cosa cambia e cosa resta fisso · 4. Co
 
 ## 1. Regola
 
-**Ogni carosello finisce con la slide CTA, sempre**: anche se l'utente non l'ha scritta nella struttura ("Slide 1, Slide 2…"), anche se il testo finisce con una frase che sembra già una chiusura. Se l'ultima slide dell'utente è una sintesi, la CTA è una slide **in più** dopo di essa.
+**Ogni carosello finisce con la slide CTA, sempre**: anche se l'utente non l'ha scritta nella struttura ("Slide 1, Slide 2…").
+
+**Integrata o in più?** Il modello è già una slide "sintesi + CTA" (commento + slogan sopra, CTA sotto), ed è così che il team chiude quasi sempre (6 casi su 7 nella seconda metà della batteria di test):
+- se l'**ultima slide dell'utente è una sintesi breve** che entra in commento (≤ ~60–75 caratteri) + slogan (≤ ~35 caratteri), quella slide **diventa** la slide CTA: le sue parole vanno nel commento e nello slogan, intatte, e il carosello non si allunga. È la scelta predefinita; scrivila nel piano;
+- se l'ultima slide è lunga o è un argomento (non una sintesi), resta com'è e la CTA è una slide **in più** dopo di essa, con commento e slogan presi dalla tesi del carosello (segnalati come tuoi nel piano);
+- se l'utente scrive una CTA specifica (campagna, petizione, URL), usa il suo testo nei due elementi CTA.
 
 La slide si costruisce **sempre** dal modello indicato dal team, non da altre pagine dei template (bonus p.6 e OGM p.6 non si usano più come chiusura).
 
@@ -44,12 +49,15 @@ Il blocco CTA è allineato a sinistra a x 108, tra y ≈ 995 e 1277, come in tut
 
 - **Commento** (≤ ~60 caratteri a 56 px nella casella originale da 596 px; fino a ~75 caratteri portando subito la casella a 720 px e il corpo a 52 px: verificato; massimo 3 righe): la frase che chiude il ragionamento, presa dal testo dell'utente se c'è (la sua ultima slide o la sua tesi), altrimenti scritta da te e segnalata nel piano. Es.: "Tassare i patrimoni ha senso solo se serve a ridurre le tasse sui redditi."
 - **Slogan** (≤ ~30–35 caratteri, 2 righe, heavy): il verdetto finale, breve, nello stile dei verdetti di copertina. Es.: "Meno slogan, più serietà".
+- **Ordine**: commento e slogan seguono l'**ordine delle parole dell'utente** (prima parte → commento, seconda → slogan). Mai invertirli; se nell'ordine giusto non entrano, la sintesi resta una slide a sé e la CTA è in più.
+- La casella dello slogan **rende tutto in maiuscolo** (proprietà del font): se l'utente l'aveva scritto in minuscolo, scrivilo nelle Note del piano.
+- **Ultima slide dell'utente troppo lunga** (oltre ~110 caratteri o più frasi): resta una slide normale (titolo + corpo, con il giallo secondo le regole), e la CTA in più prende commento e slogan dalla tesi del carosello con parole dell'utente, segnalati nel piano.
 - Il team vuole **2–3 parole dello slogan in giallo**. Vincolo tecnico: nel modello lo slogan è tutto bianco (un solo tratto), quindi via API puoi solo renderlo **tutto bianco** o **tutto giallo** (`format_text`). Finché nel modello non c'è un tratto giallo, lascia lo slogan bianco e scrivi all'utente che le 2–3 parole gialle vanno colorate a mano nell'editor (oppure che basta colorare una volta di giallo l'ultima parola dello slogan nel modello `DAHbZG4u9gU`: da lì in poi la skill sostituisce i tratti con `find_and_replace_text` mantenendo il giallo).
 - Se l'ultima slide dell'utente contiene già commento e verdetto, puoi spostarli nella CTA **solo come proposta** nel piano (l'utente decide se tenerli in entrambe le slide o solo nella CTA).
 
 ## 5. Sfondo
 
-- La foto della CTA appartiene alla **famiglia visiva** del carosello (`copertine-e-visual.md` §5): la stessa serie degli sfondi neutri, oppure una foto a tema sfocata e scura. Cercala sul web come le altre (`ricerca-immagini-web.md`).
+- La foto della CTA appartiene alla **famiglia visiva** del carosello (`copertine-e-visual.md` §5): la stessa serie degli sfondi neutri, oppure una foto a tema sfocata e scura. Soluzione frequente nei caroselli pubblicati: **riprendere l'immagine della copertina** (o della slide precedente) con un ritaglio diverso e più scura, così il carosello si chiude dove era cominciato. Cercala sul web come le altre (`ricerca-immagini-web.md`).
 - Il testo sta a sinistra e in basso: la foto deve essere scura a sinistra e nella metà bassa (le sfumature del modello aiutano).
 - **Non** si usa più la foto della folla dei template, né il segnaposto (cielo e colline) del modello.
 

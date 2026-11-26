@@ -39,12 +39,21 @@ Non usare: Pixabay (qualità troppo variabile), Google Immagini, foto di giornal
    - **Pexels**: l'ID numerico è già nell'indirizzo della pagina (`pexels.com/photo/<descrizione>-<ID>/`), quindi l'URL diretto si costruisce **senza aprire la pagina**: `https://images.pexels.com/photos/<ID>/pexels-photo-<ID>.jpeg?auto=compress&cs=tinysrgb&w=2160`. Import riuscito.
    - **Unsplash**: il link `unsplash.com/photos/<id>/download` **non funziona** (Canva non segue i reindirizzamenti: "fetch_failed"). Serve l'indirizzo `https://images.unsplash.com/photo-<numero>-<codice>`, che si trova solo aprendo la pagina della foto (WebFetch). Se la pagina non si apre, usa Pexels.
    - Dagli ambienti cloud con rete limitata le banche non si raggiungono né con `curl` né con WebFetch (ENOTFOUND): funziona solo la ricerca web (WebSearch), che dà titoli e indirizzi delle pagine. In quel caso usa **Pexels** (URL costruito dall'ID) e scrivi "autore non verificato" nelle note; Unsplash richiede di aprire la pagina e lì non è utilizzabile.
-6. **Per vedere le candidate** (la ricerca dà solo titoli): importale con `upload-asset-from-url` e guarda la miniatura di `get-assets`, oppure mettile nella slide dentro la transazione e guarda la miniatura della pagina. Le candidate scartate restano nei caricamenti: elencale all'utente per il cestino.
+6. **Mai mettere una foto senza averla vista.** Nei test le foto scelte dal solo titolo della ricerca hanno sbagliato soggetto (auto invece di bici), colore (passaporto a colori in una famiglia b/n) o tono (sedia in un piazzale invece che in spiaggia). Per ogni slide con foto importa **almeno 2 candidate** e guardale prima di sceglierne una.
+   **Per vedere le candidate** (la ricerca dà solo titoli): importale con `upload-asset-from-url` e guarda la miniatura di `get-assets`, oppure mettile nella slide dentro la transazione e guarda la miniatura della pagina. Le candidate scartate restano nei caricamenti: elencale all'utente per il cestino.
 5. Per ogni slide tieni **2–3 candidate**: se la prima rende male in slide, passi alla seconda.
 
 Se dopo 3 ricerche il concept non dà risultati buoni, **cambia concept** prima di passare all'AI. I concept troppo letterali o composti ("un secchio sotto tante perdite", "un salvadanaio minuscolo davanti a una montagna di bollette") nelle banche gratuite **spesso non esistono**: funzionano meglio **soggetti singoli e semplici su fondo scuro** che portano lo stesso significato (un rubinetto che gocciola, mani tese nel buio, un salvadanaio solo). Pensa già nel piano a un concept "di riserva" più semplice. Esempi dalla prova: *coltellino svizzero* → coltello nero su nero; *banconote euro in bianco e nero* → monete euro su nero. Per le slide piene di testo preferisci soggetti in basso o piccoli: un soggetto al centro (es. cubetti di ghiaccio) finisce sotto il corpo del testo.
 
 ## 4. Come scegliere
+
+Prima di cercare, controlla `immagini-verificate.md`: se una foto già provata fa al caso tuo, parti da lì.
+
+**Se dopo 2–3 candidate nessuna rispetta concept e famiglia**, non tenere una foto fuori famiglia: ripiega su uno sfondo neutro della famiglia (nero pieno, texture) e dillo nella consegna. Una slide neutra coerente vale più di una foto sbagliata.
+
+**Copertina**: il soggetto deve essere **grande** (almeno il 40% dell'altezza della pagina) e stare nella zona libera dal testo; niente soggetti piccoli o lontani.
+
+**Foto della CTA**: della famiglia visiva (b/n o scurita), mai la foto a colori della copertina se la famiglia è scura.
 
 Una foto va bene se:
 - **rappresenta il concept**, non solo il tema generale (una lente su banconote per "quanto rende davvero", non una generica foto di soldi);

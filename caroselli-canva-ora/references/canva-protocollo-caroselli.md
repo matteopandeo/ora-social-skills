@@ -13,13 +13,13 @@ Tutto ciò che segue è stato **verificato con una prova reale** sui brand templ
 - **Non dichiarare mai salvato** qualcosa prima che il commit sia andato a buon fine.
 - I design non si cancellano via API: i design di servizio (copie intermedie, prove) si segnalano all'utente per il cestino.
 - Gli ID di pagine ed elementi **cambiano a ogni copia/unione**: dopo ogni `merge-designs` rileggi il design. Riconosci gli elementi per tipo, testo e posizione, mai per ID ricordato.
-- **Non usare `add_text` per titoli o corpo** (unica eccezione: la riga "Fonte:", vedi `stile-caroselli.md` §9). `add_text` crea testo 16 px **nero** nel font predefinito: servono due chiamate, `add_text(page_id, text, left:108, top:1250, width:864)` e poi `format_text(font_size:28, color:"#ffffff", text_align:"start")` sul `locator_id` restituito.: crea testo nel font predefinito (il font non si può scegliere via API). Il testo si scrive sempre dentro caselle già formattate dei template.
+- **Non usare `add_text` per titoli o corpo** (unica eccezione: la riga "Fonte:", vedi `stile-caroselli.md` §9). `add_text` crea testo 16 px **nero** nel font predefinito: servono due chiamate, `add_text(page_id, text, left:108, top:1250, width:864)` e poi `format_text(font_size:32, color:"#ffffff", text_align:"start")` sul `locator_id` restituito.: crea testo nel font predefinito (il font non si può scegliere via API). Il testo si scrive sempre dentro caselle già formattate dei template.
 - `autofill-design` non serve: i template carosello non hanno campi autofill (`get-brand-template-dataset` → `{}`).
 
 ## 2. Assemblare il carosello
 
 ### 2.1 Un design di servizio per ogni template usato
-`create-design-from-brand-template(brand_template_id)` **senza** `page_numbers`: è sincrono e restituisce `design.id` (D…), titolo "Copia di …". Senza `page_numbers` la numerazione delle pagine coincide con quella del template e con il `catalogo-pagine.md`.
+`create-design-from-brand-template(brand_template_id)`, di norma **senza** `page_numbers` (ammesso con `page_numbers` se servono poche pagine: ma allora nel `merge-designs` i numeri di pagina sono quelli del design di servizio, rinumerati da 1): è sincrono e restituisce `design.id` (D…), titolo "Copia di …". Senza `page_numbers` la numerazione delle pagine coincide con quella del template e con il `catalogo-pagine.md`.
 
 Subito dopo, per ciascuno:
 - `move-item-to-folder(item_id, FAHZ-Xyh_6Y)`;
@@ -89,8 +89,10 @@ Non si può colorare una parte di casella. Procedura:
    - non cercare mai un testo che hai appena inserito tu con una sostituzione precedente;
    - occhio alle sottostringhe: "non chi è " è contenuto in "non chi è già ";
    - per cambiare un tratto che è solo "." quando ci sono altri punti: sostituisci prima gli altri punti con un segnaposto ("@"), poi il ".", poi riporta "@" a ".".
-5. I tratti in più: sostituiscili con stringa vuota `""` (verificato: il tratto sparisce, anche se giallo). Restano a volte "\n" finali innocui.
-6. Controlla la miniatura e l'altezza della casella nel documento restituito: un "\n" può migrare tra tratti senza effetti visivi.
+5. **Titoli bicolore** (es. OGM p.6 "COSA DEVE FARE L'**ITALIA**?", 3 tratti): mai `replace_text`, sempre `find_and_replace_text` tratto per tratto, poi controlla che il giallo sia rimasto (nel test 03 un `replace_text` ha lasciato il titolo tutto bianco).
+6. **Attenzione a svuotare un tratto giallo che sta prima di testo bianco**: il testo che segue può ereditarne il colore (nel test 07 un intero elenco è diventato giallo). Svuota i tratti in più **partendo dall'ultimo**; se un tratto giallo intermedio non serve, riempilo con una parola della frase invece di svuotarlo; ricontrolla le `textRegions` dopo ogni svuotamento.
+7. I tratti in più: sostituiscili con stringa vuota `""` (verificato: il tratto sparisce, anche se giallo). Restano a volte "\n" finali innocui.
+8. Controlla la miniatura e l'altezza della casella nel documento restituito: un "\n" può migrare tra tratti senza effetti visivi.
 Se la casella non ha tratti gialli, il giallo non si può ottenere: scegli un'altra pagina del catalogo o rinuncia all'evidenziazione e segnalalo.
 
 ### 5.2 Testo che non entra

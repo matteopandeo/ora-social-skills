@@ -29,7 +29,7 @@ Lezioni:
 
 ## 2. Regole della copertina
 
-- **Testo**: 4–14 parole in tutto. TEMA (bianco) + VERDETTO (giallo, il più grande). Facoltativa una riga secondaria di ≤ 90 caratteri: una domanda ("Dove sono le misure per…?") o un'etichetta.
+- **Formula predefinita**: TEMA (bianco) + VERDETTO (giallo, il più grande), 4–14 parole in tutto. Le altre formule (§3) sono ammesse quando il contenuto lo chiede: nella batteria di test 4 copertine su 7 molto performanti non hanno giallo (notizia serif, citazione, contrasto su fondo chiaro), e quelle con notizia o citazione arrivano a 20–28 parole. Facoltativa una riga secondaria di ≤ 90 caratteri: una domanda ("Dove sono le misure per…?") o un'etichetta.
 - **Numero forte** nel testo? Va in alto in serif corsivo grande ("Inflazione al 5,5%").
 - **Maiuscolo** per tema e verdetto; minuscolo solo per serif ed etichette.
 - **Niente "Fonte:"** e niente paragrafi in copertina.
@@ -55,6 +55,18 @@ Lezioni:
 | **I. Domanda** | domanda in maiuscolo con la parte chiave in giallo + seconda domanda più piccola | "PER QUANTO ANCORA SIAMO **DISPOSTI A TOLLERARE** TUTTO QUESTO?" | indignazione, cronaca |
 | **J. Contesto giallo + verdetto bianco** | frase di contesto in giallo minuscolo (più piccola) + verdetto bianco heavy maiuscolo | "Alle risorse devono accompagnarsi le riforme. / CHE OGGI MANCANO COMPLETAMENTE" | quando il verdetto è una negazione o una mancanza |
 | **G. Tesi lunga** | tesi tutta maiuscola su pagina piena con verdetto giallo in coda + ~35 parole di corpo | "GLI SCONTRI, LE AGGRESSIONI… SONO UN **CAMPANELLO D'ALLARME**." | **solo se l'utente la chiede**: è l'eccezione alla regola "≤ 14 parole" |
+
+### Formule viste nella batteria di test (`batteria-test/casi/`, nella repo)
+
+| Formula | Struttura | Caso | Quando |
+|---|---|---|---|
+| **K. Domanda ipotetica + numero gigante** | domanda in seconda persona con il numero enorme in giallo ("hai **215 MILIONI** che fai?") | 08 (6.010 like) | soldi pubblici, scelte di spesa: rende concreto un numero astratto |
+| **L. Oggetto + sticker** | un oggetto quotidiano che fa da metafora (cartellino del prezzo, flacone di sciroppo) con un'etichetta/sticker che porta la domanda ("+40,00 €" / "BASTA?"; "E PASSA TUTTO?") | 05, 02 | bonus e misure "palliative": l'oggetto deve essere un'immagine (utente, web o AI), lo sticker si fa con un'etichetta del template |
+| **M. Contrasto "tutti parlano di X, nessuno di Y"** | due frasi in contrapposizione, anche su fondo chiaro con testo blu scuro, senza giallo | 09 | quando il punto è un tema ignorato |
+| **N. Persona + titolo + citazione** | foto della persona (fornita dall'utente), titolo, citazione tra virgolette (« … »), anche 20–28 parole | 13, 14 | dichiarazioni di politici o esperti: **solo con foto dell'utente** |
+| **O. Titolo barrato** | parola o titolo barrato (`format_text strikethrough`) corretto da una parola nuova, anche scritta a mano | 12 | proposte di abolizione o "correzione" di una misura |
+| **P. Domanda binaria a due colori** | "X O Y?" con le due alternative in bianco e giallo | 10 | scelte di campo (difesa europea, alleanze) |
+| **Q. Soggetto ripetuto / serie** | lo stesso soggetto ripetuto in griglia (volti con lucchetti) o un'illustrazione di serie ripresa in ogni slide | 04, 06 | campagne o rubriche: chiedi all'utente se esiste già una serie |
 
 Copertine **senza foto** sono ammesse anche per la cronaca forte, non solo per i temi delicati, purché lo sfondo sia di una famiglia brand (§5: nero + oro, gradiente con grana).
 
@@ -108,6 +120,8 @@ Ogni slide ha la sua immagine, pensata per **quella** slide. Metodo:
    - **Famiglie già usate dal team** (caroselli pubblicati): **nero + oro** (texture di cemento, diagonali, pennellate, carta piegata, strisce gialle solo negli angoli, mai sotto il testo), oppure **gradiente scuro ambra/verde-acqua con grana**, identico su tutte le slide. Si possono ricreare cercando texture simili sul web (`ricerca-immagini-web.md`). Variante: lo stesso fondo su tutte le slide, oppure 4–5 texture diverse della stessa palette.
    - **Caroselli solo tipografici** (nessuna foto, solo fondi della famiglia) sono una scelta legittima per i caroselli lunghi di argomentazione: decidilo nel piano.
    - **Barra gialla verticale** facoltativa: rettangolo #ffd957 di ~8 px di larghezza a x ≈ 56, alto quanto il blocco titolo+corpo (`insert_shape`), come nel carosello sul DDL antisemitismo.
+   - **Altre famiglie viste nella batteria**: colori pieni diversi per slide (05); nero pieno con una foto in bianco e nero di lato o in basso (07); sfondo neutro alternato alle foto e ripetuto a distanza (14); fondo chiaro con testo blu scuro (09). La chiusura spesso **riprende l'immagine della copertina** o della slide precedente, sfocata o più scura.
+   - **Collage di screenshot** (commenti social, titoli di giornale, come nel caso 01): non si cercano sul web e non si inventano: chiedili all'utente.
    - Ritmo consigliato: enfasi nelle slide chiave (copertina, dato forte, conseguenza, chiusura), neutri abbinati nelle slide di testo denso.
 
 ## 6. Dal concept alla foto (stock → AI)
