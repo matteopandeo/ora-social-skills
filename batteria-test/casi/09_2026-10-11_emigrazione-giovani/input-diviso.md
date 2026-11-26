@@ -63,7 +63,3 @@ L’Italia ha bisogno di politiche
 concrete per attrare lavoratori
 altamente formati per tornare a
 crescere ORA!
-Iscriviti e partecipa
-per approfondire e sostenere
-le nostre proposte.
-LINK IN BIO

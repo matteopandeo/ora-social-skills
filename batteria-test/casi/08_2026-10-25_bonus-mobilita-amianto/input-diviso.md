@@ -37,7 +37,3 @@ Gli investimenti sulle
 strutture pubbliche
 salvano vite e restano
 patrimonio del Paese.
-Iscriviti e partecipa
-per approfondire e sostenere
-le nostre proposte.
-LINK IN BIO

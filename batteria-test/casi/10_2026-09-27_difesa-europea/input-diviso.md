@@ -62,7 +62,3 @@ degli ultimi giorni:
 l’Europa si deve assumere
 la piena responsabilità
 della propria difesa
-Iscriviti e partecipa
-per approfondire e sostenere
-le nostre proposte.
-LINK IN BIO

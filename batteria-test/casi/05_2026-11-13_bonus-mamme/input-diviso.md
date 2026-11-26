@@ -17,42 +17,25 @@ tutti insieme
 2027
 100€ al mese
 pagati ogni tre mesi
-Per le madri con almeno due
-figli e un reddito da lavoro fino
-a 40mila euro.
+Per le madri con almeno due figli e un reddito da lavoro fino a 40mila euro.
 
 Slide 3
 IL QUARTO
 CAMBIO
 IN TRE ANNI
-Dal 2027 sparisce lo sconto sui
-contributi per le madri con tre
-figli e un contratto stabile. Al
-suo posto un bonus di 1.200
-euro, solo sotto i 40mila.
-Chi ha più figli ci perde.
-E chi supera i 40mila, anche di
-un euro, perde tutto.
+Dal 2027 sparisce lo sconto sui contributi per le madri con tre figli e un contratto stabile. Al suo posto un bonus di 1.200 euro, solo sotto i 40mila.
+Chi ha più figli ci perde. E chi supera i 40mila, anche di un euro, perde tutto.
 Restano fuori
-madri con un figlio disoccupate
-lavoratrici domestiche tutti i padri
+madri con un figlio
+disoccupate
+lavoratrici domestiche
+tutti i padri
 
 Slide 4
 SERVONO
 congedi paritari
-Cinque mesi alla madre e
-cinque al padre,
-pagati al 100% e non cedibili
+Cinque mesi alla madre e cinque al padre, pagati al 100% e non cedibili
 nidi dove mancano
-Al Sud oggi c’è un posto al nido
-ogni cinque bambini
+Al Sud oggi c’è un posto al nido ogni cinque bambini
 un fondo stabile
-I soldi dei bonus spostati su
-servizi e congedi, non su una
-tantum che cambiano ogni anno
-
-Slide 5
-Iscriviti e partecipa
-per approfondire e sostenere
-le nostre proposte.
-LINK IN BIO
+I soldi dei bonus spostati su servizi e congedi, non su una tantum che cambiano ogni anno

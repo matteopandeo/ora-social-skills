@@ -1,9 +1,9 @@
-BONUS MAMME BONUS MAMME +40,00 € ogni mese BASTA? cosa cambia davvero?
+Bonus mamme: +40,00 € ogni mese. Basta? Cosa cambia davvero?
 
-IL BONUS SALE, MA A TAPPE 2026 60€ al mese solo a dicembre, tutti insieme 2027 100€ al mese pagati ogni tre mesi Per le madri con almeno due figli e un reddito da lavoro fino a 40mila euro.
+Il bonus sale, ma a tappe. Nel 2026 sono 60€ al mese, solo a dicembre, tutti insieme. Nel 2027 diventano 100€ al mese, pagati ogni tre mesi. Per le madri con almeno due figli e un reddito da lavoro fino a 40mila euro.
 
-IL QUARTO CAMBIO IN TRE ANNI Dal 2027 sparisce lo sconto sui contributi per le madri con tre figli e un contratto stabile. Al suo posto un bonus di 1.200 euro, solo sotto i 40mila. Chi ha più figli ci perde. E chi supera i 40mila, anche di un euro, perde tutto. Restano fuori madri con un figlio disoccupate lavoratrici domestiche tutti i padri
+Il quarto cambio in tre anni. Dal 2027 sparisce lo sconto sui contributi per le madri con tre figli e un contratto stabile. Al suo posto un bonus di 1.200 euro, solo sotto i 40mila. Chi ha più figli ci perde. E chi supera i 40mila, anche di un euro, perde tutto.
 
-SERVONO congedi paritari Cinque mesi alla madre e cinque al padre, pagati al 100% e non cedibili nidi dove mancano Al Sud oggi c’è un posto al nido ogni cinque bambini un fondo stabile I soldi dei bonus spostati su servizi e congedi, non su una tantum che cambiano ogni anno
+Restano fuori: madri con un figlio, disoccupate, lavoratrici domestiche, tutti i padri.
 
-Iscriviti e partecipa per approfondire e sostenere le nostre proposte. LINK IN BIO
+Servono congedi paritari: cinque mesi alla madre e cinque al padre, pagati al 100% e non cedibili. Servono nidi dove mancano: al Sud oggi c’è un posto al nido ogni cinque bambini. Serve un fondo stabile: i soldi dei bonus spostati su servizi e congedi, non su una tantum che cambiano ogni anno.

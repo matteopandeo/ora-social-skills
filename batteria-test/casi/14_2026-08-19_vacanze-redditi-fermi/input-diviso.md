@@ -1,5 +1,4 @@
 Slide 1
-ANSAit
 Boldrin:
 7 milioni di italiani a
 casa senza vacanze
@@ -70,7 +69,3 @@ Slide 6
 Da trent’anni l’Italia non
 cresce e ogni estate aiuta
 a confermarlo
-Iscriviti e partecipa
-per approfondire e sostenere
-le nostre proposte.
-LINK IN BIO

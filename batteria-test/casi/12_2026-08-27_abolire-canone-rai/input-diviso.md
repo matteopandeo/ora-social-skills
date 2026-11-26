@@ -3,7 +3,6 @@ PATRIMONIALE
 SULLA TV
 CANONE
 RAI
-Rai
 
 Slide 2
 dal 1° ottobre
@@ -58,7 +57,3 @@ FISCALE PIÙ SEMPLICE
 E COERENTE
 è ORA! di abolire
 il canone RAI
-Iscriviti e partecipa
-per approfondire e sostenere
-le nostre proposte.
-LINK IN BIO

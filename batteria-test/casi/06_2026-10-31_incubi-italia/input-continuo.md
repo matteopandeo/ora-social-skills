@@ -1,17 +1,17 @@
-7 cose CHE FANNO PAURA
+7 cose che fanno paura.
 
-pensioni IMMORTALI Una spesa che dissangua il Paese
+Pensioni immortali: una spesa che dissangua il Paese.
 
-il fisco MIETITORE Tasse da morire per chi lavora e fa impresa
+Il fisco mietitore: tasse da morire per chi lavora e fa impresa.
 
-bonus PER SEMPRE Regali a pochi e zero investimenti sul futuro
+Bonus per sempre: regali a pochi e zero investimenti sul futuro.
 
-imprese MUMMIFICATE Sussidi eterni per tenere in vita imprese improduttive
+Imprese mummificate: sussidi eterni per tenere in vita imprese improduttive.
 
-la grande FUGA DEI CERVELLI I talenti scappano da un Paese zombificato
+La grande fuga dei cervelli: i talenti scappano da un Paese zombificato.
 
-stipendi FANTASMA Salari da fame, costo della vita mostruoso
+Stipendi fantasma: salari da fame, costo della vita mostruoso.
 
-la ragnatela DELLA BUROCRAZIA Cittadini e imprese intrappolati
+La ragnatela della burocrazia: cittadini e imprese intrappolati.
 
-QUESTI INCUBI DURANO DA DECENNI È ORA! di farli finire.
+Questi incubi durano da decenni. È ORA! di farli finire.
