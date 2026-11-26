@@ -45,5 +45,7 @@ I caroselli prodotti dai test vanno nella cartella post prodotti con il titolo `
 
 ## Regole
 
+- **Caso 07 non del tutto alla cieca**: la sua copertina pubblicata ("UN'ALTRA MANOVRA / SENZA UNA STRATEGIA PER CRESCERE") è anche in `caroselli-canva-ora/references/copertine-migliori/05-manovra-crescita.webp`. Valuta la copertina del 07 sui suoi meriti, senza premiare la somiglianza.
+
 - I testi e le immagini dei caroselli pubblicati sono materiale di valutazione: la skill **non** deve riusare queste immagini nei caroselli che produce.
 - `fonte.txt` riporta i testi come pubblicati, senza correzioni né verifica dei dati.

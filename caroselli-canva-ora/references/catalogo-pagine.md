@@ -18,7 +18,7 @@ Come usarlo:
 - Locator id = `<PageId>-<ElementId>`; gli ID pagina/elemento NON sono stabili tra copie diverse del template: rileggere sempre con read-design dopo create-design-from-brand-template.
 - Font (fontRef): `YAFdJjbTu24,1` = sans condensed heavy (titoli maiuscoli stile Anton/Archivo Black), `YAGdS-jzDEo,0` = sans grotesque (body, bold per enfasi), `YACgEdYQidM,0` = serif (kicker/titoli serif), `YACgEcYqQ-A,0` = condensed bold (titoli tipo "NON CHI E' PRECARIO"), `YAEtW56nQTQ,0` = handwritten (etichette a mano).
 - Giallo accento ORA!: `#ffd957`. Testo chiaro: `#ffffff` / `#fafafa` / `#fffffa`. Marker neri: shape nera `#000000` dietro testo bianco.
-- Stima capacita': carattere medio ~0.50 x fontSize (grotesque), ~0.42 x fontSize (condensed heavy/Anton), ~0.45 x (serif). Sono stime a +/-15%.
+- Stima capacita': carattere medio ~0.50 x fontSize (grotesque), **~0.62 x fontSize per il heavy dei titoli e dei verdetti (`YAFdJjbTu24,1`, maiuscolo)** — verificato nella batteria di test, la vecchia stima 0.42 era sbagliata e faceva andare a capo i verdetti —, ~0.42 x fontSize solo per il condensed (`YACgEcYqQ-A,0`, elenco di bonus p.2), ~0.45 x (serif). Sono stime a +/-15%.
 - Regola per il giallo: `format_text` non colora sottostringhe. Solo `find_and_replace_text` su box che hanno GIA' run gialli preserva la formattazione del run in cui cade `find_text`. Quindi: il testo di sostituzione va messo DENTRO il run giallo (find_text = intero run giallo esistente, es. "precario") e il testo bianco nei run bianchi. Il numero e la posizione dei run gialli e' fissa: non si puo' aggiungerne.
 
 ---------------------------------------------------------------------

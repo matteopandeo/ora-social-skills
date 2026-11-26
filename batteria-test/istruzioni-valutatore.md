@@ -11,6 +11,8 @@ Valuti un carosello prodotto dalla skill `caroselli-canva-ora` per un caso della
 
 Nota: valuta solo rispetto a ciò che l'esecutore aveva: il file di input indicato. Informazioni presenti solo in `fonte.txt` (per esempio fonti citate nella descrizione del post) non vanno pretese nel carosello prodotto.
 
+Nota: lo sfondo di pagina delle pagine bonus p.2–5 non si può eliminare via API; se è **completamente coperto** (rettangolo nero + nuova foto) non è un errore e non va penalizzato.
+
 Nota: il carosello di test ha **due copertine** in testa (le due proposte del piano): valuta la migliore delle due come copertina e la seconda solo come alternativa.
 
 ## Cosa scrivere

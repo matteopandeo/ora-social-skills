@@ -113,7 +113,7 @@ Comportamento predefinito: **il testo dell'utente resta intatto**. Sono ammessi 
   - **confronto narrativo**: lo stesso numero ripetuto in giallo su slide consecutive, oppure una parola-perno ("INTANTO", "MA ALLORA") che apre la slide del contrasto (casi 08, 09, 11, 12);
   - **nota di cautela**: card tratteggiata o nota con asterisco quando il dato va interpretato (caso 09). Non servono grafici veri: bastano numeri grandi.
 - Ogni **dato numerico** ha la sua riga **"Fonte: …"** (piccola, in basso, sopra la zona del logo). Più fonti: "Fonti: Eurostat; ISTAT".
-- I template 3:4 non hanno una casella per la fonte: è l'**unica eccezione** in cui si usa `add_text` (28 px, bianco, a sinistra, left 108, top ≈ 1250, larghezza 864, sopra il logo). Se la fonte non è ancora nota, segnaposto "Fonte: [da inserire]" e segnalalo nella consegna.
+- I template 3:4 non hanno una casella per la fonte: è l'**unica eccezione** in cui si usa `add_text` (32 px, bianco, a sinistra, left 108, top ≈ 1250, larghezza 864, sopra il logo). Se la fonte non è ancora nota, segnaposto "Fonte: [da inserire]" e segnalalo nella consegna.
 - Numeri concreti e confrontabili (54,2% contro 70,8% UE; 700 milioni l'anno → 270 mila beneficiari).
 - Se l'utente fornisce un numero senza fonte, **chiedi la fonte** nel piano; non inventarla mai.
 
