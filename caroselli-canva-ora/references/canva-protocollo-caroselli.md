@@ -13,7 +13,7 @@ Tutto ciò che segue è stato **verificato con una prova reale** sui brand templ
 - **Non dichiarare mai salvato** qualcosa prima che il commit sia andato a buon fine.
 - I design non si cancellano via API: i design di servizio (copie intermedie, prove) si segnalano all'utente per il cestino.
 - Gli ID di pagine ed elementi **cambiano a ogni copia/unione**: dopo ogni `merge-designs` rileggi il design. Riconosci gli elementi per tipo, testo e posizione, mai per ID ricordato.
-- **Non usare `add_text` per titoli o corpo** (unica eccezione: la riga "Fonte:", vedi `stile-caroselli.md` §9): crea testo nel font predefinito (il font non si può scegliere via API). Il testo si scrive sempre dentro caselle già formattate dei template.
+- **Non usare `add_text` per titoli o corpo** (unica eccezione: la riga "Fonte:", vedi `stile-caroselli.md` §9). `add_text` crea testo 16 px **nero** nel font predefinito: servono due chiamate, `add_text(page_id, text, left:108, top:1250, width:864)` e poi `format_text(font_size:28, color:"#ffffff", text_align:"start")` sul `locator_id` restituito.: crea testo nel font predefinito (il font non si può scegliere via API). Il testo si scrive sempre dentro caselle già formattate dei template.
 - `autofill-design` non serve: i template carosello non hanno campi autofill (`get-brand-template-dataset` → `{}`).
 
 ## 2. Assemblare il carosello
@@ -79,14 +79,21 @@ Fino al commit le modifiche sono invisibili agli altri (e all'editor dell'utente
 Non si può colorare una parte di casella. Procedura:
 1. Leggi le `textRegions` della casella: es. `[bianco "Partiamo dal dire che … riguarda "] [giallo "solo chi viene assunto o confermato"] [bianco " con contratto "] …`.
 2. Prepara il testo nuovo spezzato negli **stessi tratti**: bianco – giallo – bianco – giallo – … Il numero di pezzi gialli del testo nuovo deve essere ≤ a quello della casella.
-3. Per ogni tratto: `find_and_replace_text(locator_id, find_text:<testo esatto del tratto>, replace_text:<pezzo nuovo>)`. Procedi dal primo all'ultimo; `find_text` deve essere esatto e univoco nella casella.
-4. I tratti in più: sostituiscili con stringa vuota (o accorpali al tratto bianco vicino).
-5. Controlla la miniatura: un "\n" può migrare tra tratti senza effetti visivi.
+3. Per ogni tratto: `find_and_replace_text(locator_id, find_text:<testo esatto del tratto>, replace_text:<pezzo nuovo>)`. Copia `find_text` **sempre dalle `textRegions` lette**, mai dal catalogo (apostrofi tipografici ’ e piccole differenze).
+4. **Attenzione: `find_and_replace_text` sostituisce TUTTE le occorrenze** di `find_text` nella casella, non solo la prima. Quindi:
+   - sostituisci **per primi** i tratti corti o ambigui (", ", ".", " e ", " del "), finché sono ancora unici;
+   - non cercare mai un testo che hai appena inserito tu con una sostituzione precedente;
+   - occhio alle sottostringhe: "non chi è " è contenuto in "non chi è già ";
+   - per cambiare un tratto che è solo "." quando ci sono altri punti: sostituisci prima gli altri punti con un segnaposto ("@"), poi il ".", poi riporta "@" a ".".
+5. I tratti in più: sostituiscili con stringa vuota `""` (verificato: il tratto sparisce, anche se giallo). Restano a volte "\n" finali innocui.
+6. Controlla la miniatura e l'altezza della casella nel documento restituito: un "\n" può migrare tra tratti senza effetti visivi.
 Se la casella non ha tratti gialli, il giallo non si può ottenere: scegli un'altra pagina del catalogo o rinuncia all'evidenziazione e segnalalo.
 
 ### 5.2 Testo che non entra
 Canva non riduce il testo: la casella cresce verso il basso, oltre gli elementi sotto e il logo (verificato: 740 caratteri → altezza da 450 a 1474, fuori pagina).
 - Prima difesa: il **piano**, che rispetta le capienze del catalogo.
+- Dopo aver cambiato un titolo, rileggi la sua nuova altezza nel documento restituito e sposta il corpo con `position_element` a `top titolo + altezza + ~40`.
+- Se un titolo va a capo dove non deve (es. "PATRIMONIALI" ingrandito), allarga la casella con `resize_element` (fino a 864).
 - Se sfora di poco: `format_text font_size` −4/−8 px (mai sotto 44 px per il corpo e 64 px per i titoli) oppure sposta in alto con `position_element`.
 - Se sfora davvero: **dividi su un'altra slide** (aggiungendo una pagina con `merge-designs`), non accorciare oltre il minimo concordato.
 - Card con testo dentro (`shape` con `textContents`): la card cresce ma gli elementi vicini non si spostano → riposiziona con `position_element`.
@@ -113,14 +120,14 @@ Canva non riduce il testo: la casella cresce verso il basso, oltre gli elementi 
 
 I template 3:4 non hanno la freccia: va disegnata su tutte le slide tranne l'ultima, in basso a destra, fuori dalla zona del logo (x 376–704).
 
-Posizione: `left 952, top 1331, 76×76`. Bianca (#ffffff) su fondo scuro, nera (#000000) su fondo giallo/chiaro.
+Posizione: `left 952, top 1331, 76×76`. **Verificata** nel carosello di prova del 26/11/2026: la variante a contorno funziona (cerchio vuoto). Bianca (#ffffff) su fondo scuro, nera (#000000) su fondo giallo/chiaro.
 
 Due forme, poi raggruppate:
 1. Cerchio (contorno): `insert_shape(page_id, left:952, top:1331, width:76, height:76, view_box_width:100, view_box_height:100, path:"M50 4 A46 46 0 1 1 49.99 4 Z", stroke_color:"#ffffff", stroke_weight:5)` senza `color`.
 2. Freccia: `insert_shape(page_id, left:952, top:1331, width:76, height:76, view_box_width:100, view_box_height:100, path:"M26 45 H56 V32 L76 50 L56 68 V55 H26 Z", color:"#ffffff")`.
-3. `group_elements` con i due `locator_id`.
+3. `group_elements` con i due `locator_id`, in una **chiamata successiva** (i `locator_id` delle forme si conoscono solo dalla risposta dell'inserimento).
 
-Non verificato: se il cerchio risulta pieno invece che a contorno, usa la variante piena (cerchio `color:"#ffffff"` + freccia `color:"#000000"`). Dopo la prima esecuzione riuscita, **annota qui** la variante che funziona e, se possibile, copia la freccia già fatta invece di ridisegnarla.
+Su fondo giallo/chiaro usa le stesse forme in nero (#000000).
 
 ## 8. Pulizia delle pagine
 

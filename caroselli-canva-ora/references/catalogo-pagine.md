@@ -7,6 +7,8 @@ Catalogo letto il 26/11/2026 da copie dei tre template sorgente (nessun template
 Come usarlo:
 - Per scegliere la pagina, parti dalla tabella **Catalogo per funzione** in fondo, poi leggi la scheda della pagina per le capienze.
 - Gli ID tra apici inversi (`-LB…`, `PB…`) sono quelli della lettura di riferimento: **cambiano a ogni copia**. Servono solo a capire di quale elemento si parla; nel design reale riconosci l'elemento da tipo, testo, posizione e dimensione.
+- I testi citati qui possono differire leggermente da quelli reali (apostrofi tipografici ’, spazi, tratti): per `find_and_replace_text` copia sempre il testo dalle `textRegions` lette, mai da qui.
+- Capienze corrette dalla prova reale: titolo heavy di OGM p.6 a 74,7 px ≈ **20 caratteri maiuscoli per riga** (non 24); elenco condensato di bonus p.2 a 85 px ≈ **21 caratteri per riga**. Posizione del logo: top 1319 su bonus p.1–5, 1335 su OGM, 1332 (271×83) su bonus p.6.
 - Le capienze sono stime (±15%) calcolate da larghezza della casella e corpo del testo. Nel dubbio, sta' sotto la stima e controlla la miniatura.
 - Quando una pagina si comporta in modo diverso da quanto scritto qui, correggi la scheda.
 

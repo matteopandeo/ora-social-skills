@@ -9,6 +9,7 @@ Report grezzi prodotti durante la progettazione della skill `caroselli-canva-ora
 | `capacita-mcp-canva.md` | mappa degli strumenti del connettore Canva |
 | `skill-del-team.md` | convenzioni, regole e protocolli delle skill del team (cartella `../03-ORA-e-Canva/`) |
 | `test-tecnico.md` | prova reale su copie usa-e-getta: unione pagine, testo, immagini, commit, export |
+| `prova-carosello-patrimoniali.md` | primo carosello reale costruito con la skill (26/11/2026) e correzioni emerse |
 
 Il catalogo delle pagine è stato spostato direttamente nella skill: `caroselli-canva-ora/references/catalogo-pagine.md`.
 
