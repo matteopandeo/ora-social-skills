@@ -42,7 +42,7 @@ Il blocco CTA è allineato a sinistra a x 108, tra y ≈ 995 e 1277, come in tut
 
 ## 4. Come scrivere commento e slogan
 
-- **Commento** (≤ ~75 caratteri, 3 righe): la frase che chiude il ragionamento, presa dal testo dell'utente se c'è (la sua ultima slide o la sua tesi), altrimenti scritta da te e segnalata nel piano. Es.: "Tassare i patrimoni ha senso solo se serve a ridurre le tasse sui redditi."
+- **Commento** (≤ ~60 caratteri a 56 px nella casella originale da 596 px; fino a ~75 caratteri portando subito la casella a 720 px e il corpo a 52 px: verificato; massimo 3 righe): la frase che chiude il ragionamento, presa dal testo dell'utente se c'è (la sua ultima slide o la sua tesi), altrimenti scritta da te e segnalata nel piano. Es.: "Tassare i patrimoni ha senso solo se serve a ridurre le tasse sui redditi."
 - **Slogan** (≤ ~30–35 caratteri, 2 righe, heavy): il verdetto finale, breve, nello stile dei verdetti di copertina. Es.: "Meno slogan, più serietà".
 - Il team vuole **2–3 parole dello slogan in giallo**. Vincolo tecnico: nel modello lo slogan è tutto bianco (un solo tratto), quindi via API puoi solo renderlo **tutto bianco** o **tutto giallo** (`format_text`). Finché nel modello non c'è un tratto giallo, lascia lo slogan bianco e scrivi all'utente che le 2–3 parole gialle vanno colorate a mano nell'editor (oppure che basta colorare una volta di giallo l'ultima parola dello slogan nel modello `DAHbZG4u9gU`: da lì in poi la skill sostituisce i tratti con `find_and_replace_text` mantenendo il giallo).
 - Se l'ultima slide dell'utente contiene già commento e verdetto, puoi spostarli nella CTA **solo come proposta** nel piano (l'utente decide se tenerli in entrambe le slide o solo nella CTA).
@@ -57,11 +57,12 @@ Il blocco CTA è allineato a sinistra a x 108, tra y ≈ 995 e 1277, come in tut
 
 1. Nell'unione delle pagine (protocollo §2), l'ultimo blocco è: `merge-designs(type:"modify_existing_design", design_id:<carosello>, operations:[{type:"insert_pages", source:{type:"design", design_id:"DAHbZG4u9gU", page_numbers:[2]}}])`. È un design, quindi va bene come sorgente diretta; **non si modifica mai** (nessuna transazione di modifica su `DAHbZG4u9gU`).
 2. Nella transazione del carosello, sull'ultima pagina:
-   - `replace_text` sul commento e sullo slogan (caselle monocolore);
-   - `update_fill` + `crop_media` sulla forma di sfondo con la foto scelta; se serve, scurisci (rettangolo nero dietro + opacità, `ricerca-immagini-web.md` §5);
+   - `replace_text` sul commento e sullo slogan (caselle monocolore); se il commento supera ~60 caratteri, nella stessa chiamata `resize_element` width 720 e `format_text` font_size 52;
+   - `update_fill` + `crop_media` sulla forma di sfondo (una sola forma 1081×1440 con riempimento immagine vuoto nel modello) con la foto scelta; se riusi la foto di un'altra slide, usa un ritaglio diverso; se serve, scurisci (rettangolo nero dietro + opacità, `ricerca-immagini-web.md` §5);
    - controlla che il commento non superi 3 righe e lo slogan 2 (`format_text font_size` −4/−8 se sfora di poco);
    - note del relatore: testo della slide + fonte della foto.
-3. Le note del modello contengono istruzioni di compilazione: sostituiscile.
+3. Le note del modello contengono istruzioni di compilazione (verificato): sostituiscile sempre con `replace_speaker_notes`.
+4. Se aggiungi il rettangolo nero per scurire: `insert_shape` lo mette in cima, quindi serve una chiamata successiva con `layer_element back`.
 
 ---
 
