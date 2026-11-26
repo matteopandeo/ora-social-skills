@@ -20,7 +20,7 @@ Palette osservata: bianco #ffffff / #fafafa, giallo ORA! **#ffd957**, nero #0000
 
 Il carosello ORA! tipico (esplicativo, commento a una notizia, proposta) segue questo arco:
 
-1. **Copertina / gancio**: ferma lo scroll (notizia + "ma il punto è" + domanda o verdetto; oppure slogan; oppure meme/metafora visiva).
+1. **Copertina / gancio**: ferma lo scroll: TEMA bianco + VERDETTO giallo enorme su un'immagine-metafora (`copertine-e-visual.md`).
 2. **Contesto o provocazione**: perché ne parliamo, cosa sta succedendo.
 3. **2–4 slide di problema / dati / spiegazione**: un'idea per slide.
 4. **Confronto** (facoltativo): due categorie, prima/dopo, noi/loro, dato italiano vs media UE.
@@ -33,8 +33,7 @@ Lunghezza: segui il contenuto, indicativamente **6–12 slide**, **massimo 16**.
 
 | Funzione | A cosa serve | Parole indicative |
 |---|---|---|
-| Copertina notizia | titolo della testata (serif) + "ma il punto è" + gancio enorme | 15–25 |
-| Copertina slogan | 2–4 parole enormi in maiuscolo + sottotitolo su box nero | 5–15 |
+| Copertina | TEMA bianco + VERDETTO giallo enorme (+ riga breve) su immagine-metafora: vedi `copertine-e-visual.md` | 4–14 |
 | Contesto / premessa | testo corpo + eventuale elenco in anafora ("NON CHI…") | 35–75 |
 | Spiegazione | 2–3 paragrafi brevi, 1–2 parole gialle per paragrafo | 35–75 |
 | Dati | titolo + 2–3 numeri in giallo grassetto + riga Fonte | 25–70 |
@@ -93,7 +92,7 @@ Comportamento predefinito: **il testo dell'utente resta intatto**. Sono ammessi 
 
 - **1–2 parole o frasi brevi per paragrafo/slide** in giallo #ffd957 grassetto: il concetto chiave, il numero, la parola che regge l'argomento. Mai frasi intere, mai più di 2 per paragrafo.
 - Nei titoli: una parola gialla (es. "COSA DEVE FARE L'**ITALIA**?").
-- Vincolo tecnico: il giallo su una parte di casella **si ottiene solo** su caselle che hanno già un tratto giallo, sostituendo i pezzi con `find_and_replace_text` (vedi `canva-protocollo-caroselli.md` §5). Per questo il piano sceglie pagine con caselle bicolore quando serve l'evidenziazione.
+- Vincolo tecnico: il giallo su una **parte** di casella si ottiene solo su caselle che hanno già un tratto giallo, sostituendo i pezzi con `find_and_replace_text` (vedi `canva-protocollo-caroselli.md` §5). Una casella **intera** si può invece colorare di giallo con `format_text` (verdetti di copertina, titoli brevi). Per questo il piano sceglie pagine con caselle bicolore quando serve l'evidenziazione nel corpo.
 
 ## 9. Dati e fonti
 
@@ -104,14 +103,11 @@ Comportamento predefinito: **il testo dell'utente resta intatto**. Sono ammessi 
 
 ## 10. Copertina
 
-Formule (in ordine di uso nei migliori caroselli):
-1. **Notizia + "ma il punto è" + domanda**: titolo della testata (serif) → "ma il punto è" su box nero → domanda enorme in maiuscolo.
-2. **Domanda binaria**: "PIÙ X O PIÙ Y?".
-3. **Slogan/verdetto**: "BASTA IDEOLOGIA" + sottotitolo su box nero.
-4. **Notizia + verdetto giallo enorme**: "Approvato il Truffarellum" → "IL TUO VOTO NON CONTA" (formula Truffarellum).
-5. **Numero + costo**: "PER 5 MILIONI DI ITALIANI VOTARE HA UN GRANDE COSTO".
-
-Copertina: 5–25 parole, una sola idea, niente fonte sulla copertina (salvo la testata citata).
+Le regole della copertina, le 5 formule tratte dalle copertine migliori e come costruirle con i template sono in **`copertine-e-visual.md`**. In sintesi:
+- TEMA bianco (1–3 parole) + VERDETTO giallo enorme (2–5 parole), ≤ 14 parole in tutto, interlinea strettissima, testo come elemento principale;
+- al massimo una riga secondaria breve (domanda o etichetta), mai un paragrafo;
+- un'immagine-metafora concreta dietro, con zone scure per il testo;
+- sempre 2 proposte nel piano.
 
 ## 11. Chiusura e CTA
 
@@ -124,18 +120,18 @@ Ultima slide, sempre:
 
 ## 12. Visual
 
-Gerarchia obbligatoria (dettagli operativi in `SKILL.md` §6):
+Metodo completo (concept per slide, ricerche stock IT/EN, prompt AI di riserva) in **`copertine-e-visual.md`** §5–6. Gerarchia obbligatoria:
 1. **Immagini fornite dall'utente** al lancio della skill.
-2. **Stock Canva scelto dall'utente**: proponi 2–3 parole chiave per slide; l'utente sceglie nell'editor; tu posizioni e ritagli.
+2. **Stock Canva scelto dall'utente**: per ogni slide proponi un concept e 2–3 ricerche (italiano e inglese); l'utente sceglie nell'editor; tu posizioni e ritagli.
 3. **`generate-image` di Canva**: solo ultima risorsa, perché la qualità è bassa. Nessuna dicitura AI sulle slide.
 
 Regole:
-- **Mai riciclare le foto dei template o dei caroselli di riferimento**: erano legate ai loro argomenti. Ogni foto di template con un soggetto (persone, luoghi, oggetti, piante…) va sostituita o la sua cornice eliminata. Unica eccezione: gli sfondi astratti neutri (bokeh scuro di bonus p.2–5), che non raccontano nessun tema e possono restare.
-- Attenzione alle foto "a strati": alcune pagine (OGM p.1, p.2) usano la stessa foto ritagliata in 2–3 cornici sovrapposte per dare profondità. Si sostituiscono **tutte** con la stessa immagine, oppure si eliminano le cornici in primo piano. Elementi non sostituibili (`isMediaReplaceable:false`, es. il germoglio di OGM p.1) si tengono solo se coerenti con il tema, altrimenti si eliminano.
-- Mai persone reali riconoscibili generate con AI; mai loghi di altri partiti.
-- Mai dedurre chi è una persona da una foto: se serve il nome, chiedilo.
-- Foto scure o scurite: il testo bianco deve restare leggibile. Se una foto è troppo chiara o affollata dietro il testo, segnalalo.
-- Ritaglio: il soggetto non deve finire sotto il testo principale né sotto il logo.
+- **Ogni slide ha un'immagine pensata per il suo contenuto** (metafora, oggetto concreto, gioco di parole letterale, scena divisa per i confronti). Mai foto generiche "a tema" se esiste un'idea migliore.
+- **Mai riciclare le foto dei template o dei caroselli di riferimento**: erano legate ai loro argomenti. Unica eccezione fissa: la foto della folla nella chiusura (§11).
+- **Sfondi neutri** (bokeh scuro di bonus p.2–5, fondo nero astratto) solo per scelta motivata: temi delicati o slide di puro testo che deve respirare.
+- Attenzione alle foto "a strati": alcune pagine (OGM p.1, p.2, ddl p.2) usano la stessa foto ritagliata in 2–3 cornici sovrapposte. Si sostituiscono **tutte** con la stessa immagine, si eliminano le cornici in primo piano, oppure (ddl p.2) si usano per un'immagine divisa. Gli elementi non sostituibili (`isMediaReplaceable:false`, es. il germoglio di OGM p.1) si eliminano se non sono coerenti con il tema.
+- Mai persone reali riconoscibili generate con AI; mai loghi di altri partiti; mai dedurre chi è una persona da una foto.
+- Foto scure o scurite: il testo bianco deve restare leggibile; il soggetto non finisce sotto il testo né sotto il logo.
 
 ---
 

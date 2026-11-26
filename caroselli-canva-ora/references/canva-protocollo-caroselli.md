@@ -71,7 +71,8 @@ Fino al commit le modifiche sono invisibili agli altri (e all'editor dell'utente
 |---|---|---|
 | `replace_text` | sostituisce tutto; **appiattisce i colori** al primo tratto (si perde il giallo) | caselle monocolore (titoli tutti bianchi, etichette, CTA) |
 | `find_and_replace_text` | sostituisce un pezzo **mantenendo colore e peso** del tratto in cui si trova | caselle bicolore: si sostituisce ogni tratto con il suo pezzo nuovo |
-| `format_text` | agisce su **tutta** la casella (niente intervalli) | dimensione (`font_size`), interlinea, allineamento |
+| `format_text` | agisce su **tutta** la casella (niente intervalli) | dimensione (`font_size`), interlinea, allineamento, colore di **tutta** la casella (verdetto giallo in copertina) |
+| `recolor_element` | cambia il colore di una forma | box dietro al testo nel colore forte della foto (copertina formula B) |
 | `resize_element` (testo) | solo larghezza; l'altezza si ricalcola | allargare etichette ed evidenziatori |
 | `update_text_anchoring` | lato che resta fermo quando la casella cresce | casella che deve crescere verso l'alto (non verificato) |
 

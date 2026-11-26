@@ -1,6 +1,6 @@
 # Caroselli di riferimento: cosa imparare da ciascuno
 
-Indice: 1. I brand template sorgente · 2. Gli 8 caroselli storici · 3. Cosa copiare e cosa no
+Indice: 1. I brand template sorgente · 1b. Le copertine migliori · 2. Gli 8 caroselli storici · 3. Cosa copiare e cosa no
 
 I caroselli storici sono **riferimenti di stile** (struttura, tono, densità, formule di copertina e chiusura). Le **pagine** si prendono solo dai 3 brand template sorgente in 3:4 (`catalogo-pagine.md`). Le foto dei riferimenti non si riutilizzano mai: erano legate ai loro argomenti.
 
@@ -18,6 +18,10 @@ Gli esempi qui sotto sono stati scelti dal team come riferimento stilistico prin
 | Approvato il Truffarellum | `EAHbdyefWjQ` | **4:5** | **solo riferimento di stile** (formato diverso): formula di copertina "notizia serif + frase di setup + verdetto giallo enorme", etichetta "LA PROPOSTA DI ORA!", pillole tratteggiate, scala a 3 gradini, chiusura con link al programma |
 
 Template di sistema presenti nell'account (`TEMPLATE_carosello_standard`, `_BLU`, `_VERDE`, `_MARRONE`, "commento notizia", "Il voto è tuo"): **non usarli**, sono vecchi (decisione del team).
+
+## 1b. Le copertine migliori pubblicate
+
+In `references/copertine-migliori/` ci sono le 5 copertine più importanti pubblicate su Instagram, scelte dal team come modello di **creatività**: DDL antisemitismo, inflazione/contributi, poveri/over 65, scuole/attacchi, manovra/crescita. L'analisi completa e le formule sono in `copertine-e-visual.md`. Hanno la precedenza sugli 8 caroselli qui sotto per tutto ciò che riguarda copertina e immagini.
 
 ## 2. Gli 8 caroselli storici
 

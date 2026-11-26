@@ -1,6 +1,6 @@
 ---
 name: "caroselli-canva-ora"
-description: "Crea su Canva i caroselli Instagram di ORA! (3:4, 1080x1440) nello stile dei migliori caroselli del partito, partendo dal testo dell'utente (già diviso per slide o continuo) e dalle sue eventuali immagini. Sceglie per ogni funzione narrativa (copertina, contesto, spiegazione, dati, confronto, proposta, chiusura con CTA) la pagina più adatta dai brand template ORA (OGM, ddl_caccia, bonus_200_euro), le unisce in un unico design, scrive i testi nelle caselle originali mantenendo font, evidenziazioni gialle #ffd957 e logo ((ORA!)) in basso al centro, aggiunge la freccia di avanzamento e lascia testi e immagini sempre modificabili in Canva. Visual in ordine: immagini dell'utente, poi foto stock scelte dall'utente nell'editor Canva su parole chiave proposte, poi generate-image di Canva solo come ultima risorsa. Usala SEMPRE quando l'utente chiede un carosello, delle slide per Instagram, un post a più pagine, o incolla un testo da trasformare in slide, anche se non nomina ORA o Canva. Per le copertine dei reel vale invece ora-canva, per le miniature YouTube copertine-youtube-ora."
+description: "Crea su Canva i caroselli Instagram di ORA! (3:4, 1080x1440) nello stile dei migliori caroselli del partito, partendo dal testo dell'utente (già diviso per slide o continuo) e dalle sue eventuali immagini. Sceglie per ogni funzione narrativa (copertina, contesto, spiegazione, dati, confronto, proposta, chiusura con CTA) la pagina più adatta dai brand template ORA (OGM, ddl_caccia, bonus_200_euro), le unisce in un unico design, scrive i testi nelle caselle originali mantenendo font, evidenziazioni gialle #ffd957 e logo ((ORA!)) in basso al centro, aggiunge la freccia di avanzamento e lascia testi e immagini sempre modificabili in Canva. Propone sempre 2 copertine nello stile delle copertine migliori (tema bianco + verdetto giallo enorme su un'immagine-metafora) e per ogni slide un concept visivo pensato sul contenuto. Visual in ordine: immagini dell'utente, poi foto stock scelte dall'utente nell'editor Canva su parole chiave proposte, poi generate-image di Canva solo come ultima risorsa. Usala SEMPRE quando l'utente chiede un carosello, delle slide per Instagram, un post a più pagine, o incolla un testo da trasformare in slide, anche se non nomina ORA o Canva. Per le copertine dei reel vale invece ora-canva, per le miniature YouTube copertine-youtube-ora."
 ---
 
 # ORA! Caroselli Canva
@@ -8,6 +8,7 @@ description: "Crea su Canva i caroselli Instagram di ORA! (3:4, 1080x1440) nello
 Questa skill trasforma un testo (e le eventuali immagini) dell'utente in un carosello Instagram ORA! su Canva, completamente modificabile. Il lavoro passa sempre da un **piano approvato** prima di toccare Canva.
 
 Leggi i file di `references/` nei momenti indicati:
+- `references/copertine-e-visual.md`: le copertine migliori, le 5 formule di copertina, come costruirle con i template, il metodo del concept visivo per ogni slide. **Prima** di scrivere il piano: è la parte creativa e non si salta.
 - `references/stile-caroselli.md`: struttura, densità, divisione del testo, tono, giallo, fonti, CTA. **Prima** di scrivere il piano.
 - `references/catalogo-pagine.md`: le pagine dei template, cosa contiene ogni casella e quanto testo regge. **Prima** di scegliere le pagine.
 - `references/canva-protocollo-caroselli.md`: le chiamate Canva verificate, i limiti e come aggirarli. **Prima** di toccare Canva.
@@ -43,28 +44,31 @@ Se l'utente ha già dato tutto, non fare domande: passa al piano.
 ## 3. Flusso
 
 ### Passo 1: analisi
-1. Leggi `references/stile-caroselli.md` e `references/catalogo-pagine.md`.
+1. Leggi `references/copertine-e-visual.md`, `references/stile-caroselli.md` e `references/catalogo-pagine.md`, e guarda le copertine in `references/copertine-migliori/` se sono disponibili.
 2. Capisci il tipo di input:
    - **già diviso per slide**: ogni slide è approvata; la mantieni intatta (vedi §4);
    - **continuo**: lo dividi tu secondo `stile-caroselli.md` §5.
 3. Assegna a ogni slide una **funzione** (copertina, contesto, spiegazione, dati, confronto, proposta, chiusura).
-4. Se mancano copertina o chiusura, scrivile tu (formule in `stile-caroselli.md` §10–11).
-5. Elenca le immagini disponibili e associale alle slide.
+4. **Copertina**: prepara **2 proposte** con formule diverse (`copertine-e-visual.md` §2–4): TEMA bianco + VERDETTO giallo, ≤ 14 parole, nessun paragrafo. Se la slide 1 dell'utente è lunga, condensala con le sue parole e sposta il resto, intatto, in una slide 2 (proposta da approvare).
+5. Se manca la chiusura, scrivila tu (`stile-caroselli.md` §11).
+6. **Concept visivo** per ogni slide con immagine (`copertine-e-visual.md` §5–6): parola chiave → metafora/oggetto concreto → 2–3 ricerche stock IT/EN → prompt AI di riserva. Se l'utente ha dato foto, parti dalle sue.
 
 ### Passo 2: piano (da far approvare)
-Mostra **un'unica tabella**, poi aspetta l'approvazione:
+Mostra prima le **2 proposte di copertina** (formula, testo TEMA/VERDETTO/riga secondaria, pagina template, concept + ricerche stock), poi **un'unica tabella** per le slide, poi aspetta l'approvazione:
 
-| # | Funzione | Pagina template | Testo della slide (esatto) | Giallo | Visual | Note |
+| # | Funzione | Pagina template | Testo della slide (esatto) | Giallo | Concept visivo → stock (IT/EN) | Note |
 |---|---|---|---|---|---|---|
-| 1 | Copertina notizia | bonus p.1 | … | "basta" | foto utente `piazza.jpg` | — |
-| 2 | Contesto | bonus p.2 | … | "solo chi viene assunto" | stock: *giovani ufficio*, *contratto firma*, *colloquio lavoro* | refuso corretto: "trà" → "tra" |
+| 2 | Dati | bonus p.3 | … | "tra 26 e 60 miliardi" | forbici che tagliano una banconota → *forbici banconota / scissors cutting banknote* | — |
+| 3 | Spiegazione | OGM p.5 | … | — | monete nel ghiaccio → *monete ghiaccio / coins frozen in ice* | refuso corretto: "trà" → "tra" |
 | … | | | | | | |
-| 8 | Chiusura + CTA | bonus p.6 | … + CTA standard | tutta la sintesi (casella gialla) | stock: *piazza folla*, *volontari banchetto* | CTA standard |
+| 9 | Chiusura + CTA | bonus p.6 | … + CTA standard | tutta la sintesi (casella gialla) | foto folla del template (regola fissa) | CTA standard |
+
+I prompt AI di riserva non vanno nella tabella: li tieni pronti e li proponi solo per le slide dove lo stock fallisce.
 
 Regole del piano:
-- **Pagina template**: scelta dal catalogo per funzione **e** per capienza. Il testo deve stare nella capienza della casella; se non ci sta, dividi su due slide. Scelte di partenza: copertina notizia ddl p.2 o bonus p.1, copertina slogan OGM p.1, contesto OGM p.2, spiegazione OGM p.3/p.5, elenco bonus p.2, dati bonus p.3, confronto OGM p.4, proposta OGM p.6, chiusura bonus p.6. Mai ddl p.3 e OGM p.10 (incomplete).
-- **Giallo**: 1–2 parole per slide, solo in caselle che hanno già tratti gialli (vincolo tecnico).
-- **Visual** per ogni slide che ha una foto: "foto utente <nome>" oppure "stock:" con **2–3 parole chiave** (in italiano, concrete, pensate per lo stock Canva), oppure "nessuna" se la pagina è senza foto.
+- **Pagina template**: scelta dal catalogo per funzione **e** per capienza. Il testo deve stare nella capienza della casella; se non ci sta, dividi su due slide. Copertine: pagina indicata dalla formula in `copertine-e-visual.md` §4 (ddl p.2, bonus p.1, OGM p.6, OGM p.2, OGM p.1). Slide interne, scelte di partenza: contesto OGM p.2, spiegazione OGM p.3/p.5, elenco bonus p.2, dati bonus p.3, confronto OGM p.4, proposta OGM p.6, chiusura bonus p.6. Mai ddl p.3 e OGM p.10 (incomplete).
+- **Giallo**: 1–2 parole per slide in caselle che hanno già tratti gialli; oppure un'intera casella gialla con `format_text` (va bene per un verdetto o un titolo breve, non per il corpo).
+- **Concept visivo** per ogni slide: "foto utente <nome>", oppure concept + 2–3 ricerche stock IT/EN. "Sfondo neutro" solo con un motivo scritto (tema delicato, slide di puro testo che deve respirare). Mai foto generiche "a tema" se esiste una metafora migliore.
 - **Note**: ogni intervento sul testo dell'utente (refuso corretto, testo scritto da te, accorciamento minimo con originale → nuova versione, slide divisa in due), ogni dato senza fonte (chiedila), ogni scelta di CTA diversa dalla standard.
 - Sotto la tabella: numero di slide, template usati, e le domande aperte (solo quelle che bloccano).
 
@@ -82,12 +86,13 @@ Segui `references/canva-protocollo-caroselli.md`:
    - freccia di avanzamento (tutte le slide tranne l'ultima);
    - note del relatore sostituite con il testo completo della slide e la fonte.
    Dopo ogni chiamata **guarda la miniatura**: testo uscito dalla casella, sovrapposizioni, logo coperto, foto sbagliata. Correggi prima di passare alla pagina successiva.
-5. **Slide in attesa di stock**: per ora la foto del template resta al suo posto, ma la slide va nell'elenco del passo 4. Il carosello non si consegna mai con foto dei template che hanno un soggetto (persone, luoghi, oggetti del vecchio tema). Fanno eccezione gli sfondi astratti neutri (il bokeh scuro di bonus p.2–5): possono restare, e nel piano lo scrivi come visual "sfondo neutro del template".
-6. **Anteprima e salvataggio**: mostra le miniature di tutte le pagine (o descrivile una per una se non puoi mostrarle), poi `edit-design` `finalize:"commit"`. Non dire "salvato" prima del commit riuscito.
+5. **Slide in attesa di stock**: per ora la foto del template resta al suo posto, ma la slide va nell'elenco del passo 4. Il carosello non si consegna mai con foto dei template che hanno un soggetto (persone, luoghi, oggetti del vecchio tema). Gli sfondi astratti neutri (bokeh scuro di bonus p.2–5) restano solo dove il piano approvato li ha scelti come "sfondo neutro".
+6. **Copertina**: costruiscila secondo la formula scelta (`copertine-e-visual.md` §4): elimina quello che non serve, ingrandisci e colora le caselle di TEMA e VERDETTO, interlinea stretta, blocco di testo dove l'immagine sarà scura. Controlla la miniatura con particolare cura: è la slide che conta di più.
+7. **Anteprima e salvataggio**: mostra le miniature di tutte le pagine (o descrivile una per una se non puoi mostrarle), poi `edit-design` `finalize:"commit"`. Non dire "salvato" prima del commit riuscito.
 
 ### Passo 4: visual dallo stock e AI
 Salta questo passo se tutte le slide con foto hanno un'immagine dell'utente.
-1. Manda all'utente l'elenco delle slide da completare con le parole chiave del piano: "Apri il carosello, cerca in *Foto* una di queste parole, trascina la foto scelta **sopra la foto di sfondo** della slide. Quando hai finito, scrivimi."
+1. Manda all'utente l'elenco delle slide da completare con concept e ricerche del piano (IT/EN): "Apri il carosello, cerca in *Foto* una di queste parole, trascina la foto scelta **sopra la foto di sfondo** della slide. Quando hai finito, scrivimi."
 2. Quando l'utente ha finito: nuova transazione, rileggi le pagine interessate. Se la foto è entrata nella cornice, sistema il ritaglio (`crop_media`); se è un elemento separato, spostala nella cornice (`update_fill` con il suo `mediaId`) ed elimina l'elemento.
 3. Per le slide dove lo stock non ha dato niente di buono (lo dice l'utente, o la foto è chiaramente di bassa qualità): **ultima risorsa** `generate-image` di Canva. Proponi prima il prompt all'utente (consuma crediti e la qualità è bassa), poi genera, inserisci, ritaglia.
 4. Anteprima delle pagine cambiate → approvazione → commit.
@@ -152,6 +157,8 @@ Mai:
 ## Checklist finale (prima del commit)
 
 - [ ] Piano approvato; carosello 1080×1440 nella cartella giusta, con il titolo convenzionale.
+- [ ] Copertina secondo la formula approvata: TEMA bianco + VERDETTO giallo enorme, ≤ 14 parole, nessun paragrafo, testo su zona scura.
+- [ ] Ogni slide con il suo concept visivo (o sfondo neutro motivato).
 - [ ] Testo dell'utente intatto salvo gli interventi segnalati nel piano.
 - [ ] Ogni casella entro la sua capienza; nessuna sovrapposizione; logo scoperto.
 - [ ] 1–2 parole gialle per slide; maiuscole accentate corrette; niente emoji.
