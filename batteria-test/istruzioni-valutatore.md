@@ -9,6 +9,8 @@ Valuti un carosello prodotto dalla skill `caroselli-canva-ora` per un caso della
 3. Del risultato (`batteria-test/risultati/<data>/<caso>/`): `piano.md` ed `esecuzione.md`.
 4. Il carosello prodotto su Canva: `read-design` con `filter.fields:["page_metadata","thumbnails"]` e `thumbnail_pages` su tutte le pagine; guarda ogni miniatura. Se alcune miniature non sono ancora disponibili, usa `read-design` con `open_transaction:true` e `fields:["design_content","thumbnails"]` 2 pagine alla volta e poi chiudi **sempre** con `edit-design finalize:"cancel"`. Per verificare il testo puoi leggere `design_content`.
 
+Nota: valuta solo rispetto a ciò che l'esecutore aveva: il file di input indicato. Informazioni presenti solo in `fonte.txt` (per esempio fonti citate nella descrizione del post) non vanno pretese nel carosello prodotto.
+
 Nota: il carosello di test ha **due copertine** in testa (le due proposte del piano): valuta la migliore delle due come copertina e la seconda solo come alternativa.
 
 ## Cosa scrivere
