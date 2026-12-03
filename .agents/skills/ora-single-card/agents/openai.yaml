@@ -1,0 +1,14 @@
+interface:
+  display_name: ORA! Single Card
+  short_description: Crea una card Instagram nel formato ORA!
+  default_prompt: Usa $ora-single-card per creare una card Instagram ORA! e chiedimi
+    i dati mancanti.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
