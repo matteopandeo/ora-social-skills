@@ -6,23 +6,33 @@ Si usa **dal tuo computer**: Instagram chiede un account collegato e blocca le c
 
 ## 1. Installazione (una volta)
 
-Nel Terminale del Mac:
+Sul Mac con Python di Homebrew `pip install` diretto è bloccato ("externally-managed-environment"): si usa un ambiente virtuale. Nel Terminale, un comando alla volta:
 
 ```bash
-python3 -m pip install --user instaloader
+python3 -m venv ~/ora-scraper
 ```
 
-Poi salva la sessione del tuo account Instagram (chiede password ed eventuale codice a due fattori; la password non viene salvata, solo la sessione):
+```bash
+source ~/ora-scraper/bin/activate
+```
+
+```bash
+pip install instaloader
+```
+
+Poi salva la sessione del tuo account Instagram, scrivendo il **tuo** nome utente al posto di `TUO_UTENTE` (chiede password ed eventuale codice a due fattori; la password non viene salvata, solo la sessione):
 
 ```bash
 instaloader --login TUO_UTENTE
 ```
 
-Usa il tuo account personale o quello del team, non quello di ORA! se non vuoi rischiare blocchi temporanei su di esso.
+Usa il tuo account personale o quello del team, non quello di ORA!, per non rischiare blocchi temporanei su di esso.
+
+Il repository è privato: scarica `scarica_caroselli.py` da GitHub (pulsante "Download raw file") e mettilo in `~/ora-scraper`. Ogni volta che apri un nuovo Terminale, riattiva l'ambiente con `source ~/ora-scraper/bin/activate`.
 
 ## 2. Scaricare i caroselli
 
-Dalla cartella `strumenti/scraper-instagram` del repository:
+Dalla cartella `~/ora-scraper`, con l'ambiente attivo:
 
 ```bash
 python3 scarica_caroselli.py --utente TUO_UTENTE --min-slide 5 --uscita ~/Desktop/caroselli-ora
