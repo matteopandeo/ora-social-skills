@@ -1,0 +1,4 @@
+Droid Serif Regular and Bold
+Copyright 2012, 2013 Google Inc. All Rights Reserved.
+Licensed under the Apache License, Version 2.0.
+TrueType fonts from the Droid package at https://ctan.org/pkg/droid.
