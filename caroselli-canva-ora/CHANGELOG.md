@@ -1,6 +1,10 @@
 # Changelog della skill "ORA! Caroselli Canva"
 
-## v3 (03/12/2026)
+## v3.1 (in sviluppo)
+
+In preparazione, a partire dalla batteria di test del team sulla v3.0 e dai caroselli scaricati con `strumenti/scraper-instagram`. Checkpoint per tornare indietro: `dist/versioni/caroselli-canva-ora-v3.0.zip` (commit `2897abd`).
+
+## v3.0 (03/12/2026)
 
 Basata su: feedback del team comunicazione sui 9 caroselli di test prodotti con la v2 il 27/11/2026 (punteggi stimati 58–78, solo uno sopra 75) e confronto con 8 caroselli pubblicati da ORA! tra settembre e novembre 2026 (cartella di training v3: Fuga all'estero, DDL antisemitismo, Bonus sanità, Bonus mamme, Poveri over 65, Manovra, Truffarellum, NATO 3.0), misurati a 1080×1440.
 
