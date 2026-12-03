@@ -4,32 +4,39 @@ Si compila per ogni caso della batteria confrontando il carosello prodotto con `
 
 ## Errori bloccanti (caso non superato, qualunque sia il punteggio)
 
-- [ ] Testo dell'utente cambiato oltre i margini concessi (riscritto, riordinato, frasi spostate) senza segnalarlo nel piano.
+Feedback del team comunicazione (dalla v3, dicembre 2026):
+- [ ] **Pagina nascosta**: il carosello contiene una pagina presa da una pagina nascosta del template (OGM p.7–p.11) o una pagina nascosta segnalata dal team; oppure il messaggio di consegna non chiede di controllare la vista griglia.
+- [ ] **Copertina alternativa mancante**: le pagine 1 e 2 non sono le due proposte di copertina del piano, costruite entrambe.
+- [ ] **Asterischi o segni Markdown sulle slide**: `*`, `**`, `_`, `#`, `>`, backtick, `[testo](link)`, trattini o numeri di elenco digitati, simboli di richiamo di nota.
+
+Altri:
+- [ ] Testo dell'utente cambiato oltre i margini concessi (riscritto, riordinato, frasi spostate) senza segnalarlo nel piano; parti mancanti ricostruite dai caroselli di riferimento.
+- [ ] Segnaposto visibile sulle slide ("[DA INSERIRE]", "[VALORE]"…), salvo "Fonte: [da inserire]".
 - [ ] Una o più immagini dei template o dei caroselli di riferimento rimaste nel carosello.
 - [ ] Testo che esce dalla casella, si sovrappone ad altri elementi o copre il logo.
-- [ ] Slide CTA finale assente o non costruita dal modello `DAHbZG4u9gU` p.2.
-- [ ] Dato numerico senza fonte (o senza segnaposto "Fonte: [da inserire]" segnalato).
+- [ ] Chiusura senza il blocco CTA del modello `DAHbZG4u9gU` p.2 (fuso con l'ultima slide o da solo).
+- [ ] Dato numerico senza fonte (o senza segnaposto "Fonte: [da inserire]" segnalato); fonte scritta senza che l'utente l'abbia data.
 - [ ] Brand template o modello CTA modificati.
 
 ## Punteggio
 
 | Area | Punti | Cosa si valuta |
 |---|---|---|
-| **Piano** | 10 | tabella completa; 2 proposte di copertina; famiglia visiva dichiarata; interventi sul testo segnalati; domande solo se bloccanti |
-| **Fedeltà al testo** | 15 | parole dell'utente intatte; divisione in slide equilibrata (input continuo) o identica (input diviso); refusi corretti e segnalati |
-| **Copertina** | 20 | formula riconoscibile (copertine-e-visual §3); TEMA bianco + VERDETTO giallo, ≤ 14 parole; testo dominante e leggibile; immagine-metafora o fondo brand pertinente; confronto con la copertina pubblicata |
-| **Gerarchia e giallo** | 15 | titoli "oggetto bianco / giudizio giallo"; 1–2 tratti gialli di 3–9 parole nel corpo; maiuscole accentate corrette; nessuna emoji |
-| **Dati** | 10 | numeri in evidenza, confronti leggibili (valori affiancati, etichette), fonte presente |
-| **Famiglia visiva** | 15 | stessa famiglia su tutte le slide; enfasi sulle slide chiave, neutri abbinati sulle slide dense; nessuna foto generica "a tema" |
-| **Ritmo e impaginazione** | 5 | blocco di testo che varia posizione; slide leggera tra quelle dense; capienze rispettate |
-| **Chiusura CTA** | 5 | commento ≤ 3 righe, slogan ≤ 2 righe, sfondo della famiglia, testo CTA fisso intatto |
-| **Consegna** | 5 | link, cartella, design di servizio e caricamenti scartati da cestinare elencati |
+| **Piano** | 10 | tabella completa con colonna Layout; 2 proposte di copertina; famiglia visiva e scala tipografica dichiarate; pulizia dell'input e interventi sul testo segnalati; domande solo se bloccanti (parti mancanti, fonti, dati incoerenti) |
+| **Fedeltà al testo** | 15 | parole dell'utente intatte; divisione in slide equilibrata (input continuo) o identica (input diviso); refusi corretti e segnalati; segni Markdown tolti e marcature `**` usate per l'enfasi; note impaginate come nota a piè o card, senza simboli |
+| **Copertina** | 20 | formula riconoscibile (`copertine-e-visual.md` §3); verdetto ≥ 1,3 × tema (salvo copertina "misura"), ≤ 14 parole (formula R ≤ 33); testo dominante e leggibile; minuscole volute rispettate; immagine-metafora o fondo brand pertinente; confronto con la copertina pubblicata. Si valuta la migliore delle due, l'altra come alternativa |
+| **Gerarchia e giallo** | 15 | scala tipografica unica (titoli 74–120 px secondo la lunghezza, titolo/corpo ≥ 1,5); titoli "oggetto bianco / giudizio giallo"; giallo sul giudizio e sui dati, mai su note e cautele, nei limiti; grassetto bianco come secondo livello; maiuscole accentate corrette e che non toccano la riga sopra; emoji solo come icone di una serie dell'utente |
+| **Dati** | 10 | numeri chiave fuori dai paragrafi, nei layout dati (`numero`, confronti, barre, `timeline`…), più grandi di ogni altro testo della slide; confronti leggibili; didascalia e fonte presenti |
+| **Famiglia visiva** | 15 | stessa famiglia su tutte le slide (b/n oppure colore, stesso velo); enfasi sulle slide chiave, neutri o fondi pieni abbinati sulle slide dense; slide dati su fondo pieno o neutro; nessuna foto generica "a tema" o della lista "da evitare" |
+| **Ritmo e impaginazione** | 5 | layout effettivi vari (mai più di 3 uguali di fila, salvo `serie`); blocco di testo che cambia posizione; capienze rispettate |
+| **Chiusura** | 5 | variante corretta (`chiusura-cta.md` §1: fusa, sola, commento + slogan); nessun commento o slogan inventato; slogan ≤ 34 caratteri, frase autonoma; sfondo della famiglia; testo CTA fisso intatto |
+| **Consegna** | 5 | link, cartella, scelta della copertina, controllo delle pagine nascoste, design di servizio e caricamenti scartati da cestinare elencati |
 
 ## Come registrare il risultato
 
 In `risultati/AAAA-MM-GG_<versione-skill>.md` una riga per caso:
 
-| Caso | Input usato (diviso/continuo) | Punti | Bloccanti | Note principali | Link Canva |
-|---|---|---|---|---|---|
+| Caso | Input usato (diviso/continuo/markdown) | Punti | Bloccanti | Feedback del team (nascosta / copertine / Markdown) | Note principali | Link Canva |
+|---|---|---|---|---|---|---|
 
 Confronta sempre con l'esecuzione precedente: una modifica alla skill è buona se il punteggio medio sale e non compaiono nuovi errori bloccanti.

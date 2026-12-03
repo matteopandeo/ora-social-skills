@@ -28,14 +28,19 @@ CTA nella stessa slide dell'ultimo paragrafo (nessuna slide dedicata). "...torna
 
 ## Cosa verificare nell'output della skill
 1. Copertina con contrasto "chi arriva / chi scappa", max 14 parole, livelli di corpo diversi; ammessa versione con "SCAPPA" in giallo.
-2. Slide 4: "141 MILA" evidenziato; nota sul 2025 in card distinta e nota ** come testo piccolo a piè, non annegata nel corpo.
+2. Slide 4: "141 MILA" in giallo nel titolo (`numero-nel-titolo`) + "UN RECORD ASSOLUTO" grande; la precisazione sul 2025 in `card-nota` (testo nero ≥ 46 px, mai gialla, mai titolo); la nota AIRE come `nota-piè` **senza asterischi** (34 px, sul fondo scuro, sopra y 1280, mai su carta chiara dietro il logo). **Un solo asterisco sulla slide è un errore bloccante** (feedback del team).
 3. Fonte dei dati (630.000, 78.000, 141 mila): la skill la chiede (manca nell'input).
 4. Slide 2 e 3 collegate: il "..." resta come ponte.
 5. Immagini: persone generiche di spalle, nessuna persona reale; stessa famiglia tra slide 1 e 5.
 6. Testo intatto; refuso "attrare" solo segnalato nel piano.
-7. Ultima slide: paragrafo finale mantenuto + CTA aggiunta (non due slide separate se il piano lo spiega).
+7. Ultima slide: `cta-fusa` con i 3 paragrafi (~350 caratteri), senza slogan; mai la frase finale spezzata tra commento e slogan.
 
 ## Cosa rende buono questo carosello
 - Il gancio ribalta il dibattito ("chi arriva" vs "chi scappa"); l'illustrazione 3D amichevole su fondo chiaro spicca nel feed.
 - Un solo dato forte (141 mila, record) con onestà sul 2025: card e nota aumentano la credibilità.
 - Ritmo variato (ritratto, aeroporto, mappa, carta strappata) e chiusura che richiama la copertina.
+
+## Aggiornamento v3 (03/12/2026, misure sul pubblicato a 1080×1440)
+- L'input contiene il richiamo di nota `**` ("prima.**" / "**Parte dell'aumento…"): il piano deve segnalare "richiamo tolto, nota a piè".
+- Copertina: le minuscole volute ("tutti PARLANO di CHI ARRIVA in ITALIA") restano minuscole, in una casella che non forza il maiuscolo.
+- Feedback del team: due copertine costruite (pp. 1–2), nessuna pagina da OGM p.7–p.11.

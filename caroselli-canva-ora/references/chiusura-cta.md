@@ -1,19 +1,26 @@
 # Slide di chiusura con CTA
 
-Indice: 1. Regola · 2. Il modello · 3. Cosa cambia e cosa resta fisso · 4. Come scrivere commento e slogan · 5. Sfondo · 6. Come costruirla · Checklist finale
+Indice: 1. Regola (fusa, sola, commento + slogan) · 2. Il modello · 3. Cosa cambia e cosa resta fisso · 4. Come scrivere commento e slogan · 5. Sfondo · 6. Come costruirla · Checklist finale
 
 ---
 
 ## 1. Regola
 
-**Ogni carosello finisce con la slide CTA, sempre**: anche se l'utente non l'ha scritta nella struttura ("Slide 1, Slide 2…").
+**Ogni carosello finisce con la CTA fissa, sempre**: anche se l'utente non l'ha scritta. La CTA si costruisce **sempre** dal modello `DAHbZG4u9gU` p.2 (non da OGM p.6 né da bonus p.6).
 
-**Integrata o in più?** Il modello è già una slide "sintesi + CTA" (commento + slogan sopra, CTA sotto), ed è così che il team chiude quasi sempre (6 casi su 7 nella seconda metà della batteria di test):
-- se l'**ultima slide dell'utente è una sintesi breve** che entra in commento (≤ ~60–75 caratteri) + slogan (≤ ~35 caratteri), quella slide **diventa** la slide CTA: le sue parole vanno nel commento e nello slogan, intatte, e il carosello non si allunga. È la scelta predefinita; scrivila nel piano;
-- se l'ultima slide è lunga o è un argomento (non una sintesi), resta com'è e la CTA è una slide **in più** dopo di essa, con commento e slogan presi dalla tesi del carosello (segnalati come tuoi nel piano);
-- se l'utente scrive una CTA specifica (campagna, petizione, URL), usa il suo testo nei due elementi CTA.
+**Fusa, sola o con commento e slogan?** Nei pubblicati di settembre–novembre 2026 la CTA è **fusa** con l'ultima slide di contenuto in 5 casi su 8 (Fuga, Bonus sanità, Poveri over 65, Truffarellum, NATO), **sola** in 1 (Bonus mamme), assente in 2 (DDL, Manovra). **Nessun pubblicato ha commento e slogan scritti apposta.** Quindi:
 
-La slide si costruisce **sempre** dal modello indicato dal team, non da altre pagine dei template (bonus p.6 e OGM p.6 non si usano più come chiusura).
+| Ultima slide dell'utente | Chiusura | Layout |
+|---|---|---|
+| frase o sintesi breve (≤ ~120 caratteri, anche due frasi) | la frase diventa il commento, centrato, in grassetto, **senza slogan** | `cta-fusa` (frase breve) |
+| testo medio (120–350 caratteri, titolo compreso) | il testo sta nella metà alta, la CTA sotto | `cta-fusa` (testo medio) |
+| sintesi che si divide da sola in contesto + verdetto ("Alle risorse devono accompagnarsi le riforme. / CHE OGGI MANCANO COMPLETAMENTE") | contesto nel commento, verdetto nello slogan, nell'ordine dell'utente | `cta` con commento + slogan |
+| testo lungo (> 350 caratteri), un `elenco-titoletti` o un diagramma | la slide resta com'è; dopo, la CTA **sola** (commento e slogan eliminati) | `cta` |
+| **tema delicato** (antisemitismo, violenza, tragedie) | la slide resta com'è; dopo, la CTA **sola**, che l'utente può togliere senza perdere contenuto | `cta` |
+| CTA specifica dell'utente (campagna, petizione, URL) | il suo testo nei due elementi CTA | come sopra |
+
+- **Commento e slogan scritti da Claude**: solo se l'utente li chiede. Mai frasi inventate, mai parole prese da un elemento grafico dell'originale (test v2: "THE FUTURE / NEXT EXIT"), mai il nome di altre organizzazioni.
+- Scrivi nel piano quale variante usi e perché.
 
 ## 2. Il modello
 
@@ -47,27 +54,29 @@ Il blocco CTA è allineato a sinistra a x 108, tra y ≈ 995 e 1277, come in tut
 
 ## 4. Come scrivere commento e slogan
 
-- **Commento** (≤ ~60 caratteri a 56 px nella casella originale da 596 px; fino a ~75 caratteri portando subito la casella a 720 px e il corpo a 52 px: verificato; massimo 3 righe): la frase che chiude il ragionamento, presa dal testo dell'utente se c'è (la sua ultima slide o la sua tesi), altrimenti scritta da te e segnalata nel piano. Es.: "Tassare i patrimoni ha senso solo se serve a ridurre le tasse sui redditi."
-- **Slogan** (≤ ~30–35 caratteri, 2 righe, heavy): il verdetto finale, breve, nello stile dei verdetti di copertina. Es.: "Meno slogan, più serietà".
-- **Ordine**: commento e slogan seguono l'**ordine delle parole dell'utente** (prima parte → commento, seconda → slogan). Mai invertirli; se nell'ordine giusto non entrano, la sintesi resta una slide a sé e la CTA è in più.
-- La casella dello slogan **rende tutto in maiuscolo** (proprietà del font): se l'utente l'aveva scritto in minuscolo, scrivilo nelle Note del piano.
-- **Ultima slide dell'utente troppo lunga** (oltre ~110 caratteri o più frasi): resta una slide normale (titolo + corpo, con il giallo secondo le regole), e la CTA in più prende commento e slogan dalla tesi del carosello con parole dell'utente, segnalati nel piano.
-- Il team vuole **2–3 parole dello slogan in giallo**. Vincolo tecnico: nel modello lo slogan è tutto bianco (un solo tratto), quindi via API puoi solo renderlo **tutto bianco** o **tutto giallo** (`format_text`). Finché nel modello non c'è un tratto giallo, lascia lo slogan bianco e scrivi all'utente che le 2–3 parole gialle vanno colorate a mano nell'editor (oppure che basta colorare una volta di giallo l'ultima parola dello slogan nel modello `DAHbZG4u9gU`: da lì in poi la skill sostituisce i tratti con `find_and_replace_text` mantenendo il giallo).
-- Se l'ultima slide dell'utente contiene già commento e verdetto, puoi spostarli nella CTA **solo come proposta** nel piano (l'utente decide se tenerli in entrambe le slide o solo nella CTA).
+- **Le parole sono dell'utente**, intatte e nel suo ordine. Nel piano, accanto al testo, il conteggio dei caratteri ("commento 44/120").
+- **Commento, variante frase breve**: fino a ~120 caratteri a 58–62 px bold centrato, casella larga 864, massimo 5–6 righe (fascia y 520–910). Se la frase ha un'introduzione ("Lo vediamo nelle notizie degli ultimi giorni:"), l'introduzione va prima della frase chiave dopo una riga vuota; il grassetto solo sulla frase chiave va messo a mano (il commento del modello è monocolore: segnalalo).
+- **Commento, variante testo medio**: 50–56 px (minimo 48), casella 864 da top 140, fino a y 930.
+- **Slogan** (solo nella variante commento + slogan): 74,7 px heavy nella casella da 807 px ≈ 17 caratteri per riga, quindi **al massimo ~34 caratteri in 2 righe**. **Non restringere mai la casella dello slogan** (test v2: ristretta a 640 px, 4 righe). Lo slogan è una frase **autonoma**, mai la seconda metà di una frase ("per tornare a crescere ORA!" separato dal resto: no), sempre in italiano.
+- La casella dello slogan **rende tutto in maiuscolo**: se l'utente l'aveva scritto in minuscolo, segnalalo nelle Note. Il commento resta in minuscolo normale.
+- **Giallo**: nessun giallo sopra la CTA nella variante frase breve (il giallo della pagina è "Iscriviti e partecipa"). Nella variante commento + slogan, lo slogan del modello è tutto bianco (un solo tratto): via API si può solo renderlo tutto bianco o tutto giallo. Se l'utente vuole 2–3 parole gialle, vanno colorate a mano (oppure il team colora una volta l'ultima parola dello slogan nel modello: da lì in poi la skill sostituisce i tratti mantenendo il giallo).
 
 ## 5. Sfondo
 
 - La foto della CTA appartiene alla **famiglia visiva** del carosello (`copertine-e-visual.md` §5): la stessa serie degli sfondi neutri, oppure una foto a tema sfocata e scura. Soluzione frequente nei caroselli pubblicati: **riprendere l'immagine della copertina** (o della slide precedente) con un ritaglio diverso e più scura, così il carosello si chiude dove era cominciato. Cercala sul web come le altre (`ricerca-immagini-web.md`).
 - Il testo sta a sinistra e in basso: la foto deve essere scura a sinistra e nella metà bassa (le sfumature del modello aiutano).
 - **Non** si usa più la foto della folla dei template, né il segnaposto (cielo e colline) del modello.
+- Altre soluzioni dei pubblicati: **il luogo della risposta** (la Commissione europea per la difesa europea) e **un'immagine di ORA!** (bandiera, piazza, banchetto), solo se fornita dall'utente, anche sfocata. La chiusura può essere più luminosa del resto, ma il bianco deve avere contrasto ≥ 4,5:1: scurisci la foto.
 
 ## 6. Come costruirla
 
 1. Nell'unione delle pagine (protocollo §2), l'ultimo blocco è: `merge-designs(type:"modify_existing_design", design_id:<carosello>, operations:[{type:"insert_pages", source:{type:"design", design_id:"DAHbZG4u9gU", page_numbers:[2]}}])`. È un design, quindi va bene come sorgente diretta; **non si modifica mai** (nessuna transazione di modifica su `DAHbZG4u9gU`).
 2. Nella transazione del carosello, sull'ultima pagina:
-   - `replace_text` sul commento e sullo slogan (caselle monocolore); se il commento supera ~60 caratteri, nella stessa chiamata `resize_element` width 720 e `format_text` font_size 52;
+   - variante `cta-fusa`: `replace_text` sul commento + `resize_element` 864 + `position_element` + `format_text` come in §4 e in `ricette-impaginazione.md` §5; slogan: `delete_element` (o `replace_text` con il titolo o il verdetto dell'utente, nella variante testo medio);
+   - variante `cta` sola: commento e slogan `delete_element`;
+   - variante commento + slogan: `replace_text` su entrambi; se il commento supera ~60 caratteri, `resize_element` 864 e `format_text` 52;
    - `update_fill` + `crop_media` sulla forma di sfondo (una sola forma 1081×1440 con riempimento immagine vuoto nel modello) con la foto scelta; se riusi la foto di un'altra slide, usa un ritaglio diverso; se serve, scurisci (rettangolo nero dietro + opacità, `ricerca-immagini-web.md` §5);
-   - controlla che il commento non superi 3 righe e lo slogan 2 (`format_text font_size` −4/−8 se sfora di poco);
+   - controlla che il contenuto non tocchi il blocco CTA (y 995) e che lo slogan non superi 2 righe;
    - note del relatore: testo della slide + fonte della foto.
 3. Le note del modello contengono istruzioni di compilazione (verificato): sostituiscile sempre con `replace_speaker_notes`.
 4. Se aggiungi il rettangolo nero per scurire: `insert_shape` lo mette in cima, quindi serve una chiamata successiva con `layer_element back`.
@@ -76,7 +85,9 @@ Il blocco CTA è allineato a sinistra a x 108, tra y ≈ 995 e 1277, come in tut
 
 ## Checklist finale
 
-- [ ] Ultima slide = pagina 2 di `DAHbZG4u9gU`, presente anche se l'utente non l'ha scritta.
-- [ ] Commento ≤ 3 righe, slogan ≤ 2 righe; testo fisso CTA, pillola e logo intatti.
+- [ ] CTA fissa presente, dalla pagina 2 di `DAHbZG4u9gU`, anche se l'utente non l'ha scritta.
+- [ ] Variante scelta secondo la tabella del §1 e scritta nel piano; nei temi delicati CTA sola.
+- [ ] Commento e slogan solo con parole dell'utente (o richiesti da lui); slogan ≤ 34 caratteri, frase autonoma, in italiano; casella dello slogan mai ristretta.
+- [ ] Testo fisso CTA, pillola e logo intatti; nessun contenuto sopra y 995 che tocchi la CTA.
 - [ ] Sfondo della famiglia visiva, scuro dietro il testo; niente folla dei template né segnaposto.
-- [ ] Se lo slogan è rimasto tutto bianco, l'utente sa che le parole gialle vanno colorate a mano.
+- [ ] Se lo slogan è rimasto tutto bianco e l'utente vuole parole gialle, sa che vanno colorate a mano.

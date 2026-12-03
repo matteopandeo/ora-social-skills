@@ -1,6 +1,6 @@
 # Copertine e visual: la parte creativa
 
-Indice: 1. Cosa insegnano le copertine migliori · 2. Regole della copertina · 3. Le formule di copertina · 4. Come costruirle con i template · 5. Il concept visivo di ogni slide · 6. Dal concept alla foto (stock → AI) · 7. Esempio completo · Checklist finale
+Indice: 1. Cosa insegnano le copertine migliori · 2. Regole della copertina · 3. Le formule di copertina (A–R) · 4. Come costruirle con i template · 5. Il concept visivo di ogni slide · 6. Dal concept alla foto (stock → AI) · 7. Esempio completo · Checklist finale
 
 La copertina decide se il carosello viene aperto. Il testo delle slide interne lo scrive l'utente; la **copertina e le immagini** sono il punto in cui la skill deve metterci creatività. Leggi questo file **prima** di scrivere il piano.
 
@@ -19,8 +19,9 @@ Le copertine di riferimento sono in `references/copertine-migliori/`; caroselli 
 | `05-manovra-crescita` | "UN'ALTRA MANOVRA" bianco + "SENZA UNA STRATEGIA PER CRESCERE" giallo + domanda bianca in piccolo | Tema + verdetto + domanda | **oggetto concreto** del tema: cumulo di targhe italiane, scurito in alto |
 
 Lezioni:
-1. **Il testo è l'immagine principale**: occupa il 60–85% della larghezza, corpo 120–200 px, interlinea strettissima (le righe quasi si toccano). Mai una copertina con un paragrafo.
-2. **Due livelli di testo**: TEMA (bianco, più piccolo, 1–3 parole) + VERDETTO (giallo #ffd957, il più grande, 2–5 parole). Il verdetto è un giudizio, non una descrizione: "TROPPE AMBIGUITÀ", "NON PUÒ ASPETTARE", "SENZA UNA STRATEGIA PER CRESCERE".
+1. **Il testo è l'immagine principale**: occupa il 55–85% della larghezza, interlinea strettissima (le righe quasi si toccano). Il verdetto sta **tra 100 e 200 px secondo la lunghezza**: su 2–3 righe i pubblicati stanno a 100–140 px (Manovra ~140, NATO ~105, Truffarellum ~100), su una riga breve fino a 180–200 (DDL ~180). Il blocco va dove la foto è scura: in alto, al centro o in basso. Mai una copertina con un paragrafo (salvo formula R).
+2. **Due livelli di testo**: TEMA (bianco, 1–3 parole) + VERDETTO (giallo #ffd957, 2–5 parole), **almeno 1,3 volte il TEMA** (nei test v2 Manovra 130/130 e Redditi 130/128: il verdetto non dominava). Il verdetto è un giudizio, non una descrizione: "TROPPE AMBIGUITÀ", "NON PUÒ ASPETTARE", "SENZA UNA STRATEGIA PER CRESCERE". In 3 copertine pubblicate su 5 tema e verdetto usano **famiglie diverse** (heavy + condensed, condensed + grotesk bold, grotesk misto + display): nei template, tema nel heavy e verdetto nel condensed, o viceversa (da verificare).
+   - **Eccezione "misura"** (formula L): quando il tema è un importo o il nome di una misura ("300 EURO", "BONUS MAMME"), il **tema è l'elemento più grande** (170–190 px, bianco o giallo) e il verdetto è una domanda di 1–3 parole ("E PASSA TUTTO?", "BASTA?"), 0,6–0,8 volte il tema, in giallo o su sticker.
 3. **Un'immagine = un'idea**: un oggetto o una scena che rende fisico il concetto (la dinamite *è* l'inflazione pronta a esplodere sugli stipendi). Non foto generiche "a tema" (una calcolatrice, il Parlamento, monete).
 4. **L'immagine lascia spazio al testo**: zone scure o sfumate dove sta il testo; soggetto nella parte libera (centro-basso o lati).
 5. **Colore dei box preso dall'immagine**: nella copertina sull'inflazione i box dietro al testo sono rosso scuro come il nastro della dinamite. Di base i box sono neri; quando la foto ha un colore forte, i box possono riprenderlo.
@@ -31,10 +32,11 @@ Lezioni:
 
 - **Formula predefinita**: TEMA (bianco) + VERDETTO (giallo, il più grande), 4–14 parole in tutto. Le altre formule (§3) sono ammesse quando il contenuto lo chiede: nella batteria di test 4 copertine su 7 molto performanti non hanno giallo (notizia serif, citazione, contrasto su fondo chiaro), e quelle con notizia o citazione arrivano a 20–28 parole. Facoltativa una riga secondaria di ≤ 90 caratteri: una domanda ("Dove sono le misure per…?") o un'etichetta.
 - **Numero forte** nel testo? Va in alto in serif corsivo grande ("Inflazione al 5,5%").
-- **Maiuscolo** per tema e verdetto; minuscolo solo per serif ed etichette.
+- **Maiuscolo** per tema e verdetto, **salvo le maiuscole e minuscole miste volute dall'utente** ("tutti PARLANO di CHI ARRIVA in ITALIA"): si copiano carattere per carattere in una casella che **non** forza il maiuscolo (serif di bonus p.1, grotesque). Heavy e condensed rendono tutto maiuscolo: non usarli per quel testo.
+- **Le parole vengono dal testo dell'utente.** Nella copertina condensata le parole si **scelgono**, non si **riordinano**: se l'ordine cambia, scrivi originale → versione nel piano. Una frase scritta da Claude è ammessa solo in una delle due proposte, marcata "proposta di Claude" nel piano e nelle note della pagina.
 - **Niente "Fonte:"** e niente paragrafi in copertina.
-- **Se la slide 1 dell'utente è lunga** (più di ~14 parole o un paragrafo), anche se è "approvata": proponi nel piano una copertina condensata **usando le sue parole** (titolo + frase chiave), e sposta il resto del testo, intatto, in una slide 2. È una **proposta creativa**: segnalala e lascia all'utente la scelta di tenerla o no.
-- **Sempre 2 proposte di copertina** nel piano, con formula, testo e concept visivo diversi; l'utente sceglie.
+- **Se la slide 1 dell'utente è lunga** (più di ~14 parole o un paragrafo), anche se è "approvata": proponi nel piano una copertina condensata **usando le sue parole** (titolo + frase chiave), e sposta il resto del testo, intatto, in una slide 2. Se la slide 1 è un titolo + un paragrafo di ≤ 30 parole su un fatto del giorno, **una delle due proposte** lo tiene intero (formula R). È una **proposta creativa**: segnalala e lascia all'utente la scelta.
+- **Sempre 2 proposte di copertina**, con formula, testo e concept visivo diversi, **costruite entrambe** come pagine 1 e 2 del design (decisione del team, dicembre 2026). Nelle note di ciascuna: "COPERTINA – PROPOSTA 1 (o 2), formula …: tieni questa oppure l'altra ed elimina quella che non usi prima di pubblicare". Se la proposta scelta sposta parte del testo, la slide 2 dell'utente segue le due copertine.
 
 ## 3. Le formule di copertina
 
@@ -51,7 +53,7 @@ Lezioni:
 | Formula | Struttura | Esempio | Quando |
 |---|---|---|---|
 | **F. Notizia serif + sottotitolo** | titolo della notizia in serif bold bianco (~88 px, 3 righe, centrato) + sottotitolo sans 48 px con 2 parole in grassetto bianco; niente giallo | "Trump sanziona la Corte Penale Internazionale" / "L'ennesimo **attacco** al **diritto internazionale**" | commento a una notizia con un soggetto riconoscibile: **solo con foto fornita dall'utente**; può avere un elemento disegnato a mano (cerchio, freccia curva) che indica il soggetto |
-| **H. Tre livelli tipografici** | parola piccola (85 px) / tema (110 px) / verdetto giallo enorme (~200 px), righe quasi a contatto, centrato a metà pagina | "DDL / ANTISEMITISMO / **TROPPE AMBIGUITÀ**" | temi delicati, fondo scuro senza foto |
+| **H. Due livelli tipografici** | tema su 2 righe **allo stesso corpo** (~120 px: "DDL / ANTISEMITISMO") + verdetto giallo ~175–190 px su 2 righe, largo ~86% della pagina; interlinea 0,8–0,85, righe a contatto; blocco centrato appena sopra la metà (y ≈ 440–910) | "DDL / ANTISEMITISMO / **TROPPE AMBIGUITÀ**" | temi delicati, fondo scuro senza foto (misure corrette sul pubblicato a 1080 px: "85 px" era l'altezza delle maiuscole di "DDL", non il corpo) |
 | **I. Domanda** | domanda in maiuscolo con la parte chiave in giallo + seconda domanda più piccola | "PER QUANTO ANCORA SIAMO **DISPOSTI A TOLLERARE** TUTTO QUESTO?" | indignazione, cronaca |
 | **J. Contesto giallo + verdetto bianco** | frase di contesto in giallo minuscolo (più piccola) + verdetto bianco heavy maiuscolo | "Alle risorse devono accompagnarsi le riforme. / CHE OGGI MANCANO COMPLETAMENTE" | quando il verdetto è una negazione o una mancanza |
 | **G. Tesi lunga** | tesi tutta maiuscola su pagina piena con verdetto giallo in coda + ~35 parole di corpo | "GLI SCONTRI, LE AGGRESSIONI… SONO UN **CAMPANELLO D'ALLARME**." | **solo se l'utente la chiede**: è l'eccezione alla regola "≤ 14 parole" |
@@ -61,8 +63,9 @@ Lezioni:
 | Formula | Struttura | Caso | Quando |
 |---|---|---|---|
 | **K. Domanda ipotetica + numero gigante** | domanda in seconda persona con il numero enorme in giallo ("hai **215 MILIONI** che fai?") | 08 (6.010 like) | soldi pubblici, scelte di spesa: rende concreto un numero astratto |
-| **L. Oggetto + sticker** | un oggetto quotidiano che fa da metafora (cartellino del prezzo, flacone di sciroppo) con un'etichetta/sticker che porta la domanda ("+40,00 €" / "BASTA?"; "E PASSA TUTTO?") | 05, 02 | bonus e misure "palliative": l'oggetto deve essere un'immagine (utente, web o AI), lo sticker si fa con un'etichetta del template |
-| **M. Contrasto "tutti parlano di X, nessuno di Y"** | due frasi in contrapposizione, anche su fondo chiaro con testo blu scuro, senza giallo | 09 | quando il punto è un tema ignorato |
+| **L. Misura + sticker** | importo o nome della misura come elemento più grande (170–190 px) + oggetto-metafora (scontrino con l'importo, flacone e cucchiaio) + domanda breve su sticker ("BASTA?", "E PASSA TUTTO?") + al massimo una riga secondaria (≤ 90 caratteri) | 05, 02 | bonus e misure "palliative": l'oggetto deve essere un'immagine (utente, web o AI), lo sticker si fa con un'etichetta del template |
+| **M. Contrasto "tutti parlano di X, nessuno di Y"** | premessa con le parole funzionali in minuscolo regular e le parole chiave in MAIUSCOLO bold (~85 px: "tutti PARLANO di CHI ARRIVA in ITALIA") + verdetto più grande (~110 px); nel pubblicato testo blu inchiostro #130C6D su fondo chiaro, senza giallo (ammessa la versione con il verdetto giallo su fondo scuro) | 09 | quando il punto è un tema ignorato; le minuscole dell'utente restano |
+| **R. Notizia del giorno con lead** | nome della legge o del fatto in serif bianco (~95 px, nome in corsivo) / VERDETTO-domanda heavy giallo (~100 px, 2 righe) / lead di cronaca 3–4 righe centrato ~52 px (chi, cosa, dove, quando) con 1 tratto giallo sull'oggetto | "Il *Truffarellum* / VERSO LA CORTE COSTITUZIONALE? / Depositati oggi, in 25 tribunali…" | un fatto avvenuto oggi (ricorso, voto, sentenza): **eccezione** al limite di 14 parole, lead ≤ 30 parole. Immagine: il luogo istituzionale reale (Wikimedia) |
 | **N. Persona + titolo + citazione** | foto della persona (fornita dall'utente), titolo, citazione tra virgolette (« … »), anche 20–28 parole | 13, 14 | dichiarazioni di politici o esperti: **solo con foto dell'utente** |
 | **O. Titolo barrato** | parola o titolo barrato (`format_text strikethrough`) corretto da una parola nuova, anche scritta a mano | 12 | proposte di abolizione o "correzione" di una misura |
 | **P. Domanda binaria a due colori** | "X O Y?" con le due alternative in bianco e giallo | 10 | scelte di campo (difesa europea, alleanze) |
@@ -76,7 +79,7 @@ Il font non si può scegliere, ma si possono cambiare **dimensione e colore dell
 
 | Formula | Pagina di partenza | Cosa fare |
 |---|---|---|
-| **A** | **ddl p.2** | "una riforma" → TEMA (`format_text` 110–150 px, bianco); "senza basi" → VERDETTO (`format_text` color #ffd957, 150–200 px); allarga le caselle a 900–1000 px e centrale; le 3 etichette nere → domanda/sottotitolo o `delete_element`; logo della testata e titolo serif: `delete_element` (o usali per la formula B). Sposta il blocco al centro-basso o dove l'immagine è scura. |
+| **A** | **ddl p.2** | "una riforma" → TEMA (`format_text` 90–120 px, bianco); "senza basi" → VERDETTO (`format_text` color #ffd957, almeno 1,3 × il TEMA: 140–200 px su una riga, 100–140 su 2–3 righe); allarga le caselle a 900–1000 px e centrale; le 3 etichette nere → domanda/sottotitolo o `delete_element`; logo della testata e titolo serif: `delete_element` (o usali per la formula B). Sposta il blocco al centro-basso o dove l'immagine è scura. |
 | **A** (alternativa) | **OGM p.6** | titolo con un tratto giallo ("COSA DEVE FARE L'**ITALIA**?") → TEMA bianco + VERDETTO nel tratto giallo; `format_text` 120–150 px e `resize_element` 864–980; corpo → solo la domanda breve (≤ 90 caratteri) oppure `delete_element`; blocco CTA: `delete_element`. |
 | **B** | **bonus p.1** | titolo serif → numero/notizia (`format_text` 110–150 px, `font_style:italic`); " ma il punto è " → riga bianca su box o `delete_element`; titolo grande nel gruppo → VERDETTO (`format_text` color #ffd957 e dimensione); barre nere del gruppo: `resize_element`/`position_element` sulle nuove righe e, se la foto ha un colore forte, `recolor_element` con quel colore scuro; persona scontornata, punti interrogativi e logo TODAY: `delete_element`. |
 | **C** | **ddl p.2** | la pagina ha **due cornici foto** (sfondo intero e metà bassa, top ≈ 950): `update_fill` della cornice intera con l'immagine "sopra" e della cornice bassa con l'immagine "sotto", poi `crop_media`; testi come formula A (TEMA/VERDETTO sopra, seconda frase sotto usando le etichette). Persone scontornate: `remove-background` + `insert_fill` ai bordi. (Non ancora provata: verifica le miniature.) |
@@ -98,7 +101,9 @@ Altre regole verificate:
 - Un'eventuale transazione aperta va chiusa (`cancel` o `commit`) prima di `merge-designs` o `delete_pages`.
 - `merge-designs` accetta `after_page_number: 0` per inserire pagine all'inizio.
 
-Dopo le modifiche: interlinea stretta (`format_text line_height` 0.85–0.95 per i titoli), nessun testo sotto y ≈ 1300 (logo), margini laterali ≥ 50 px per i titoli enormi.
+**Formula C su ddl p.2** (misure dalla prova migliore del 27/11, da confermare): TEMA bianco heavy 100–120 px; parola-chiave gialla heavy 200–230 px; etichetta su nero 84 px; VERDETTO giallo heavy 160–170 px su 2 righe, interlinea 0,9; alterna bianco e giallo parola per parola come nel pubblicato ("SIAMO SEMPRE PIÙ" bianco / "POVERI" giallo / "TUTTI" bianco / "TRANNE GLI OVER 65" giallo); un solo font di titolo. In ogni metà il soggetto sta di lato (≤ 40% della larghezza, opposto al testo), mai un volto sotto il testo; la foto "sotto" esprime il contrasto, anche con ironia (pollice alzato), non un ritratto neutro. Righe secondarie ed etichette ≥ 48 px.
+
+Dopo le modifiche: interlinea stretta (`format_text line_height` 0.85–0.95 per i titoli) **ma ≥ 1,05 se una riga dopo la prima contiene una maiuscola accentata** (À È É Ì Ò Ù: nel heavy l'accento tocca la riga sopra; in alternativa porta la parola accentata in prima riga); nessun testo sotto y 1280 (logo); margini laterali ≥ 50 px per i titoli enormi.
 
 ## 5. Il concept visivo di ogni slide
 
@@ -119,6 +124,9 @@ Ogni slide ha la sua immagine, pensata per **quella** slide. Metodo:
    - **Continuità**: se dopo una slide neutra ne viene un'altra di approfondimento, il suo sfondo si **abbina** al precedente: stessa serie di texture, stessa immagine con un ritaglio diverso, o un'immagine di enfasi con lo stesso trattamento. Il lettore che scorre deve percepire un unico carosello, non pagine prese da posti diversi.
    - **Famiglie già usate dal team** (caroselli pubblicati): **nero + oro** (texture di cemento, diagonali, pennellate, carta piegata, strisce gialle solo negli angoli, mai sotto il testo), oppure **gradiente scuro ambra/verde-acqua con grana**, identico su tutte le slide. Si possono ricreare cercando texture simili sul web (`ricerca-immagini-web.md`). Variante: lo stesso fondo su tutte le slide, oppure 4–5 texture diverse della stessa palette.
    - **Caroselli solo tipografici** (nessuna foto, solo fondi della famiglia) sono una scelta legittima per i caroselli lunghi di argomentazione: decidilo nel piano.
+   - **Famiglia misurabile**: dichiarala nel piano con 3 parametri: (1) colore: tutte le foto in bianco e nero **oppure** tutte a colori (copertina a colori → interne a colori, e viceversa); (2) velo nero alla stessa opacità (es. 0,55) su tutte le foto di enfasi; (3) al massimo 2 serie di sfondi neutri, oppure una palette di fondi pieni (`stile-caroselli.md` §1). Una foto a colori saturi in una famiglia scura è fuori famiglia.
+   - **Fondi pieni** (pubblicati di novembre 2026: Bonus mamme, Bonus sanità): un colore della palette secondaria per slide, diverso tra slide consecutive, per le slide di dati, diagrammi ed elenchi. Costruzione: `insert_shape` 1080×1440 + `layer_element back` sopra la cornice foto (da verificare).
+   - **Istituzioni e luoghi della notizia**: usa la foto del **luogo reale** (Palazzo della Consulta, Montecitorio, Palazzo Chigi, Commissione europea) da Wikimedia Commons, scurita, invece dei cliché (martelletto, statua della giustizia): è la scelta dei pubblicati (Truffarellum, NATO).
    - **Barra gialla verticale** facoltativa: rettangolo #ffd957 di ~8 px di larghezza a x ≈ 56, alto quanto il blocco titolo+corpo (`insert_shape`), come nel carosello sul DDL antisemitismo.
    - **Altre famiglie viste nella batteria**: colori pieni diversi per slide (05); nero pieno con una foto in bianco e nero di lato o in basso (07); sfondo neutro alternato alle foto e ripetuto a distanza (14); fondo chiaro con testo blu scuro (09). La chiusura spesso **riprende l'immagine della copertina** o della slide precedente, sfocata o più scura.
    - **Collage di screenshot** (commenti social, titoli di giornale, come nel caso 01): non si cercano sul web e non si inventano: chiedili all'utente.
@@ -162,9 +170,10 @@ Primo carosello di prova (26/11/2026). La copertina costruita era un titolo con 
 
 ## Checklist finale (prima del piano)
 
-- [ ] 2 proposte di copertina con formule diverse, ciascuna con testo e concept.
-- [ ] Copertina con ≤ 14 parole, TEMA bianco + VERDETTO giallo, nessun paragrafo.
+- [ ] 2 proposte di copertina con formule diverse, ciascuna con testo e concept; **entrambe costruite** come pagine 1 e 2.
+- [ ] Copertina con ≤ 14 parole (formula R ≤ 33), VERDETTO ≥ 1,3 × TEMA (salvo la copertina "misura"), nessun paragrafo; parole dell'utente non riordinate; minuscole volute rispettate.
+- [ ] Accenti delle maiuscole che non toccano la riga sopra.
 - [ ] Ogni slide con immagine ha concept + 2–3 ricerche stock (IT/EN) + prompt AI di riserva.
 - [ ] Nessuna foto generica "a tema" (calcolatrice, Parlamento, monete) se esiste una metafora migliore.
-- [ ] Famiglia visiva dichiarata; sfondi neutri cercati nella stessa famiglia e abbinati tra slide consecutive; nessuno sfondo dei template.
+- [ ] Famiglia visiva dichiarata con i 3 parametri; sfondi neutri o pieni abbinati tra slide consecutive; nessuno sfondo dei template; slide dati su fondo pieno o neutro.
 - [ ] Temi delicati: solo tipografia, niente ironia visiva.

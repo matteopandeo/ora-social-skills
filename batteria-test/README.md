@@ -10,6 +10,7 @@
 | `riferimento/slide-XX.jpg` | le slide pubblicate (ridotte a 810 px di larghezza) |
 | `input-diviso.md` | il testo da dare alla skill, già diviso "Slide 1, Slide 2…", senza CTA standard né testo decorativo |
 | `input-continuo.md` | lo stesso testo come testo continuo, per provare la divisione automatica |
+| `input-markdown.md` | (casi 05 e 10) lo stesso testo con la formattazione Markdown di una trascrizione (`**…**`), per provare la pulizia dell'input. Anche gli input del caso 09 contengono un richiamo di nota `**` |
 | `atteso.md` | chiave di valutazione: struttura, copertina, famiglia visiva, elementi speciali, chiusura, cose da verificare |
 
 ## Casi
@@ -35,7 +36,7 @@ Manca un secondo e terzo caso "dati e numeri" (la raccolta si è fermata a 150 p
 
 ## Come si usa
 
-1. Scegli i casi da provare. Batteria rapida: 03, 07, 08, 11, 14 (tema delicato, commento con molti dati, due confronti molto performanti, dati). Batteria completa: tutti i 14, metà con `input-diviso.md` e metà con `input-continuo.md`.
+1. Scegli i casi da provare. Batteria rapida v3: **05 (markdown), 07, 08, 09, 11** (pulizia dell'input e richiamo di nota, commento con molti dati, due confronti molto performanti). Batteria completa: tutti i 14, metà con `input-diviso.md` e metà con `input-continuo.md`, più i due `input-markdown.md`.
 2. Per ogni caso, in una sessione nuova, lancia la skill con il contenuto dell'input, **senza** mostrare `atteso.md` né le slide di riferimento (la skill non deve copiarle).
 3. Approva il piano così com'è, salvo errori evidenti (annotali: contano nel punteggio "Piano").
 4. Valuta il carosello prodotto con `rubrica.md` e registra il risultato in `risultati/`.
@@ -45,6 +46,11 @@ I caroselli prodotti dai test vanno nella cartella post prodotti con il titolo `
 
 ## Regole
 
+- **Verifiche dei feedback del team** (dalla v3): in ogni valutazione il valutatore controlla esplicitamente pagine nascoste, due copertine, asterischi e Markdown (`istruzioni-valutatore.md`).
+- **Casi contaminati**: la skill contiene caroselli pubblicati sullo stesso tema di alcuni casi. L'esecutore non deve guardarli e il valutatore non premia la somiglianza:
+  - **03 DDL antisemitismo**: `caroselli-canva-ora/references/caroselli-pubblicati/1795021541-ddl-antisemitismo-*.jpg` e `copertine-migliori/01-ddl-antisemitismo.webp` (nel test del 27/11 l'esecutore ha completato il testo copiandolo da lì: escluso dalla batteria rapida);
+  - **07 Manovra**: `copertine-migliori/05-manovra-crescita.webp`;
+  - tema "over 65" (non è un caso, ma è stato provato il 27/11): `copertine-migliori/03-poveri-over65.webp`.
 - **Caso 07 non del tutto alla cieca**: la sua copertina pubblicata ("UN'ALTRA MANOVRA / SENZA UNA STRATEGIA PER CRESCERE") è anche in `caroselli-canva-ora/references/copertine-migliori/05-manovra-crescita.webp`. Valuta la copertina del 07 sui suoi meriti, senza premiare la somiglianza.
 
 - I testi e le immagini dei caroselli pubblicati sono materiale di valutazione: la skill **non** deve riusare queste immagini nei caroselli che produce.

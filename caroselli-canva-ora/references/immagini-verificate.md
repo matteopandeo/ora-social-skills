@@ -28,6 +28,13 @@ URL diretto Pexels: `https://images.pexels.com/photos/<ID>/pexels-photo-<ID>.jpe
 - Passaporti di nazionalità diverse da quella del tema (fuorvianti).
 - Foto con oggetti fuori tono (cappellini, giocattoli) o a colori vivaci in una famiglia scura.
 - Bokeh oro "festoso" per temi delicati.
+- Test del 27/11/2026 (v2):
+  - **bussola** come "strategia" (bocciata due volte);
+  - **martelletto da giudice** (iconografia americana: i giudici italiani non lo usano), **statua della giustizia bendata**, colonnati generici: per la giustizia usa il luogo reale (Palazzo della Consulta, tribunali) da Wikimedia Commons;
+  - **aereo al tramonto arancione**, germogli verdi su fondo chiaro in una famiglia scura;
+  - **pile di monete d'oro** (Unsplash `MEE_C_8fLvU`): generica, usata in 2 prove;
+  - cartelli stradali "Future/Past", cartelli in lingue straniere, giostre e oggetti a colori saturi (scarpine rosa, salvadanaio rosa) in una famiglia scura;
+  - **foto "provvisorie" fuori tema**: mai consegnarle; se il concept non ha una foto, usa lo sfondo neutro della famiglia e segnalalo.
 
 ## Come aggiornare
 

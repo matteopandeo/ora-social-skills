@@ -1,32 +1,32 @@
 ---
 name: "caroselli-canva-ora"
-description: "Crea su Canva i caroselli Instagram di ORA! (3:4, 1080x1440) nello stile dei migliori caroselli del partito, partendo dal testo dell'utente (già diviso per slide o continuo) e dalle sue eventuali immagini. Sceglie per ogni funzione narrativa (copertina, contesto, dati, proposta, CTA) la pagina più adatta dai brand template ORA, le unisce in un unico design, scrive i testi mantenendo font, giallo #ffd957 e logo, e lascia tutto modificabile in Canva. Propone sempre 2 copertine (tema bianco, verdetto giallo enorme su immagine-metafora). Visual: immagini dell'utente, poi ricerca web libera da licenza (Unsplash, Pexels, Wikimedia), poi stock Canva, generate-image solo come ultima risorsa. Mai foto dei template. Usala SEMPRE per un carosello, slide Instagram o testo da trasformare in slide, anche senza nominare ORA o Canva. Per reel vale ora-canva, per miniature YouTube copertine-youtube-ora."
+description: "Crea su Canva i caroselli Instagram di ORA! (3:4, 1080x1440) nello stile dei caroselli pubblicati dal partito, partendo dal testo dell'utente (diviso per slide o continuo) e dalle sue eventuali immagini. Ripulisce il testo da asterischi e formattazione Markdown, sceglie per ogni slide un layout (testo, dati, elenco, nota, chiusura) e la pagina visibile più adatta dei brand template ORA, le unisce in un unico design, scrive i testi mantenendo font, giallo #ffd957 e logo, e lascia tutto modificabile. Costruisce sempre 2 copertine (pagine 1 e 2) tra cui scegliere. Visual: immagini dell'utente, poi ricerca web libera da licenza (Unsplash, Pexels, Wikimedia), poi stock Canva, generate-image solo come ultima risorsa. Mai foto dei template. Usala SEMPRE per un carosello, slide Instagram o testo da trasformare in slide, anche senza nominare ORA o Canva. Per reel vale ora-canva, per miniature YouTube copertine-youtube-ora."
 ---
 
-# ORA! Caroselli Canva
+# ORA! Caroselli Canva (v3)
 
-Questa skill trasforma un testo (e le eventuali immagini) dell'utente in un carosello Instagram ORA! su Canva, completamente modificabile. Il lavoro passa sempre da un **piano approvato** prima di toccare Canva.
+Questa skill trasforma un testo (e le eventuali immagini) dell'utente in un carosello Instagram ORA! su Canva, completamente modificabile. Il lavoro passa sempre da un **piano approvato** prima di toccare Canva. Le novità della v3 sono in `CHANGELOG.md`.
 
 Leggi i file di `references/` nei momenti indicati:
-- `references/copertine-e-visual.md`: le copertine migliori, le 5 formule di copertina, come costruirle con i template, il metodo del concept visivo per ogni slide. **Prima** di scrivere il piano: è la parte creativa e non si salta.
-- `references/ricerca-immagini-web.md`: dove e come cercare le immagini sul web, come sceglierle e importarle in Canva. **Prima** di cercare le immagini.
-- `references/chiusura-cta.md`: la slide CTA finale (modello, cosa cambia, come costruirla). Va **sempre** aggiunta.
-- `references/ricette-impaginazione.md`: tipi di layout per slide (testo alto/basso/centro, leggera, numero, confronti, elenco, card), ricette per i dati, ritmo, titoli dal testo continuo. **Prima** di scrivere la tabella del piano.
-- `references/immagini-verificate.md`: foto e texture già provate. **Prima** di cercare immagini nuove.
-- `references/stile-caroselli.md`: struttura, densità, divisione del testo, tono, giallo, fonti, CTA. **Prima** di scrivere il piano.
-- `references/catalogo-pagine.md`: le pagine dei template, cosa contiene ogni casella e quanto testo regge. **Prima** di scegliere le pagine.
-- `references/canva-protocollo-caroselli.md`: le chiamate Canva verificate, i limiti e come aggirarli. **Prima** di toccare Canva.
+- `references/stile-caroselli.md`: struttura, tipografia, **pulizia dell'input (Markdown, asterischi)**, giallo, dati e fonti, note. **Prima** di scrivere il piano.
+- `references/copertine-e-visual.md`: le copertine migliori, le formule di copertina (A–R), come costruirle, il concept visivo e la famiglia visiva. **Prima** di scrivere il piano: è la parte creativa e non si salta.
+- `references/ricette-impaginazione.md`: i tipi di layout (testo, dati, elenchi, note, chiusura) con le misure dei pubblicati, il ritmo, i titoli. **Prima** di scrivere la tabella del piano.
+- `references/catalogo-pagine.md`: le pagine dei template, **quali sono nascoste**, cosa contiene ogni casella e quanto testo regge. **Prima** di scegliere le pagine.
+- `references/chiusura-cta.md`: la chiusura (CTA fusa, sola, con commento e slogan). Va **sempre** aggiunta.
+- `references/ricerca-immagini-web.md`: dove e come cercare le immagini. **Prima** di cercare le immagini.
+- `references/immagini-verificate.md`: foto già provate e foto da evitare. **Prima** di cercare immagini nuove.
+- `references/canva-protocollo-caroselli.md`: le chiamate Canva verificate, i limiti e i controlli prima del commit. **Prima** di toccare Canva.
 - `references/riferimenti-storici.md`: i caroselli di riferimento e cosa imparare da ciascuno.
 
 ## 1. Dove stanno le cose
 
 | Cosa | ID | Note |
 |---|---|---|
-| Brand template **OGM** | `EAHbd1vsyAY` | 3:4, sorgente di pagine |
-| Brand template **ddl_caccia** | `EAHbd8v4cuQ` | 3:4, sorgente di pagine |
-| Brand template **bonus_200_euro** | `EAHbd-RcYYo` | 3:4, sorgente di pagine |
+| Brand template **OGM** | `EAHbd1vsyAY` | 3:4, sorgente di pagine. **Pagine 7–11 nascoste: non usarle** |
+| Brand template **ddl_caccia** | `EAHbd8v4cuQ` | 3:4, sorgente di pagine (p.3 incompleta) |
+| Brand template **bonus_200_euro** | `EAHbd-RcYYo` | 3:4, sorgente di pagine (p.6 da non usare) |
 | Brand template **Truffarellum** | `EAHbdyefWjQ` | 4:5: solo riferimento di stile, non sorgente di pagine |
-| Modello **slide CTA** | `DAHbZG4u9gU` pagina 2 | ultima slide di **ogni** carosello; design normale, si usa come sorgente di `merge-designs`, non si modifica mai |
+| Modello **slide CTA** | `DAHbZG4u9gU` pagina 2 | ultima slide di **ogni** carosello; design normale, sorgente di `merge-designs`, non si modifica mai |
 | Cartella **template** | `FAHZ-UWrjSk` | |
 | Cartella **post prodotti** | `FAHZ-Xyh_6Y` | destinazione di **ogni** carosello e design di servizio, salvo che l'utente indichi altro |
 | Brand kit "ORA!" | `kAHbc94Im5c` | serve solo a `create-design`, non ai template |
@@ -34,74 +34,81 @@ Leggi i file di `references/` nei momenti indicati:
 
 Regole fisse:
 - **Formato unico 3:4 (1080×1440).** Il 4:5 solo su richiesta espressa dell'utente.
-- **Le pagine si prendono solo dai 3 template sorgente.** Non usare i template di sistema dell'account (`TEMPLATE_carosello_*`, "commento notizia", "Il voto è tuo"): sono vecchi.
+- **Le pagine si prendono solo dai 3 template sorgente** (e dal modello CTA). Non usare i template di sistema dell'account (`TEMPLATE_carosello_*`, "commento notizia", "Il voto è tuo"): sono vecchi.
+- **Pagine nascoste**: le pagine nascoste di un brand template arrivano **nascoste** nel carosello e l'API non lo mostra né lo corregge. Nel template OGM sono nascoste le **p.7–p.11** (verificato il 03/12/2026): non usarle mai. Dettagli in `catalogo-pagine.md`.
 - **I template non si modificano mai.** Si lavora su design creati a partire da loro.
 - Titolo del carosello: `Carosello – <tema> – AAAA-MM-GG`.
 
 ## 2. Cosa ti serve dall'utente
 
 - **Testo**: già diviso per slide ("Slide 1: …") oppure continuo. Se manca, chiedilo: non inventare contenuti politici.
+- **Testo completo**: se nel testo ci sono parti illeggibili, coperte, segnaposto ("[testo non leggibile]", "[…]", "DA INSERIRE") o valori mancanti, **chiedi le parti mancanti prima del piano**. Non ricostruirle dai caroselli di riferimento (sono riferimenti di stile, non fonti) e non costruire slide con segnaposto.
 - **Immagini** (facoltative): file sul computer, link, oppure nessuna.
-- Facoltativi: tema in due parole (per il titolo), CTA specifica, fonti dei dati.
-- **Foto di persone reali**: se il carosello ruota intorno a una persona (dichiarazione di un politico, citazione), chiedi la foto all'utente: non si cerca sul web e non si genera. Lo stesso per collage di screenshot (commenti, titoli di giornale).
-- **Campagne o rubriche con identità propria** (marchio di campagna, formato diverso, serie con illustrazione ricorrente): chiedi se esiste già un modello della campagna; se sì, non applicare lo stile standard senza conferma.
+- Facoltativi: tema in due parole (per il titolo), CTA specifica, fonti dei dati, caption del post.
+- **Foto di persone reali**: se il carosello ruota intorno a una persona, chiedi la foto all'utente: non si cerca sul web e non si genera. Lo stesso per collage di screenshot.
+- **Campagne o rubriche con identità propria**: chiedi se esiste già un modello della campagna; se sì, non applicare lo stile standard senza conferma.
 
 Se l'utente ha già dato tutto, non fare domande: passa al piano.
 
 ## 3. Flusso
 
 ### Passo 1: analisi
-1. Leggi `references/copertine-e-visual.md`, `references/stile-caroselli.md` e `references/catalogo-pagine.md`, e guarda le copertine in `references/copertine-migliori/` se sono disponibili.
-2. Capisci il tipo di input:
+1. Leggi `references/stile-caroselli.md`, `references/copertine-e-visual.md`, `references/ricette-impaginazione.md` e `references/catalogo-pagine.md`, e guarda le copertine in `references/copertine-migliori/` se sono disponibili.
+2. **Ripulisci il testo** (`stile-caroselli.md` §7): togli asterischi, segni Markdown (`**`, `*`, `_`, `#`, `>`, trattini e numeri di elenco, backtick, `[testo](link)`) e richiami di nota. Le marcature `**…**` dell'utente indicano dove va l'enfasi; un `**` senza coppia è un richiamo di nota, e il paragrafo che lo riprende diventa una `nota-piè` o una `card-nota` (`stile-caroselli.md` §11). Nel piano il testo è già pulito.
+3. Capisci il tipo di input:
    - **già diviso per slide**: ogni slide è approvata; la mantieni intatta (vedi §4);
    - **continuo**: lo dividi tu secondo `stile-caroselli.md` §5.
-3. Assegna a ogni slide una **funzione** (copertina, contesto, spiegazione, dati, confronto, proposta, chiusura).
-4. **Copertina**: prepara **2 proposte** con formule diverse (`copertine-e-visual.md` §2–4): TEMA bianco + VERDETTO giallo, ≤ 14 parole, nessun paragrafo. Se la slide 1 dell'utente è lunga, condensala con le sue parole e sposta il resto, intatto, in una slide 2 (proposta da approvare).
-5. **Slide CTA finale: sempre**, anche se l'utente non l'ha scritta (`references/chiusura-cta.md`). Se l'ultima slide dell'utente è una sintesi breve, **diventa** la slide CTA (commento + slogan con le sue parole); altrimenti la CTA è una slide in più.
-6. **Concept visivo** per ogni slide con immagine (`copertine-e-visual.md` §5–6): parola chiave → metafora/oggetto concreto → ricerche in inglese per il web. Se l'utente ha dato foto, parti dalle sue.
+4. Assegna a ogni slide una **funzione** (copertina, fatto, premessa condivisa, contesto, dati, tesi, proposte, chiusura) e un **layout** (`ricette-impaginazione.md` §2). Ogni riga di soli dati diventa un layout dati.
+5. **Copertina**: prepara **2 proposte** con formule diverse (`copertine-e-visual.md` §2–4). Le costruirai **entrambe**, come pagine 1 e 2.
+6. **Chiusura**: scegli la variante (`chiusura-cta.md` §1): di norma `cta-fusa` con l'ultima slide dell'utente; `cta` sola dopo un testo lungo, un elenco o un diagramma, e nei temi delicati. Commento e slogan scritti da te solo se l'utente li chiede.
+7. **Concept visivo** per ogni slide con immagine (`copertine-e-visual.md` §5–6) e **famiglia visiva** con i suoi 3 parametri. Se l'utente ha dato foto, parti dalle sue.
 
 ### Passo 2: piano (da far approvare)
-Mostra prima le **2 proposte di copertina** (formula, testo TEMA/VERDETTO/riga secondaria, pagina template, concept + ricerche stock), poi **un'unica tabella** per le slide, poi aspetta l'approvazione:
+Mostra prima le **2 proposte di copertina** (formula, testo TEMA/VERDETTO/riga secondaria, pagina template, concept + ricerche), poi la **famiglia visiva** e la **scala tipografica** (una riga ciascuna), poi **un'unica tabella** per le slide, poi aspetta l'approvazione:
 
-| # | Funzione | Layout | Pagina template | Testo della slide (esatto) | Giallo | Concept visivo (ricerca) | Note |
+| # | Funzione | Layout | Pagina template | Testo della slide (esatto, già pulito) | Giallo | Concept visivo (ricerca) | Note |
 |---|---|---|---|---|---|---|---|
-| 2 | Dati | bonus p.3 | … | "tra 26 e 60 miliardi" | forbici che tagliano una banconota (*scissors cutting banknote*) | — |
-| 3 | Spiegazione | OGM p.5 | … | — | monete nel ghiaccio (*coins frozen in ice*) | refuso corretto: "trà" → "tra" |
-| … | | | | | | |
-| 9 | Chiusura CTA | `DAHbZG4u9gU` p.2 | commento: "…" · slogan: "…" + CTA fissa | (slogan bianco) | carta nera stropicciata, stessa serie della slide 7 | aggiunta d'ufficio |
+| 1–2 | Copertine | formula A · formula C | ddl p.2 · ddl p.2 | … | "TROPPE AMBIGUITÀ" | … | proposta 1 e 2, costruite entrambe |
+| 3 | Dati | `numero` | ddl p.2 | tesi "…" · numero "26 MILIARDI" · didascalia "…" · conseguenza "…" | "26 MILIARDI" | fondo nero pieno | fonte: da chiedere |
+| 4 | Dato + precisazione | `numero-nel-titolo` + `card-nota` + `nota-piè` | OGM p.6 + OGM p.4 | … | "141 MILA" | aeroporto di notte (*airport night departures*) | asterischi tolti; nota a piè: «Parte dell'aumento…» |
+| … | | | | | | | |
+| 9 | Chiusura | `cta-fusa` | `DAHbZG4u9gU` p.2 | "L'Italia ha bisogno di…" (98 car.) + CTA fissa | — | stessa foto della copertina, ritaglio diverso | — |
 
 Le immagini le cerchi tu dopo l'approvazione del piano (`ricerca-immagini-web.md`); l'utente le vede già al loro posto nell'anteprima e può chiedere di cambiarle.
 
 Regole del piano:
-- **Pagina template**: scelta dal catalogo per funzione **e** per capienza. Il testo deve stare nella capienza della casella; se non ci sta, dividi su due slide. Copertine: pagina indicata dalla formula in `copertine-e-visual.md` §4 (ddl p.2, bonus p.1, OGM p.6, OGM p.2, OGM p.1). Slide interne, scelte di partenza: contesto OGM p.2, spiegazione OGM p.3/p.5, elenco bonus p.2, dati bonus p.3, confronto OGM p.4, proposta OGM p.6, chiusura bonus p.6. Mai ddl p.3 e OGM p.10 (incomplete).
-- **Giallo**: nei titoli, di norma la **seconda riga** (il giudizio, 3–7 parole) in giallo e la prima (l'oggetto) in bianco; nel corpo 1–2 tratti di 3–9 parole per slide. Si ottiene in caselle che hanno già tratti gialli; oppure un'intera casella gialla con `format_text` (va bene per un verdetto o un titolo breve, non per il corpo).
-- **Layout** (`ricette-impaginazione.md` §2): ogni slide ha un tipo (`testo-alto`, `testo-basso`, `testo-centro`, `leggera`, `numero`, `confronto-2`, `confronto-3`, `elenco`, `card`, `cta`). Mai 3 slide consecutive dello stesso tipo; i numeri chiave **non** restano dentro un paragrafo; dopo 3–4 slide dense una `leggera`.
-- **Titoli**: con input continuo ogni slide densa ha un titolo ricavato dalle parole dell'utente (`ricette-impaginazione.md` §5).
-- **Maiuscole**: se trasformi in maiuscolo un testo che l'utente ha scritto in minuscolo (titoli, slogan CTA: la casella dello slogan rende tutto maiuscolo da sola), scrivilo nelle Note. Le minuscole volute in copertina (es. "hai … che fai?") restano minuscole: scegli una casella che non forza il maiuscolo.
-- **Il piano coincide con il risultato**: i testi di copertina e CTA scritti nel piano sono quelli che costruisci.
-- **Famiglia visiva** (una riga sopra la tabella): tono, colore e trattamento comuni a tutto il carosello, decisi a partire dalla copertina (es. "foto scure quasi in bianco e nero, soggetti singoli, luce dura").
-- **Concept visivo** per ogni slide: "foto utente <nome>", oppure **immagine di enfasi** (concept + ricerca in inglese), oppure **sfondo neutro della famiglia** (texture o astratto scuro, + ricerca) per le slide di solo approfondimento. Due slide neutre consecutive usano sfondi abbinati (stessa serie o stessa immagine con ritagli diversi). Mai foto generiche "a tema" se esiste una metafora migliore.
-- **Note**: ogni intervento sul testo dell'utente (refuso corretto, testo scritto da te, accorciamento minimo con originale → nuova versione, slide divisa in due), ogni dato senza fonte (chiedila), ogni scelta di CTA diversa dalla standard.
-- Sotto la tabella: numero di slide, template usati, e le domande aperte (solo quelle che bloccano).
+- **Pagina template**: dal `catalogo-pagine.md` (tabella per funzione: una pagina per funzione), per funzione **e** per capienza. Se il testo non entra, dividi su due slide. **Mai OGM p.7–p.11** (nascoste), **mai ddl p.3, bonus p.6**.
+- **Layout** (`ricette-impaginazione.md`): ogni slide ha un tipo; i numeri chiave **non** restano dentro un paragrafo; mai più di 3 slide consecutive dello stesso tipo (salvo una `serie`); le proposte di 2–4 voci con titoletto vanno in `elenco-titoletti`.
+- **Scala tipografica** (`stile-caroselli.md` §4): titoli 74–120 px secondo la lunghezza, corpo 48–64 px secondo la quantità di testo, titolo/corpo ≥ 1,5, uguale su tutte le slide.
+- **Giallo** (`stile-caroselli.md` §9): nei titoli oggetto bianco / giudizio giallo; nel corpo 1–2 tratti, sulla chiusa del paragrafo, oppure una parola-chiave per voce negli elenchi; partendo dalle marcature `**` dell'utente; mai su note, cautele e fonti. Scrivi da dove viene ogni scelta.
+- **Titoli**: con input continuo ogni slide densa ha un titolo ricavato dalle parole dell'utente (`ricette-impaginazione.md` §7); con input diviso una slide senza titolo resta senza titolo.
+- **Maiuscole**: se trasformi in maiuscolo un testo che l'utente ha scritto in minuscolo, scrivilo nelle Note. Le minuscole volute ("tutti PARLANO di…") restano: scegli una casella che non forza il maiuscolo.
+- **Il piano coincide con il risultato**: i testi scritti nel piano sono quelli che costruisci.
+- **Concept visivo** per ogni slide: "foto utente <nome>", oppure **immagine di enfasi** (concept + ricerca in inglese), oppure **sfondo neutro o fondo pieno della famiglia** per le slide di approfondimento e per **tutte le slide di dati e diagrammi**. Mai foto generiche "a tema" se esiste una metafora migliore.
+- **Note**: ogni intervento sul testo dell'utente (segni Markdown e richiami tolti, refuso corretto, testo scritto da te, accorciamento minimo con originale → nuova versione, slide divisa in due, nota impaginata a piè), ogni dato senza fonte (chiedila), ogni scelta di chiusura.
+- Sotto la tabella: numero di pagine (2 copertine + slide + chiusura), template usati, e le domande aperte (solo quelle che bloccano: parti mancanti del testo, fonti, dati incoerenti).
 
 Se l'utente ha chiesto esplicitamente di creare il carosello, l'approvazione del piano vale anche per le unioni di pagine (`merge-designs`) e per il salvataggio finale dei testi; per qualunque cambiamento successivo chiedi di nuovo.
 
 ### Passo 3: costruzione
 Segui `references/canva-protocollo-caroselli.md`:
 1. **Design di servizio**: per ogni template usato, `create-design-from-brand-template` (tutte le pagine), poi subito `move-item-to-folder` → `FAHZ-Xyh_6Y`. Annota gli ID: andranno nel cestino.
-2. **Unione**: `merge-designs`, una sola operazione per chiamata, a blocchi di slide consecutive dello stesso template, nell'ordine del piano (le pagine si possono ripetere). Titolo `Carosello – <tema> – AAAA-MM-GG`. Poi subito `move-item-to-folder` → `FAHZ-Xyh_6Y`.
+2. **Unione**: `merge-designs`, una sola operazione per chiamata, a blocchi di slide consecutive dello stesso template, nell'ordine del piano: **le due copertine come pagine 1 e 2**, poi le slide, poi la chiusura dal modello `DAHbZG4u9gU` p.2. Titolo `Carosello – <tema> – AAAA-MM-GG`. Poi subito `move-item-to-folder` → `FAHZ-Xyh_6Y`.
 3. **Immagini**:
    - dell'utente: caricale (`upload-asset-from-url` per i link, `create-upload-url` + `scripts/canva_file.py carica` per i file);
    - per tutte le altre slide: cercale sul web seguendo `references/ricerca-immagini-web.md` (concept del piano, banche ammesse, 2–3 candidate per slide) e importale con `upload-asset-from-url`.
 4. **Transazione**: `read-design` con `open_transaction:true`, 2 pagine alla volta. Poi, pagina per pagina, una chiamata `edit-design` con:
-   - pulizia degli elementi del vecchio tema (testate, persone scontornate, etichette, caselle in più);
-   - testi: `replace_text` sulle caselle monocolore, `find_and_replace_text` tratto per tratto sulle caselle con il giallo;
-   - immagine (dell'utente o trovata sul web): `update_fill` + `crop_media` (soggetto libero da testo e logo), scurita se serve; fonte della foto nelle note del relatore. Se la miniatura non convince, prova la candidata successiva;
-   - note del relatore sostituite con il testo completo della slide e la fonte.
-   Dopo ogni chiamata **guarda la miniatura**: testo uscito dalla casella, sovrapposizioni, logo coperto, foto sbagliata. Correggi prima di passare alla pagina successiva.
-5. **Nessuna immagine di template resta nel carosello**: né foto con soggetto né sfondi astratti (lo sfocato blu/oro di bonus p.2–5 compreso). Ogni sfondo viene dalla famiglia visiva del carosello (`copertine-e-visual.md` §5).
-6. **Copertina**: costruiscila secondo la formula scelta (`copertine-e-visual.md` §4): elimina quello che non serve, ingrandisci e colora le caselle di TEMA e VERDETTO, interlinea stretta, blocco di testo dove l'immagine sarà scura. Controlla la miniatura con particolare cura: è la slide che conta di più.
-7. **Anteprima e salvataggio**: mostra le miniature di tutte le pagine (o descrivile una per una se non puoi mostrarle), poi `edit-design` `finalize:"commit"`. Non dire "salvato" prima del commit riuscito.
+   - pulizia degli elementi del vecchio tema (testate, persone scontornate, etichette, scritte a mano, caselle in più con le loro forme di fondo);
+   - testi: `replace_text` sulle caselle monocolore, `find_and_replace_text` tratto per tratto sulle caselle con il giallo; tratti del template non usati svuotati (protocollo §5.1);
+   - dimensioni secondo la scala del piano (`format_text`); interlinea ≥ 1,05 nei titoli con maiuscole accentate dopo la prima riga;
+   - elementi del layout: riga Fonte e nota a piè con `add_text`; barre, separatori, box, fondi pieni con `insert_shape` (`ricette-impaginazione.md` §8);
+   - immagine: `update_fill` + `crop_media` (soggetto libero da testo e logo), scurita se serve; fonte della foto nelle note del relatore;
+   - note del relatore sostituite con il testo completo della slide e la fonte (sulle copertine: "COPERTINA – PROPOSTA 1/2, formula …: tieni questa oppure l'altra ed elimina quella che non usi").
+   Dopo ogni chiamata **guarda la miniatura**: testo uscito dalla casella, sovrapposizioni, accenti che toccano la riga sopra, logo coperto, foto sbagliata. Correggi prima di passare alla pagina successiva.
+5. **Nessuna immagine di template resta nel carosello**: né foto con soggetto né sfondi astratti (lo sfondo pagina di bonus p.2–5 va coperto al 100%). Ogni sfondo viene dalla famiglia visiva del carosello.
+6. **Copertine**: costruiscile secondo le formule scelte (`copertine-e-visual.md` §4). Controlla le miniature con particolare cura: sono le slide che contano di più.
+7. **Controlli prima del commit** (protocollo §9): nessun segno Markdown o asterisco sulle slide; testo identico al piano carattere per carattere; layout effettivo vario; nessuna pagina da OGM p.7–p.11; nessun segnaposto salvo "Fonte: [da inserire]".
+8. **Anteprima e salvataggio**: mostra le miniature di tutte le pagine (o descrivile una per una se non puoi mostrarle), poi `edit-design` `finalize:"commit"`. Non dire "salvato" prima del commit riuscito.
 
 ### Passo 4: revisione dei visual (solo se l'utente chiede cambi)
 1. **Foto da cambiare**: prova la candidata successiva o una nuova ricerca sul web (cambiando concept se serve).
@@ -113,28 +120,36 @@ Segui `references/canva-protocollo-caroselli.md`:
 1. `export-design` PNG 1080 px di tutte le pagine; se l'ambiente lo permette scaricale con `scripts/canva_file.py scarica`.
 2. Messaggio finale breve:
    - link al carosello e cartella in cui si trova (`FAHZ-Xyh_6Y` = post prodotti, salvo indicazione diversa);
-   - interventi fatti sul testo (se ce ne sono stati);
-   - **design di servizio da mettere nel cestino** (titolo e link): Canva non li cancella via API.
+   - **le due copertine**: "Le pagine 1 e 2 sono le due proposte di copertina: tieni quella che preferisci ed elimina l'altra prima di pubblicare";
+   - **pagine nascoste**: "Prima di scaricare o pubblicare, apri il carosello in vista griglia e controlla che nessuna pagina abbia l'icona dell'occhio barrato; se c'è, clic destro sulla miniatura → Mostra pagina (e dimmi quale pagina era: la aggiungo al catalogo)";
+   - interventi fatti sul testo (segni tolti, note, refusi), fonti ancora da inserire;
+   - righe "Fonte" e note a piè nel font predefinito di Canva, se ce ne sono;
+   - le ricette "(da verificare)" usate e se hanno funzionato;
+   - **design di servizio da mettere nel cestino** (titolo e link): Canva non li cancella via API;
+   - nei temi delicati: la CTA è su una slide a sé e si può togliere.
    - Niente caption: non è richiesta.
 
 ## 4. Il testo dell'utente
 
 - Slide già approvate: **intatte**. Nessuna riformulazione, nessuno spostamento di frasi.
+- **Sempre**, segnalato nel piano: togliere asterischi, segni Markdown e richiami di nota; nessun segno di formattazione arriva sulle slide (`stile-caroselli.md` §7). Una nota dell'utente va a piè di slide (34 px, senza simboli, mai gialla) o in una card se fa parte del ragionamento (`stile-caroselli.md` §11).
 - Ammessi, sempre **segnalati nel piano**:
-  - correggere refusi, accenti e apostrofi;
-  - scegliere 1–2 parole gialle per slide;
-  - scrivere copertina e CTA se mancano;
+  - correggere refusi, accenti e apostrofi (non le correzioni ironiche come "(-REBBE)" né le minuscole volute);
+  - scegliere dove va il giallo, partendo dalle marcature dell'utente;
+  - proporre la copertina (le frasi scritte da te marcate "proposta di Claude");
   - accorciare il **minimo indispensabile** un testo che non entra (altrimenti dividerlo su un'altra slide).
-- Ogni numero ha la riga "Fonte:". Se la fonte manca, chiedila: non inventarla.
-- Tutto il resto (riscrivere, aggiungere argomenti o dati) solo su richiesta esplicita.
+- **Parti mancanti**: si chiedono, non si ricostruiscono. Nessun segnaposto sulle slide, salvo "Fonte: [da inserire]".
+- Ogni numero ha una fonte data dall'utente; se manca, chiedila e usa "Fonte: [da inserire]". Mai fonti scritte a memoria.
+- Tutto il resto (riscrivere, aggiungere argomenti o dati, commento e slogan inventati) solo su richiesta esplicita.
 
 ## 5. Elementi fissi
 
-- Logo ((ORA!)) già presente in basso al centro: non si tocca e non si copre.
-- **Nessuna freccia di avanzamento** e nessun contatore di pagina (decisione del team: nei caroselli pubblicati non ci sono). Le frecce disegnate a mano già presenti in alcune pagine dei template (OGM p.3, p.11) sono elementi editoriali e si possono tenere.
-- Ultima slide: **sempre** la slide CTA dal modello `DAHbZG4u9gU` p.2 (commento + slogan variabili, "Iscriviti e partecipa / per approfondire e sostenere le nostre proposte." + LINK IN BIO fissi), anche se l'utente non l'ha scritta. Dettagli: `references/chiusura-cta.md`.
+- Logo ((ORA!)) già presente in basso al centro: non si ridimensiona e non si copre; niente testo né forme sotto y 1280.
+- **Nessuna freccia di avanzamento** e nessun contatore di pagina (decisione del team, confermata il 03/12/2026). Ammesse solo, se le ha scritte l'utente, la freccia dentro un dato ("85.000 → 100.000 €") e un solo `ponte` per carosello; le frecce disegnate a mano dei template si possono tenere accanto a un dato.
+- **Emoji**: solo come icone di una `serie` scritte dall'utente; altrove si tolgono e si segnalano.
+- Chiusura: **sempre** il blocco CTA del modello `DAHbZG4u9gU` p.2 ("Iscriviti e partecipa / per approfondire e sostenere le nostre proposte." + LINK IN BIO), fuso con l'ultima slide o da solo (`references/chiusura-cta.md`).
 - Nessuna dicitura AI sulle slide.
-- Riga "Fonte:": unica eccezione in cui si usa `add_text` (32 px, bianco, sopra il logo), perché i template non hanno una casella per la fonte.
+- `add_text` solo per la riga "Fonte:" e la nota a piè (34 px, sopra il logo); `insert_shape` solo per gli elementi grafici elencati in `ricette-impaginazione.md` §8.
 
 ## 6. Visual: gerarchia
 
@@ -145,6 +160,7 @@ Segui `references/canva-protocollo-caroselli.md`:
 
 Mai:
 - riciclare le foto dei template o dei caroselli di riferimento;
+- consegnare foto "provvisorie" fuori tema (meglio lo sfondo neutro della famiglia);
 - generare con l'AI persone reali riconoscibili o loghi di partiti;
 - dedurre l'identità di una persona da una foto (se serve il nome, chiedilo);
 - caricare file su siti esterni per ottenere un link.
@@ -152,16 +168,20 @@ Mai:
 ## 7. Regole di comportamento
 
 - Una sola tabella di piano, approvata in blocco; poi costruisci senza fermarti a ogni slide.
-- Se nessuna pagina del catalogo va bene per una slide, dillo nel piano e proponi l'alternativa più vicina; non inventare layout con `add_text` e forme.
+- Se nessuna pagina del catalogo va bene per una slide, dillo nel piano e proponi l'alternativa più vicina; le ricette "(da verificare)" si provano, e se non riescono si usa il ripiego indicato.
 - Se una transazione resta aperta senza commit, dillo all'utente: le modifiche non salvate si perdono.
 - Se lavori da un ambiente cloud e l'upload o il download falliscono per la rete, spiega che servono gli host `www.canva.com` ed `export-download.canva.com` (vedi protocollo §10) oppure i link pubblici delle immagini.
-- Quando l'utente corregge a mano una slide prodotta, rileggila e aggiungi la correzione come regola in `references/stile-caroselli.md` o nel catalogo.
+- Quando l'utente corregge a mano una slide prodotta, o segnala una pagina nascosta, rileggila e aggiungi la correzione come regola in `references/stile-caroselli.md` o nel catalogo.
 
 ## 8. Errori frequenti
 
+- **Pagina nascosta nel carosello**: è stata presa da una pagina nascosta del template (OGM p.7–p.11). L'API non la vede: l'utente la rende visibile dall'editor; tu aggiorna il catalogo e non usare più quella pagina.
+- **Asterischi o segni Markdown sulla slide** («prima.**», «**Parte…»): l'input non è stato ripulito o i segni sono rimasti ai bordi dei tratti. Toglili prima del commit.
 - **"Only a single operation per merge request is supported"**: `merge-designs` accetta una sola operazione per chiamata.
 - **"Invalid at operations[0].source.design_id"**: hai passato un brand template a `merge-designs`; crea prima il design di servizio.
 - **Testo diventato tutto bianco o tutto giallo**: `replace_text` o `format_text` su una casella bicolore. Prima del commit: `cancel` e rifai con `find_and_replace_text`.
+- **Grassetti o corsivi non voluti**: tratti del template riempiti con il testo dell'utente; svuotali (protocollo §5.1).
+- **Accento che tocca la riga sopra**: interlinea del titolo < 1,05 con una maiuscola accentata dopo la prima riga.
 - **Casella che scende sul logo**: testo oltre la capienza. Riduci di poco la dimensione o dividi la slide.
 - **Foto davanti al testo**: `insert_fill` senza `layer_element back`; sulle pagine con cornice usa `update_fill`.
 - **Upload 403**: rete dell'ambiente cloud (protocollo §10).
@@ -169,14 +189,16 @@ Mai:
 ## Checklist finale (prima del commit)
 
 - [ ] Piano approvato; carosello 1080×1440 nella cartella giusta, con il titolo convenzionale.
-- [ ] Copertina secondo la formula approvata: TEMA bianco + VERDETTO giallo enorme, ≤ 14 parole, nessun paragrafo, testo su zona scura.
-- [ ] Tutte le slide nella stessa famiglia visiva: immagine di enfasi sul concept oppure sfondo neutro della famiglia (utente o web, fonte nelle note); slide consecutive abbinate; nessuna immagine di template.
-- [ ] Testo dell'utente intatto salvo gli interventi segnalati nel piano.
-- [ ] Ogni casella entro la sua capienza; nessuna sovrapposizione; logo scoperto.
-- [ ] 1–2 parole gialle per slide; maiuscole accentate corrette; niente emoji.
-- [ ] Ogni numero con "Fonte:".
-- [ ] Nessun elemento residuo dei template (foto, testate, persone, etichette).
-- [ ] Nessuna freccia di avanzamento né contatore.
-- [ ] Ultima slide = CTA dal modello `DAHbZG4u9gU` p.2, con sfondo della famiglia visiva.
-- [ ] Note del relatore aggiornate.
-- [ ] Elenco dei design di servizio pronto per il cestino.
+- [ ] **Due copertine costruite**, pagine 1 e 2, secondo le formule approvate; verdetto ≥ 1,3 × tema (salvo copertina "misura"), ≤ 14 parole (formula R ≤ 33), testo su zona scura.
+- [ ] **Nessuna pagina da OGM p.7–p.11** (pagine nascoste), né ddl p.3 o bonus p.6.
+- [ ] **Nessun asterisco, segno Markdown o simbolo di richiamo** sulle slide; note a piè senza simboli.
+- [ ] Testo dell'utente intatto salvo gli interventi segnalati nel piano; nessuna parte ricostruita; nessun segnaposto salvo "Fonte: [da inserire]".
+- [ ] Layout dichiarato ed effettivo per ogni slide; numeri chiave fuori dai paragrafi; mai più di 3 slide uguali di fila (salvo `serie`).
+- [ ] Scala tipografica unica; accenti che non toccano la riga sopra; ogni casella entro la sua capienza; logo scoperto.
+- [ ] Giallo sul giudizio e sui dati, nei limiti; mai su note, cautele, fonti.
+- [ ] Ogni numero con la fonte dell'utente o "Fonte: [da inserire]".
+- [ ] Tutte le slide nella stessa famiglia visiva; slide dati su fondo pieno o neutro; nessuna immagine di template.
+- [ ] Nessuna freccia di avanzamento né contatore; emoji solo come icone di una serie dell'utente.
+- [ ] Chiusura con il blocco CTA del modello `DAHbZG4u9gU` p.2, nella variante scelta.
+- [ ] Note del relatore aggiornate (copertine comprese).
+- [ ] Messaggio di consegna con: scelta della copertina, controllo delle pagine nascoste, design di servizio per il cestino.

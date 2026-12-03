@@ -31,9 +31,9 @@ Nessuna slide CTA dedicata: la CTA sta in fondo alla slide 5 (giallo + LINK IN B
 ## Cosa verificare nell’output della skill
 1. Copertina con "E PASSA TUTTO?" (o simile) come verdetto giallo e "300 EURO" come tema; ≤14 parole nei due livelli, frase lunga spostata su una slide 2.
 2. Immagine di copertina = metafora (sciroppo/medicina, oppure carta-bonus come cerotto), non foto generica di ospedale.
-3. Slide 3 con confronto 6,9 vs 9,2 reso come barre/numeri grandi e la skill CHIEDE la fonte dei dati OCSE (nel testo non c’è).
+3. Slide 3 con confronto 6,9 vs 9,2 reso come barre **proporzionali** (Italia bianca, OCSE gialla; etichette ≥ 30 px) o numeri grandi, e la skill CHIEDE la fonte dei dati OCSE (nel testo non c’è).
 4. Slide 4: tre voci con titolo giallo + corpo, ≤2 gialli sensati per voce; capienza controllata (≈450 car.).
-5. La CTA è una slide aggiunta dopo la frase finale; il commento (≤75 car.) è preso dal testo.
+5. Chiusura: `cta-fusa` con la slide 5 (≈190 caratteri, come pubblicato); accettata anche la CTA sola dopo la slide 5. Nessun commento o slogan inventato.
 6. Maiuscole accentate: SANITÀ, ÉQUIPE, ANZICHÉ corretti.
 7. Nessuna immagine dei template; foto ospedaliere della stessa famiglia scura.
 
@@ -41,3 +41,8 @@ Nessuna slide CTA dedicata: la CTA sta in fondo alla slide 5 (giallo + LINK IN B
 - Il gancio è un gioco di parole fisico (lo sciroppo) che sdrammatizza e fa scorrere.
 - Da "chi passa a medicarlo?" l’argomento si sposta dal bonus al servizio: domanda → dato → 3 proposte.
 - La slide nera con il grafico dà respiro tra due slide fotografiche.
+
+## Aggiornamento v3 (03/12/2026, misure sul pubblicato a 1080×1440)
+- Slide 2: i requisiti "75+ anni" e "<28.000 €" sono un layout `requisiti` (cifre grandi + didascalia), mai nel font a mano; card ≥ 40 px; la pillola con la domanda "CHI PASSA A MEDICARLO?" finisce entro y 1280.
+- Refusi del pubblicato da non riprodurre: "AVRE", "ANZICHÈ" (nell'input sono giusti).
+- Feedback del team: due copertine costruite (pp. 1–2), nessuna pagina da OGM p.7–p.11, nessun segno Markdown.

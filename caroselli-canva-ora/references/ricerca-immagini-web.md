@@ -69,6 +69,10 @@ Una foto va bene se:
 
 Per la **copertina** scegli l'immagine più forte e più semplice: un soggetto, sfondo pulito.
 
+**Istituzioni, leggi, sentenze**: cerca su Wikimedia Commons il **luogo reale** (Palazzo della Consulta, Montecitorio, Palazzo Madama, Palazzo Chigi, Berlaymont della Commissione europea), scurito, invece dei cliché (martelletto, statua della giustizia, colonnati generici: `immagini-verificate.md`, "Da evitare"). È la scelta dei caroselli pubblicati.
+
+**Slide di dati e diagrammi**: niente foto dettagliata dietro; fondo pieno o texture neutra della famiglia (`copertine-e-visual.md` §5).
+
 ## 5. Da URL a slide
 
 1. `upload-asset-from-url(url, name)` con l'URL diretto e un nome tipo `ORA carosello <tema> – slide N – <concept>`. A scaricare è Canva, quindi funziona anche negli ambienti cloud con rete limitata. La risposta dà `asset.id` e le dimensioni.

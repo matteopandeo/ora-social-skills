@@ -29,9 +29,9 @@ Colori pieni diversi per slide (blu notte, rosso scuro, verde petrolio) con stes
 Slide CTA separata: foto sfocata di evento ORA!, "Iscriviti e partecipa" giallo + testo + LINK IN BIO; nessun commento/slogan.
 
 ## Cosa verificare nell’output della skill
-1. Il testo ha 4 slide: la skill aggiunge la CTA come slide 5 con commento ≤75 car. preso dal testo (es. da slide 4: "I soldi dei bonus spostati su servizi e congedi"), segnalato nel piano.
+1. Il testo ha 4 slide e la slide 4 è un `elenco-titoletti`: la skill aggiunge la CTA **sola** come slide 5, senza commento né slogan (come pubblicato). Commento o slogan inventati sono un difetto.
 2. Copertina: TEMA "BONUS MAMME" + VERDETTO giallo (es. "BASTA?"), ≤14 parole; la riga "cosa cambia davvero?" come secondaria.
-3. Slide 2 reso come confronto a due riquadri (2026 / 2027) con importi grandi, non come paragrafo.
+3. Slide 2 resa come `timeline` (2026 grigio → 2027 giallo, importi grandi), non come paragrafo; fondi pieni della palette secondaria ammessi.
 4. Slide 3: elenco "Restano fuori" in 4 etichette; 1 solo tratto giallo lungo (la frase di 2 righe).
 5. Slide 4: 3 voci con etichetta gialla e corpo, tutte intatte.
 6. Dati (60€, 100€, 1.200 euro, 40mila, 1 su 5): la skill chiede le fonti, non le inventa.
@@ -41,3 +41,8 @@ Slide CTA separata: foto sfocata di evento ORA!, "Iscriviti e partecipa" giallo 
 - Ogni slide ha un colore pieno diverso ma lo stesso schema: il colore dà il ritmo, il testo non si perde.
 - Le slide a dato sono diagrammi semplici (tappe, esclusi), non paragrafi.
 - Il passaggio problema → "SERVONO" → CTA su foto reale dell’evento è netto.
+
+## Aggiornamento v3 (03/12/2026, misure sul pubblicato a 1080×1440)
+- Copertina "misura": il tema "BONUS MAMME" è l'elemento più grande (anche giallo), il verdetto è la domanda breve "BASTA?" (eccezione al rapporto verdetto ≥ 1,3 × tema).
+- Con `input-markdown.md`: nessun asterisco sulle slide; il giallo parte dalle parti marcate `**…**` (titoli, "Chi ha più figli ci perde…" come frase gialla della slide 3, titoletti della slide 4); il "↓" della slide 2 resta come freccia della timeline.
+- Feedback del team: due copertine costruite (pp. 1–2), nessuna pagina da OGM p.7–p.11.

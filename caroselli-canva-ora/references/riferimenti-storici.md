@@ -2,7 +2,7 @@
 
 Indice: 1. I brand template sorgente · 1b. Le copertine migliori · 2. Gli 8 caroselli storici · 3. Cosa copiare e cosa no
 
-I caroselli storici sono **riferimenti di stile** (struttura, tono, densità, formule di copertina e chiusura). Le **pagine** si prendono solo dai 3 brand template sorgente in 3:4 (`catalogo-pagine.md`). Le foto dei riferimenti non si riutilizzano mai: erano legate ai loro argomenti.
+I caroselli storici sono **riferimenti di stile** (struttura, tono, densità, formule di copertina e chiusura), **non fonti di testo**: se l'argomento del carosello coincide con uno dei riferimenti, non copiarne testo, concept visivi o sequenza di layout, e non usarli per completare parti mancanti dell'input (chiedile all'utente). Le **pagine** si prendono solo dai 3 brand template sorgente in 3:4 (`catalogo-pagine.md`). Le foto dei riferimenti non si riutilizzano mai: erano legate ai loro argomenti.
 
 Gli esempi qui sotto sono stati scelti dal team come riferimento stilistico principale. Quando l'utente segnala altri caroselli "migliori" (per qualità grafica, salvataggi o condivisioni), aggiungili qui con il motivo.
 
@@ -47,11 +47,11 @@ Da copiare:
 - una idea per slide, 2–3 paragrafi brevi, 1–2 evidenziazioni gialle;
 - numeri concreti con "Fonte:";
 - chiusura "Iscriviti e partecipa / per approfondire e sostenere le nostre proposte." + LINK IN BIO;
-- voce "noi", niente emoji.
+- voce "noi", niente emoji (salvo le icone di una serie scritte dall'utente).
 
 Da non copiare:
 - pagine doppie, vuote o fuori ordine lasciate nei file (es. pagina 14 bianca del #1, pagine 2 e 7 del #5);
 - refusi ("trà", "è il risultato è un");
-- contatori "03/07" e teaser "E L'ITALIA? →" del #1 (decisione del team: niente contatori);
+- contatori "03/07" e teaser ripetuti su più slide o aggiunti d'iniziativa, come "E L'ITALIA? →" del #1 (decisione del team: niente contatori; un solo `ponte` per carosello, e solo se l'utente l'ha scritto);
 - dicitura "Visual illustrativo generato con AI" (decisione del team: nessuna dicitura AI);
 - logo in alto (vale solo per il 4:5; nel 3:4 il logo sta in basso al centro).

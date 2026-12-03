@@ -2,7 +2,7 @@
 
 Indice: Convenzioni · Template 1 OGM · Template 2 ddl_caccia · Template 3 bonus_200_euro · Catalogo per funzione · Slot con il giallo · Slot senza giallo · Avvertenze operative
 
-Catalogo letto il 26/11/2026 da copie dei tre template sorgente (nessun template modificato). La numerazione è quella della **pagina del template** (1-based), la stessa che si ottiene creando il design di servizio senza `page_numbers`.
+Catalogo letto il 26/11/2026 (aggiornato per la v3 il 03/12/2026) da copie dei tre template sorgente (nessun template modificato). La numerazione è quella della **pagina del template** (1-based), la stessa che si ottiene creando il design di servizio senza `page_numbers`.
 
 Come usarlo:
 - Per scegliere la pagina, parti dalla tabella **Catalogo per funzione** in fondo, poi leggi la scheda della pagina per le capienze.
@@ -13,12 +13,20 @@ Come usarlo:
 - Le capienze sono stime (±15%) calcolate da larghezza della casella e corpo del testo. Nel dubbio, sta' sotto la stima e controlla la miniatura.
 - Quando una pagina si comporta in modo diverso da quanto scritto qui, correggi la scheda.
 
+## Pagine nascoste nei template (verificato il 03/12/2026)
+
+Nel brand template **OGM le pagine 7, 8, 9, 10 e 11 sono nascoste** (icona dell'occhio barrato nel pannello pagine dell'editor; visibili solo le pagine 1–6). `create-design-from-brand-template` e `merge-designs` copiano la pagina **con il suo stato nascosto**, e l'API non mostra né cambia questo stato: una slide presa da OGM p.7–p.11 arriva **nascosta** nel carosello (è la "pagina nascosta" segnalata dal team nel carosello "Crisi demografica", p.5 = OGM p.7). Quindi:
+- **non usare mai OGM p.7, p.8, p.9, p.10, p.11**, nemmeno su richiesta (se l'utente le vuole, deve prima renderle visibili lui nel brand template);
+- ddl_caccia e bonus_200_euro: stato non ancora verificato. Nella consegna chiedi sempre all'utente di controllare la vista griglia (`SKILL.md`, Passo 5); se compare una pagina nascosta, annota qui il template e la pagina.
+- Se il team rende visibili le pagine nel brand template, aggiorna questa sezione e le schede: tornano utilizzabili.
+
 ## Convenzioni comuni a tutti i template
-- Logo ORA! ((( ORA! ))): rect con immagine mediaId MAHECMARWWA, 328x100, left 376, top 1319 (ddl, bonus) o 1335 (OGM). `isMediaReplaceable:true`; su alcune pagine bonus e' `isLocked:true`. Sempre presente, da NON toccare. Zona sicura: tutto il contenuto deve finire sopra y~1300.
+- Logo ORA! ((( ORA! ))): rect con immagine mediaId MAHECMARWWA, 328x100, left 376, top 1319 (ddl, bonus) o 1335 (OGM). `isMediaReplaceable:true`; su alcune pagine bonus e' `isLocked:true`. Sempre presente: non si ridimensiona, non si sostituisce, non si copre. Unico intervento ammesso (da verificare): sulle pagine OGM `position_element` del logo a top 1319 (left 376), perche' sfogliando il carosello il logo salta di 16 px tra pagine OGM e le altre. Zona sicura: tutto il contenuto deve finire sopra y 1280.
 - Locator id = `<PageId>-<ElementId>`; gli ID pagina/elemento NON sono stabili tra copie diverse del template: rileggere sempre con read-design dopo create-design-from-brand-template.
-- Font (fontRef): `YAFdJjbTu24,1` = sans condensed heavy (titoli maiuscoli stile Anton/Archivo Black), `YAGdS-jzDEo,0` = sans grotesque (body, bold per enfasi), `YACgEdYQidM,0` = serif (kicker/titoli serif), `YACgEcYqQ-A,0` = condensed bold (titoli tipo "NON CHI E' PRECARIO"), `YAEtW56nQTQ,0` = handwritten (etichette a mano).
+- Font (fontRef): `YAFdJjbTu24,1` = sans heavy **geometrico largo**, non condensato (titoli maiuscoli; ~0,6 em per carattere, piu' largo dell'heavy delle slide pubblicate, ~0,54), `YAGdS-jzDEo,0` = sans grotesque (body, bold per enfasi), `YACgEdYQidM,0` = serif (kicker/titoli serif), `YACgEcYqQ-A,0` = condensed bold (titoli tipo "NON CHI E' PRECARIO"), `YAEtW56nQTQ,0` = handwritten (etichette a mano).
 - Giallo accento ORA!: `#ffd957`. Testo chiaro: `#ffffff` / `#fafafa` / `#fffffa`. Marker neri: shape nera `#000000` dietro testo bianco.
 - Stima capacita': carattere medio ~0.50 x fontSize (grotesque), **~0.62 x fontSize per il heavy dei titoli e dei verdetti (`YAFdJjbTu24,1`, maiuscolo)** — verificato nella batteria di test, la vecchia stima 0.42 era sbagliata e faceva andare a capo i verdetti —, ~0.42 x fontSize solo per il condensed (`YACgEcYqQ-A,0`, elenco di bonus p.2), ~0.45 x (serif). Sono stime a +/-15%.
+- Tratti del template da non riempire: ogni tratto che non userai per il giallo va svuotato o assorbito nel tratto bianco vicino. Trappole note: OGM p4 titolo con il tratto "NGT" in corsivo giallo; bonus p5 corpo con 3 grassetti bianchi e bianchi misti #fafafa/#fffffa; OGM p3 e p5 grassetti bianchi nel corpo. Dopo la scrittura nel corpo devono restare solo regular bianco, bold bianco voluto e bold #ffd957; nei titoli solo heavy bianco e giallo; nessun corsivo fuori dal serif.
 - Regola per il giallo: `format_text` non colora sottostringhe. Solo `find_and_replace_text` su box che hanno GIA' run gialli preserva la formattazione del run in cui cade `find_text`. Quindi: il testo di sostituzione va messo DENTRO il run giallo (find_text = intero run giallo esistente, es. "precario") e il testo bianco nei run bianchi. Il numero e la posizione dei run gialli e' fissa: non si puo' aggiungerne.
 
 ---------------------------------------------------------------------
@@ -67,7 +75,7 @@ Sfondi: foto verdi/agricole piene (rect immagine, `isMediaReplaceable:true`) + o
 - Da cambiare: tutto e' tematico; riscrivere le 2 card + 2 label + 2 handwritten (o cancellare gli handwritten).
 
 ## OGM p5 "perche'" - explanation lunga solo testo (id PB22pPbVBgWtkC50)
-- Verdetto: CLEAN (solo testo su sfondo foto scura). Gemella funzionale di p9 (p9 NON e' duplicato: usa foglio/carta).
+- Verdetto: CLEAN (solo testo su sfondo foto scura), visibile nel template. Corpo con 2 grassetti bianchi, nessun giallo: va bene per `tesi` con solo grassetto.
 - Sfondo: rect `-LBt3D46HrGWBfbHL` 2282x1518 (top -39, left -517) replaceable (foglie verdi); 2 overlay scuri ruotati (-LBxBwfC79cMhJlkX, -LBdlXh6GSHmCj6HB).
 - Testo `-LBGTv2JhKSD8rTHp`: 3 paragrafi 56px bianco, bold su "millenni" e "come farlo meglio" (NESSUN giallo), left, box 691x1165 @ (108,108), lineHeight 1.1. Capacita' ~25 car/riga, ~17 righe utili (~380-420 caratteri totali, paragrafi con riga vuota inclusi). Box largo solo 691: lascia spazio a destra.
 - Da cambiare: foto di sfondo + testo.
@@ -82,7 +90,8 @@ Sfondi: foto verdi/agricole piene (rect immagine, `isMediaReplaceable:true`) + o
 - Da cambiare: headline, body, foto; CTA di solito invariata.
 
 ## OGM p7 "le NGT non vendono miracoli" - claim/takeaway + card (id PB4TWrBBWR2t13xq)
-- Verdetto: CLEAN (claim a 2 colori + card dashed). Funzione: closing-ish / sintesi con cut tipografico.
+- **NASCOSTA nel template: NON USARE** (arriva nascosta nel carosello). Per claim + card usa OGM p4 (`card-nota`).
+- Verdetto (scheda storica): CLEAN (claim a 2 colori + card dashed). Funzione: closing-ish / sintesi con cut tipografico.
 - Sfondo: rect `-LBw9tRmwZyWk3JzQ` 1080x1440 replaceable (piantine in serra), nessun overlay separato (la foto e' scura in basso). I label neri della thumbnail sono highlight nativo del testo.
 - Testi:
   - Claim `-LBctvgvTc345FC6p`: "Le **NGT** non vendono miracoli ma offrono sTRUMENTi \nper ridurre vulnerabilita' \ne perdite produttive." 56.6px heavy, center, box 935x335 @ (73,236), lineHeight 1.2. Alternanza di run: GIALLO su "Le ", BIANCO su "NGT ", GIALLO su "non vendono miracoli ma ", BIANCO su "offrono sTRUMENTi ", GIALLO su "\nper ridurre vulnerabilita' \ne perdite produttive." (4 run alternati; sul render giallo non appare perche' sono su highlight nero: in realta' "Le NGT non vendono miracoli" ha sfondo nero e testo bianco/giallo). Attenzione: "sTRUMENTi" ha maiuscole anomale nel template (da correggere). Capacita' ~34 car/riga, 4 righe (~130 caratteri).
@@ -90,12 +99,14 @@ Sfondi: foto verdi/agricole piene (rect immagine, `isMediaReplaceable:true`) + o
 - Da cambiare: foto, claim (struttura 4 run), card.
 
 ## OGM p8 "valutazioni EFSA" - explanation su carta strappata (id PB2M3DVn9jjsP36X)
+- **NASCOSTA nel template: NON USARE.**
 - Verdetto: CLEAN (variante "foglio di carta" con foto in alto).
 - Sfondo: rect `-LBQh015rmyNB1ywG` 1080x1440 @ top -460 (mani che innestano) replaceable; sopra `-LBxZYFJ0Ybn9dryD` 1493x1295 @ (-249, 477) replaceable = carta strappata (mediaId MAHAc2rZrFM, non cambiare).
 - Testo `-LBGDxQp1pB0hLBgQ`: 47.9px regular #000, center, box 981x684 @ (49,762), lineHeight 1.2, nessun giallo. Capacita' ~40 car/riga x ~13 righe (~330 caratteri totali con paragrafi, box esce a 1446: attenzione, logo a 1335 -> usare max ~9-10 righe visibili).
 - Da cambiare: foto superiore (aspetto "mani"), testo.
 
 ## OGM p9 "miglioramento genetico non e' una moda" - 2 card carta su sfondo vintage (id PBgBLbPYM8yQrm4z)
+- **NASCOSTA nel template: NON USARE.**
 - Verdetto: CLEAN (2 paragrafi su due foglietti strappati). Funzione: explanation / due punti (storico).
 - Sfondo: rect `-LBZsZV5QMgwg92y2` 1229x1638 (replaceable, erbario) + overlay shape giallo #ffd957 opacita' 0.44 (NON replaceable). Foglietti = rect immagine `-LB6DKXS5X24WhSCZ` (972x539 @ (54,66)) e `-LBm0qNPD0v6FrbQc` (1200x606 @ (-33,653)), replaceable ma sono la carta (non cambiare).
 - Testi:
@@ -104,10 +115,12 @@ Sfondi: foto verdi/agricole piene (rect immagine, `isMediaReplaceable:true`) + o
 - Da cambiare: contenuto; sfondo tematico (erbario).
 
 ## OGM p10 "un nuovo strumento..." - testo centrato su bianco (id PBHL0QVsxwDDZ2y9)
+- **NASCOSTA nel template: NON USARE.**
 - Verdetto: INCOMPLETA/VARIANTE: sfondo bianco, nessuna immagine, nessun logo ORA! (non presente nel JSON: nessun rect MAHECMARWWA). Da NON usare tal quale. Riutilizzabile solo aggiungendo sfondo e logo (impossibile senza upload) -> sconsigliata. Duplica il contenuto di p5.
 - Elementi: pillola nera con bordo bianco `-LBktL67w7wqdvvSL` (884x227 @ (93,110), radius 35) con testo 48px bianco + bold; body `-LBL3swtlBv2Z7wB2` 50.3px #000 center, 741x830 @ (136,365), lineHeight 1.4.
 
 ## OGM p11 - con DNA: 2 card (bianca + gialla) + check (id PBmRWTc7sR9VH1vZ)
+- **NASCOSTA nel template: NON USARE.** La spunta verde e la card gialla non hanno sostituti visibili: ripiego `card` su OGM p4.
 - Verdetto: CLEAN (variante a 2 card "tesi -> risultato" con freccia curva e spunta verde).
 - Sfondo: rect `-LB6l3R9rDblyTqjK` 1080x1440 replaceable (DNA + serra).
 - Testi:
@@ -191,7 +204,7 @@ Le note presentatore (notes) di p1 contengono il testo di 4 slide (comodo come e
 - Da cambiare: testo.
 
 ## bonus p6 - closing + CTA (id PB0s3bC2NlvQQDJg)
-- Verdetto: **non più usata come chiusura** (la CTA si fa sempre dal modello `DAHbZG4u9gU` p.2, vedi `chiusura-cta.md`). Resta utilizzabile come slide-sintesi con frase gialla grande, sostituendo la foto.
+- Verdetto: **NON USARE** (v3). Non è più la chiusura (la CTA si fa sempre dal modello `DAHbZG4u9gU` p.2) e ha un logo ORA! diverso e bloccato (271x83 a top 1332) che stona con le altre pagine; il claim e' un unico tratto giallo (frase intera gialla). Per una sintesi finale usa la `cta-fusa` o OGM p2.
 - Sfondo: shape (non rect) con riempimento immagine `-LBsXHklRcqNH9mM0` 3286x1688 (left -1399) replaceable (folla/palazzetto, mediaId MAGknDn8pYw), bg pagina #2d312e; shape gradiente nero `-LBWq8NJYKlWH6TM4` ruotata -65 (velo scuro verso il basso).
 - Logo ORA! diverso e locked: `-LBhw3CZlnD4WFpB3` 271x83 @ (404,1332), mediaId MAHBaDDvgXk.
 - Testi:
@@ -202,32 +215,40 @@ Le note presentatore (notes) di p1 contengono il testo di 4 slide (comodo come e
 ---------------------------------------------------------------------
 # CATALOGO PER FUNZIONE
 
-| Funzione | Migliore | Seconda scelta | Motivo / note |
-|---|---|---|---|
-| Cover-news (testata + titolo + kicker) | ddl p2 (EAHbd8v4cuQ, p2) | bonus p1 (EAHbd-RcYYo, p1) | ddl p2: logo testata sostituibile/eliminabile, kicker serif, "una riforma / senza basi" + 3 label nere. bonus p1: titolo serif + logo TODAY + marker neri nel gruppo; ha cut-out Schlein e "?" da eliminare |
-| Cover-slogan tipografica | OGM p1 (EAHbd1vsyAY, p1) | - | "BASTA IDEOLOGIA" + sottotitolo con 2 bold; richiede foto/ germoglio coerente (germoglio non replaceable) |
-| Cover-meme concettuale | ddl p1 (EAHbd8v4cuQ, p1) | - | "PENSIONI" + sasso/sdraio; tutte le immagini replaceable ma e' specifica |
-| Contesto/problema, sfide a nuvola | OGM p2 (p2) | bonus p3 (p3) | OGM p2: 4 etichette handwritten + frase chiave con 4 run gialli |
-| Spiegazione breve (kicker + body + freccia) | OGM p3 (p3) | OGM p5 (p5) | p3 ha kicker serif + handwritten + freccia; p5 solo testo (~400 car) |
-| Spiegazione su carta/foglio (autorevole) | OGM p8 (p8) | OGM p9 (p9) | carta strappata, testo nero, no giallo |
-| Elenco/anafora | bonus p2 (EAHbd-RcYYo, p2) | ddl p2 (3 label nere) | bonus p2: 3-4 voci in condensed con run gialli per parola chiave |
-| Dati/numeri | bonus p3 (p3) | bonus p4 (p4) | gialli su cifre ("700 milioni...", "oltre 6 milioni") |
-| Confronto 2 card | OGM p4 (p4) | OGM p11 (p11) | p4: 2 card dashed A/B + etichette NGT-1/NGT-2 + 2 handwritten; p11: card bianca -> card gialla con spunta |
-| Claim/sintesi con card | OGM p7 (p7) | OGM p11 | claim a run alternati giallo/bianco + card dashed |
-| Proposta/cosa fare | OGM p6 (p6) | bonus p5 (p5) | OGM p6: titolo con ITALIA gialla + body con 5 gialli + CTA group; bonus p5: titolo+2 paragrafi |
-| Chiusura + CTA | bonus p6 (p6) | OGM p6 (p6) | claim 100% giallo + Iscriviti e partecipa + LINK IN BIO |
+Una pagina di partenza per funzione (nei test v2 le "seconde scelte" producevano caroselli diversi a ogni esecuzione: usa la seconda solo se la prima non regge il testo). Il layout corrispondente è in `ricette-impaginazione.md`.
 
-Pagine da evitare: ddl p3 (incompleta, bianco su bianco, foto fuori pagina), OGM p10 (sfondo bianco, niente logo ORA!, duplica contenuto di OGM p5).
+| Funzione / layout | Pagina | Seconda scelta | Note |
+|---|---|---|---|
+| Copertina formula A, C, H, K | ddl p2 | OGM p6 | `copertine-e-visual.md` §4 |
+| Copertina formula B, R (serif) | bonus p1 | ddl p2 | |
+| Copertina formula D | OGM p2 | - | |
+| Copertina formula E, slide `leggera` | OGM p1 | bonus p5 (solo titolo) | germoglio da eliminare |
+| Contesto, `testo-alto`, `corpo-tesi`, `serie` | OGM p6 (gruppo CTA eliminato) | bonus p5 | |
+| Spiegazione con kicker e freccia | OGM p3 | - | |
+| `tesi`, spiegazione lunga solo testo | bonus p4 (2 gialli) | OGM p5 (solo grassetto) | |
+| `elenco`, anafora | bonus p2 | ddl p2 (3 etichette) | |
+| `elenco-titoletti` (proposte) | OGM p6 | bonus p5 (titoletti in grassetto) | |
+| `numero`, `numero-laterale`, `soglia`, `requisiti`, `confronto-2` | ddl p2 | OGM p6 (numero nel titolo) | slide su fondo pieno o neutro |
+| `numero-nel-titolo`, `numero-elenco` | OGM p6 | - | |
+| `confronto-3` a righe, `barre-3` (testi) | bonus p2 | ddl p2 | barre con `insert_shape` |
+| `card` (A/B), `card-nota`, `timeline` | OGM p4 | - | scritte a mano eliminate |
+| Dati dentro un testo (ripiego) | bonus p3 | - | solo se il numero non è il punto della slide |
+| Chiusura | modello `DAHbZG4u9gU` p2 | - | `cta-fusa` o `cta` (`chiusura-cta.md`) |
+
+Pagine da non usare:
+- **OGM p7, p8, p9, p10, p11**: nascoste nel template (sezione in testa a questo file);
+- **ddl p3**: incompleta (bianco su bianco, foto fuori pagina);
+- **bonus p6**: logo diverso e bloccato, chiusura superata.
 
 ## Slot che supportano giallo bicolore (find_and_replace_text sui run gialli esistenti)
 - OGM p2 `-LBc2TsqbT6s0s7Yt`: 4 run gialli (agricoltori / bisogno / strumenti concreti / sfide).
 - OGM p4 `-LB494Stc9XB5RBGh`: 2 run gialli ("NGT" in italic, "due categorie").
 - OGM p6 `-LBrKt0zbfms8tz28`: 1 (ITALIA). OGM p6 `-LB3rfTDMmxFYZvbG`: 5 (procedure rapide, trasparenti, criteri scientifici, sperimentazione, commercializzazione). "Iscriviti e partecipa" tutto giallo.
-- OGM p7 `-LBctvgvTc345FC6p`: run alternati giallo/bianco (4 segmenti; il testo e' un titolo + highlight nero).
+- (OGM p7: pagina nascosta, non usare.)
 - bonus p2 `-LBLvBWmb31mdVShf`: 2 run; `-LBFLF7nk4fyFZ3t1`: 5 run.
 - bonus p3 `-LB7nVQTmDKqm2ZVS`: 2 run; bonus p4 `-LByDx7WrhXg0BBCk`: 2 run; bonus p5 `-LBCnnXj9jrtr5Cn9`: 1 run nel titolo.
-- bonus p6 `-LBF6CT0FFQ6SqhX3`: tutto il box giallo (un run). bonus p6 / OGM p6 "Iscriviti e partecipa": giallo bold.
-- Giallo come FILL (non testo): OGM p4 label NGT-1/NGT-2 (highlight giallo del testo, non modificabile come colore di run), OGM p11 card 2 (shape gialla), OGM p9 overlay giallo 0.44.
+- OGM p6 "Iscriviti e partecipa": giallo bold (un run). (bonus p6: non usare.)
+- Giallo come FILL (non testo): OGM p4 label NGT-1/NGT-2 (highlight giallo del testo, non modificabile come colore di run): servono per titoletti, anni della `timeline`, etichette. (OGM p9 e p11: nascoste.)
 
 ## Slot SENZA giallo (solo bianco/nero/bold)
 - OGM p1, p3 (body), p5, p8, p9, p10, ddl p1/p2, bonus p1: usano solo bianco/bold/nero/highlight nero; per ottenere giallo servirebbe cambiare altro template. Non usare format_text per colorare sottostringhe.

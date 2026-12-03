@@ -1,6 +1,6 @@
 # Protocollo Canva MCP per i caroselli
 
-Indice: 1. Regole generali · 2. Assemblare il carosello · 3. Leggere il design · 4. Transazione di modifica · 5. Testo · 6. Immagini · 7. Nessuna freccia di avanzamento · 8. Pulizia delle pagine · 9. Commit, anteprime, export · 10. Rete e ambienti cloud · 11. Errori frequenti · Checklist finale
+Indice: 1. Regole generali · 2. Assemblare il carosello · 3. Leggere il design · 4. Transazione di modifica · 5. Testo · 6. Immagini · 7. Frecce ed emoji · 8. Pulizia delle pagine · 9. Commit, anteprime, export · 10. Rete e ambienti cloud · 11. Errori frequenti · Checklist finale
 
 Tutto ciò che segue è stato **verificato con una prova reale** sui brand template ORA! (26/11/2026), salvo dove è scritto "non verificato". Per i protocolli generali del team (transazioni, cartelle, scontorno) vale anche `riferimenti/03-ORA-e-Canva/ora-canva/references/canva-api-protocollo.md`.
 
@@ -13,7 +13,8 @@ Tutto ciò che segue è stato **verificato con una prova reale** sui brand templ
 - **Non dichiarare mai salvato** qualcosa prima che il commit sia andato a buon fine.
 - I design non si cancellano via API: i design di servizio (copie intermedie, prove) si segnalano all'utente per il cestino.
 - Gli ID di pagine ed elementi **cambiano a ogni copia/unione**: dopo ogni `merge-designs` rileggi il design. Riconosci gli elementi per tipo, testo e posizione, mai per ID ricordato.
-- **Non usare `add_text` per titoli o corpo** (unica eccezione: la riga "Fonte:", vedi `stile-caroselli.md` §9). `add_text` crea testo 16 px **nero** nel font predefinito: servono due chiamate, `add_text(page_id, text, left:108, top:1250, width:864)` e poi `format_text(font_size:32, color:"#ffffff", text_align:"start")` sul `locator_id` restituito.: crea testo nel font predefinito (il font non si può scegliere via API). Il testo si scrive sempre dentro caselle già formattate dei template.
+- **Non usare `add_text` per titoli o corpo.** Due sole eccezioni: la riga **"Fonte:"** e la **nota a piè** (`stile-caroselli.md` §10–11). `add_text` crea testo 16 px **nero** nel font predefinito di Canva (il font non si sceglie via API): servono due chiamate, `add_text(page_id, text, left:108, top:<1270 − altezza>, width:864)` e poi `format_text(font_size:34, color:"#C8C8C8", text_align:"start", line_height:1.1)` sul `locator_id` restituito. Il font resta quello predefinito, diverso dal corpo: scrivilo nella consegna ("righe Fonte e note nel font predefinito: selezionale e applica il font del corpo, se vuoi uniformarle"). Tutto il resto del testo si scrive dentro caselle già formattate dei template.
+- **`insert_shape`**: ammesso solo per gli elementi grafici elencati in `ricette-impaginazione.md` §8 (barra gialla, velo, barre e linea dei grafici, separatore, box dello scarto, quadratini numerati, fondo pieno). `insert_shape` mette la forma in cima: per i fondi e i veli serve poi `layer_element back`; per le forme che devono stare sotto un testo, porta il testo davanti (`layer_element front`).
 - `autofill-design` non serve: i template carosello non hanno campi autofill (`get-brand-template-dataset` → `{}`).
 
 ## 2. Assemblare il carosello
@@ -28,7 +29,8 @@ Subito dopo, per ciascuno:
 ### 2.2 Unire le pagine nell'ordine del piano
 `merge-designs` accetta **una sola operazione per chiamata** e **non accetta ID di brand template** come sorgente (solo design D…).
 
-1. Raggruppa le slide del piano in **blocchi consecutivi provenienti dallo stesso template**.
+0. **Mai OGM p.7–p.11**: sono nascoste nel brand template e arrivano nascoste nel carosello; l'API non mostra né toglie lo stato nascosto e `edit-design` non ha un'operazione per mostrare una pagina (`catalogo-pagine.md`, in testa).
+1. Raggruppa le slide del piano in **blocchi consecutivi provenienti dallo stesso template**. Le due copertine sono le pagine 1 e 2 del carosello.
 2. Primo blocco: `merge-designs(type:"create_new_design", title:"Carosello – <tema> – AAAA-MM-GG", operations:[{type:"insert_pages", source:{type:"design", design_id:<D servizio>, page_numbers:[…]}}])`. La stessa pagina si può ripetere: `page_numbers:[1,2,2,2,5]` produce 5 pagine.
 3. I design di servizio possono sparire tra una sessione e l'altra (l'utente li mette nel cestino): prima di riusarne uno verificalo con `read-design`, altrimenti creane uno nuovo.
 4. Blocchi successivi: `merge-designs(type:"modify_existing_design", design_id:<carosello>, operations:[{type:"insert_pages", source:{…}}])` senza `after_page_number` = in coda.
@@ -93,6 +95,8 @@ Non si può colorare una parte di casella. Procedura:
 6. **Attenzione a svuotare un tratto giallo che sta prima di testo bianco**: il testo che segue può ereditarne il colore (nel test 07 un intero elenco è diventato giallo). Svuota i tratti in più **partendo dall'ultimo**; se un tratto giallo intermedio non serve, riempilo con una parola della frase invece di svuotarlo; ricontrolla le `textRegions` dopo ogni svuotamento.
 7. I tratti in più: sostituiscili con stringa vuota `""` (verificato: il tratto sparisce, anche se giallo). Restano a volte "\n" finali innocui.
 8. Controlla la miniatura e l'altezza della casella nel documento restituito: un "\n" può migrare tra tratti senza effetti visivi.
+9. **Residui di formattazione del template**: prima di scrivere in una casella a più tratti, elenca i tratti (colore, peso, corsivo). Ogni tratto che non userai per il giallo va svuotato o assorbito nel tratto bianco vicino: mai riempire con il testo dell'utente un tratto bianco in grassetto non voluto, in corsivo o di colore #fafafa/#fffffa (test v2: grassetti non voluti in "Crisi demografica", un corsivo giallo su "300 EURO" in "Bonus sanità"). Dopo la scrittura rileggi le `textRegions`.
+10. **Segni dell'input**: il testo che scrivi è già pulito (`stile-caroselli.md` §7). Quando spezzi un testo in tratti per `find_and_replace_text`, nessun `*` o `_` deve restare ai bordi dei tratti (test v2 "Fuga all'estero": «prima.**», «**Parte dell'aumento…»).
 Se la casella non ha tratti gialli, il giallo non si può ottenere: scegli un'altra pagina del catalogo o rinuncia all'evidenziazione e segnalalo.
 
 ### 5.2 Testo che non entra
@@ -100,6 +104,7 @@ Canva non riduce il testo: la casella cresce verso il basso, oltre gli elementi 
 - Prima difesa: il **piano**, che rispetta le capienze del catalogo.
 - Dopo aver cambiato un titolo, rileggi la sua nuova altezza nel documento restituito e sposta il corpo con `position_element` a `top titolo + altezza + ~40`.
 - Se un titolo va a capo dove non deve (es. "PATRIMONIALI" ingrandito), allarga la casella con `resize_element` (fino a 864).
+- **Maiuscole accentate**: se una riga del titolo dopo la prima contiene À È É Ì Ò Ù, `format_text line_height` ≥ 1,05 (o porta la parola in prima riga). Guarda la miniatura su quella parola.
 - Se sfora di poco: `format_text font_size` −4/−8 px (mai sotto 44 px per il corpo e 64 px per i titoli) oppure sposta in alto con `position_element`.
 - Se sfora davvero: **dividi su un'altra slide** (aggiungendo una pagina con `merge-designs`), non accorciare oltre il minimo concordato.
 - Card con testo dentro (`shape` con `textContents`): la card cresce ma gli elementi vicini non si spostano → riposiziona con `position_element`.
@@ -121,11 +126,14 @@ Canva non riduce il testo: la casella cresce verso il basso, oltre gli elementi 
 - **Pagina con cornice di sfondo** (`rect` 1080×1440 con foto): `update_fill(locator_id, asset_type:"image", asset_id, alt_text)`. La foto riempie la cornice da sola (effetto "cover") e resta **sotto** le sfumature scure: testo e logo restano leggibili.
 - **Ritaglio**: `crop_media(locator_id, left, top, width, height)`, dove i valori descrivono il riquadro dell'immagine rispetto alla cornice. Per coprire 1080×1440 con una foto larga: `height = 1440`, `width = 1440 × w_img / h_img`, `left` tra `-(width − 1080)` e `0` per scegliere il soggetto (0 = parte sinistra). Per una foto alta: `width = 1080`, `height = 1080 × h_img / w_img`, `top` tra `-(height − 1440)` e `0`.
 - **Pagina senza cornice**: `insert_fill(page_id, …, left:0, top:0, width:1080, height:1440)` poi `layer_element(position:"back")`. `insert_fill` mette l'immagine davanti a tutto e non la ritaglia alla pagina: va sempre mandata dietro. Su pagine che hanno già una cornice usa `update_fill`, non `insert_fill`.
+- **Testo sopra le sfumature**: dopo `update_fill`/`insert_fill` controlla che nessuna sfumatura o velo stia **sopra** il testo; le caselle di testo vanno in primo piano (`layer_element front`).
 - **Persone scontornate dei template** (`isMediaReplaceable:false`): non si sostituiscono → `delete_element`. Se serve una persona scontornata nuova: `remove-background` su una foto caricata a piena risoluzione, poi `insert_fill` e livelli; controlla capelli, spalle, mani.
 
-## 7. Nessuna freccia di avanzamento
+## 7. Frecce ed emoji
 
-Decisione del team (26/11/2026): **nessuna freccia di avanzamento** e nessun contatore sulle slide. Se una pagina ne contiene una (per esempio un carosello creato con una versione precedente della skill: gruppo di due forme bianche, cerchio + freccia, in basso a destra a left 952, top 1331, 76×76), eliminala con `delete_element` sul gruppo.
+Decisione del team (26/11/2026, confermata il 03/12/2026): **nessuna freccia di avanzamento**, nessun contatore e nessuna scritta "scorri". Se una pagina ne contiene una (per esempio un carosello di una versione precedente della skill: gruppo di due forme bianche, cerchio + freccia, in basso a destra a left 952, top 1331, 76×76), eliminala con `delete_element` sul gruppo.
+
+Ammesse solo dentro un contenuto e solo se l'utente le ha scritte: la freccia "→" dentro un dato ("85.000 → 100.000 €"), un solo `ponte` per carosello, la freccia ↓ di una `timeline`, le frecce disegnate a mano dei template accanto a un dato. Emoji: solo come icone di una `serie` scritte dall'utente (`stile-caroselli.md` §7); la resa in Canva va controllata sulla miniatura.
 
 ## 8. Pulizia delle pagine
 
@@ -133,14 +141,23 @@ Ogni pagina presa da un template porta con sé elementi del vecchio tema. Per og
 - loghi di testate (TODAY, Il Sole 24 ORE…): tienili solo se la nuova slide cita la stessa testata; altrimenti `delete_element` (o sostituisci con il logo della testata giusta fornito dall'utente);
 - persone scontornate, punti interrogativi disegnati, etichette scritte a mano del vecchio tema: elimina o riscrivi;
 - immagini di sfondo dei template: **sempre** sostituite (§6), comprese le copie ritagliate della stessa foto in primo piano e gli sfondi astratti (sfocato blu/oro di bonus p.2–5, che è anche sfondo della pagina: sostituisci la cornice ruotata e copri lo sfondo pagina con la nuova immagine o con il rettangolo nero);
-- caselle di testo in più rispetto al piano: `delete_element`;
+- caselle di testo in più rispetto al piano: `delete_element`, **insieme alla loro forma di fondo** (nel DDL pubblicato resta un rettangolo scuro vuoto);
+- scritte a mano di OGM p.4: `delete_element` per impostazione predefinita;
+- **sfondo pagina di bonus p.2–5** (immagine `MAGIb1GOecI`): via API non si elimina; va coperto al 100% dalla nuova foto o da un fondo pieno a opacità 1. Elenca nella consegna le pagine dove resta coperto;
 - note del relatore: sostituite (§4).
 
 ## 9. Commit, anteprime, export
 
+- **Controlli prima del commit** (sulle `textRegions` e sulle miniature di tutte le pagine):
+  1. nessun `*`, `_`, `#`, `>`, backtick, `[`, `](`, riga che inizia con `- `, virgolette dritte (l'unica parentesi quadra ammessa è "Fonte: [da inserire]");
+  2. testo di ogni casella confrontato **carattere per carattere** con il piano (refusi nati in impaginazione);
+  3. **layout effettivo** di ogni pagina scritto guardando le miniature: mai più di 3 uguali di fila (salvo `serie`);
+  4. nessuna pagina presa da OGM p.7–p.11;
+  5. nessun segnaposto sulle slide salvo "Fonte: [da inserire]".
 - L'anteprima per l'utente sono le **miniature** restituite da `read-design`/`edit-design` dentro la transazione: mostrale (o descrivile pagina per pagina) prima di chiedere il commit.
 - Dopo il commit: `export-design(design_id, format:{type:"png", pages:[1…N], width:1080})` → un URL per pagina (validi ~15 ore). Scarica con `canva_file.py scarica URL --out <cartella>/slide-01.png` se l'ambiente lo permette; altrimenti consegna il link Canva.
 - L'export legge solo la versione salvata: esporta **dopo** il commit.
+- **Pagine nascoste**: l'API non le vede (l'export del 27/11 su "Crisi demografica" ha restituito tutte le pagine, anche quella nascosta). Nel messaggio finale chiedi sempre all'utente di controllare la vista griglia (`SKILL.md`, Passo 5).
 
 ## 10. Rete e ambienti cloud
 
@@ -167,10 +184,12 @@ Soluzioni: lavorare dall'app desktop / Claude Code sul computer dell'utente (ret
 ## Checklist finale (prima del commit)
 
 - [ ] Template mai modificati; carosello e design di servizio in `FAHZ-Xyh_6Y`.
-- [ ] Ogni pagina riletta dopo l'unione; nessun `add_text` per i testi.
+- [ ] Nessuna pagina da OGM p.7–p.11; copertine alle pagine 1 e 2.
+- [ ] Ogni pagina riletta dopo l'unione; `add_text` solo per Fonte e nota a piè.
+- [ ] Controlli prima del commit (§9) fatti: niente segni Markdown, testo identico al piano, layout effettivo vario.
 - [ ] Caselle bicolore modificate con `find_and_replace_text`; giallo al posto giusto.
 - [ ] Nessuna foto, testata o persona residua dei template.
 - [ ] Note del relatore sostituite su ogni pagina.
-- [ ] Nessuna freccia di avanzamento.
+- [ ] Nessuna freccia di avanzamento né contatore.
 - [ ] Miniature controllate pagina per pagina; anteprima mostrata e commit approvato.
 - [ ] Elenco dei design di servizio pronto per l'utente.
