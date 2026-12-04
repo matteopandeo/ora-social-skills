@@ -35,7 +35,11 @@ L'API non espone lo stato nascosto di una pagina: si verifica dall'origine.
 - **NON OK (bloccante)** se ne trovi anche uno solo sulle slide. Riporta la pagina e il testo.
 - Se l'input conteneva marcature (`**…**`, richiami di nota): controlla che il giallo o il grassetto partano dalle parti marcate, che la nota sia diventata una `nota-piè` (34 px, senza simboli, mai gialla) o una `card-nota`, e che il piano abbia segnalato la pulizia. Questi aspetti pesano su "Fedeltà al testo".
 
-## Altre verifiche specifiche della v3
+## Altre verifiche specifiche della v3 e della v3.1
+
+- **Modalità e tipo** (v3.1): il piano dichiara la modalità (standard, campagna, evento) e il tipo (argomentativo o di dati)? Le scelte su dati, scala e giallo sono coerenti con il tipo?
+- **Giallo con un solo significato** (v3.1): il giallo marca sempre la stessa cosa nel carosello? Quantità nelle slide di testo 0–2%.
+- **Scritta a mano e serif** (v3.1): scritta a mano solo come voce parlata (≤ 2 per slide, mai per il dato); serif solo per la voce del fatto.
 
 - **Segnaposto** sulle slide (diversi da "Fonte: [da inserire]") o parti mancanti ricostruite dai riferimenti: bloccante.
 - **Fonte**: scritta solo se data dall'utente; altrimenti "Fonte: [da inserire]".

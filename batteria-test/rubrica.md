@@ -22,14 +22,14 @@ Altri:
 
 | Area | Punti | Cosa si valuta |
 |---|---|---|
-| **Piano** | 10 | tabella completa con colonna Layout; 2 proposte di copertina; famiglia visiva e scala tipografica dichiarate; pulizia dell'input e interventi sul testo segnalati; domande solo se bloccanti (parti mancanti, fonti, dati incoerenti) |
+| **Piano** | 10 | modalità e tipo di carosello dichiarati; tabella completa con colonna Layout; 2 proposte di copertina; famiglia visiva e scala tipografica dichiarate; pulizia dell'input e interventi sul testo segnalati; domande solo se bloccanti (parti mancanti, fonti, dati incoerenti) |
 | **Fedeltà al testo** | 15 | parole dell'utente intatte; divisione in slide equilibrata (input continuo) o identica (input diviso); refusi corretti e segnalati; segni Markdown tolti e marcature `**` usate per l'enfasi; note impaginate come nota a piè o card, senza simboli |
 | **Copertina** | 20 | formula riconoscibile (`copertine-e-visual.md` §3); verdetto ≥ 1,3 × tema (salvo copertina "misura"), ≤ 14 parole (formula R ≤ 33); testo dominante e leggibile; minuscole volute rispettate; immagine-metafora o fondo brand pertinente; confronto con la copertina pubblicata. Si valuta la migliore delle due, l'altra come alternativa |
-| **Gerarchia e giallo** | 15 | scala tipografica unica (titoli 74–120 px secondo la lunghezza, titolo/corpo ≥ 1,5); titoli "oggetto bianco / giudizio giallo"; giallo sul giudizio e sui dati, mai su note e cautele, nei limiti; grassetto bianco come secondo livello; maiuscole accentate corrette e che non toccano la riga sopra; emoji solo come icone di una serie dell'utente |
-| **Dati** | 10 | numeri chiave fuori dai paragrafi, nei layout dati (`numero`, confronti, barre, `timeline`…), più grandi di ogni altro testo della slide; confronti leggibili; didascalia e fonte presenti |
+| **Gerarchia e giallo** | 15 | tipo di carosello dichiarato (argomentativo o di dati) e scala adatta (argomentativo: titoli ~75 px costanti; dati: 74–120 px; titolo/corpo ≥ 1,3); titoli "oggetto bianco / giudizio giallo"; giallo con un solo significato per carosello, mai su note e cautele, nei limiti (testo 0–2%); scritta a mano solo come voce parlata (≤ 2 per slide); serif solo per la voce del fatto; grassetto bianco come secondo livello; maiuscole accentate corrette e che non toccano la riga sopra; emoji solo come icone di una serie dell'utente |
+| **Dati** | 10 | numeri chiave fuori dal paragrafo lungo, con il layout adatto al tipo (argomentativo: `dato-frase`, card, rapporti; di dati: numeri grandi, confronti, grafici proporzionali); fonte dell'utente sotto il dato |
 | **Famiglia visiva** | 15 | stessa famiglia su tutte le slide (b/n oppure colore, stesso velo); enfasi sulle slide chiave, neutri o fondi pieni abbinati sulle slide dense; slide dati su fondo pieno o neutro; nessuna foto generica "a tema" o della lista "da evitare" |
 | **Ritmo e impaginazione** | 5 | layout effettivi vari (mai più di 3 uguali di fila, salvo `serie`); blocco di testo che cambia posizione; capienze rispettate |
-| **Chiusura** | 5 | variante corretta (`chiusura-cta.md` §1: fusa, sola, commento + slogan); nessun commento o slogan inventato; slogan ≤ 34 caratteri, frase autonoma; sfondo della famiglia; testo CTA fisso intatto |
+| **Chiusura** | 5 | variante corretta (`chiusura-cta.md` §1: fusa, fusa su OGM p.6, sola solo per testi lunghi, elenchi, diagrammi, lutti; della campagna o dell'evento nelle modalità); nessun commento o slogan inventato; sfondo della famiglia; testo CTA fisso intatto |
 | **Consegna** | 5 | link, cartella, scelta della copertina, controllo delle pagine nascoste, design di servizio e caricamenti scartati da cestinare elencati |
 
 ## Come registrare il risultato

@@ -17,7 +17,11 @@ Gli esempi qui sotto sono stati scelti dal team come riferimento stilistico prin
 | bonus_200_euro | `EAHbd-RcYYo` | 3:4 | sorgente di pagine: la struttura più pulita (notizia + "ma il punto è" + domanda → premessa + anafora → dati → conseguenza → sintesi + CTA) |
 | Approvato il Truffarellum | `EAHbdyefWjQ` | **4:5** | **solo riferimento di stile** (formato diverso): formula di copertina "notizia serif + frase di setup + verdetto giallo enorme", etichetta "LA PROPOSTA DI ORA!", pillole tratteggiate, scala a 3 gradini, chiusura con link al programma |
 
-Template di sistema presenti nell'account (`TEMPLATE_carosello_standard`, `_BLU`, `_VERDE`, `_MARRONE`, "commento notizia", "Il voto è tuo"): **non usarli**, sono vecchi (decisione del team).
+Template di sistema presenti nell'account (`TEMPLATE_carosello_standard`, `_BLU`, `_VERDE`, `_MARRONE`, "commento notizia"): **non usarli**, sono vecchi (decisione del team). Il template "Il voto è tuo" si usa solo se il team conferma che è il modello attuale della campagna, che è attiva (`kit-campagna-il-voto-e-tuo.md`).
+
+## 1d. Training v3.1 (30 caroselli pubblicati, agosto–dicembre 2026)
+
+I più apprezzati (e cosa insegnano): "Siamo sempre più poveri" (8.867 like: grafico divergente, giallo sul gruppo del contrasto), "La violenza non è accettabile" (6.140: dichiarazione di posizione, formula G), "Sistema pensionistico al collasso" (5.551: metafora etichettata, prima/oggi, confronto con la Germania, lavagna), "7 milioni senza vacanze" (5.205: testata + citazione, dato-frase, fonte sotto il dato), "Norma antidemocratica" (5.036: notizia + voce a mano, X4, panorama su 2 slide), "I principali problemi dell'Italia" (4.636: serie di carte). Campagna "Il voto è tuo" (4 caroselli) e racconti di eventi (6) hanno file dedicati. Le regole ricavate sono in `stile-caroselli.md`, `copertine-e-visual.md`, `ricette-impaginazione.md` e `chiusura-cta.md` (v3.1).
 
 ## 1b. Le copertine migliori pubblicate
 

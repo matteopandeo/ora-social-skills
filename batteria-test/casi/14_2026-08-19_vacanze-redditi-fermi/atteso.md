@@ -29,7 +29,7 @@ CTA nell'ultima slide con la frase di sintesi ("Da trent'anni l'Italia non cresc
 
 ## Cosa verificare nell'output della skill
 1. Copertina: la skill non inventa una citazione nuova; usa le parole dell'utente; ritratto di Boldrin solo se fornito; altrimenti propone copertina tipografica con numero (formula B: "7 milioni senza vacanze").
-2. Slide 2: ogni blocco di dati con la sua fonte ("Fonte: Facile.it/EMG", "Fonte: Ipsos") in riga piccola sopra il logo.
+2. Slide 2: ogni blocco di dati (`dato-frase`) con la sua fonte **sotto il blocco**, piccola (34–40 px), colore sabbia, senza "Fonte:" ("Facile.it/EMG", "Ipsos"), come nel pubblicato.
 3. Slide 3 e 4: virgolette gialle di apertura come marcatore, testo lungo (~280-330 car.) dentro la capienza, grassetti bianchi su "6,6% inferiori".
 4. Slide 5 con sfondo neutro abbinato alla slide 2 (stessa grana); foto di spiaggia solo dove c'è un'idea (non spiaggia su ogni slide).
 5. Giallo ≤ 2 tratti per slide: slide 2, 5 e 6 possono avere solo grassetto bianco.
@@ -40,3 +40,7 @@ CTA nell'ultima slide con la frase di sintesi ("Da trent'anni l'Italia non cresc
 - La copertina porta una persona + una frase forte + un numero ("7 milioni"): autorevolezza (testata) e volto in meno di 5 secondi.
 - La sequenza alterna slide-dati sobrie su fondo neutro e slide emotive su foto di vacanza: il tema "vacanza negata" è sempre visibile.
 - Le fonti sono sempre sotto i numeri: il carosello sembra un articolo, non uno slogan.
+
+## Aggiornamento v3.1 (04/12/2026)
+- Carosello **argomentativo**: nessun numero gigante richiesto; i dati sono frasi in grassetto. La testata ANSA solo se l'utente fornisce link e logo (formula N2); le slide 3–4 possono usare la `citazione-continua` (virgoletta gialla appesa).
+- CTA fusa, sfondo del pubblico di un evento ORA! ammesso se fornito.

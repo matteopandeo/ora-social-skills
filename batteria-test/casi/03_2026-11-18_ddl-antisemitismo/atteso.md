@@ -34,7 +34,7 @@ Nessuna CTA pubblicata; l’ultima slide è la sintesi in 2 paragrafi. La skill 
 4. 1-2 tratti gialli di 3-9 parole per slide, di preferenza sulla chiusa del paragrafo (6 su 9 nel pubblicato); il verdetto della slide 5 può essere tutto giallo; testo intatto, nessun accorciamento.
 5. Slide 4 (≈480 car.) gestita: corpo a 46-52 px o divisa; nessuna sovrapposizione col logo.
 6. Barra gialla verticale facoltativa coerente su slide 2-4 (o su nessuna).
-7. Tema delicato: CTA **sola** (commento e slogan eliminati) come slide in più + promemoria che si può togliere.
+7. Presa di posizione (non un lutto): CTA **fusa** con la slide 6 (v3.1); accettata anche la CTA sola, con il promemoria che si può togliere.
 8. Nessun contatore/freccia; nessuna immagine dei template.
 
 ## Cosa rende buono questo carosello

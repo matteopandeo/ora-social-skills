@@ -1,8 +1,36 @@
 # Changelog della skill "ORA! Caroselli Canva"
 
-## v3.1 (in sviluppo)
+## v3.1 (04/12/2026)
 
-In preparazione, a partire dalla batteria di test del team sulla v3.0 e dai caroselli scaricati con `strumenti/scraper-instagram`. Checkpoint per tornare indietro: `dist/versioni/caroselli-canva-ora-v3.0.zip` (commit `2897abd`).
+Basata sul training v3.1: 30 caroselli pubblicati da @ora__italia (agosto–dicembre 2026, 210 slide, con i like), trascritti con Claude in Chrome e analizzati da 3 subagenti. Checkpoint per tornare indietro: `dist/versioni/caroselli-canva-ora-v3.0.zip` (commit `2897abd`).
+
+### Aggiunto
+- **Due tipi di carosello**: argomentativo (i più apprezzati, 4.600–8.900 like: dati come frasi, titoli a corpo costante ~75 px, giallo scarso con un solo significato) e di dati (numeri grandi e grafici, come nella v3).
+- **Tre modalità**: standard, **campagna** (kit "Il voto è tuo": 4:5, logo-adesivo, palette e chiusura proprie; serve il design-modello del team) e **racconto evento** (foto dell'utente, luogo + titolo, 5–10 pagine).
+- Formule di copertina S (metafora etichettata), T (notizia + voce a mano), U (slogan + evidenziatore), V (scaletta), W ("N cose"), N2 (testata + citazione), X–Z (campagne ed eventi); formula G riscritta sulla copertina vera; formula O con la barra diagonale.
+- Layout: `dato-frase`, `numeri-impilati`, `prima-oggi`, `confronto-paese`, `grafico-divergente`, `corpo-tesi-corpo`, `scaletta`, `nuvola-etichette`, `lavagna-proposte`, `serie-carte` e serie illustrata, `cta-fusa-proposte`; elementi `citazione-continua`, `moltiplicatore-a-mano`, `paragrafo-su-barre`, `panorama-2`.
+- Scritta a mano come voce parlata (9 usi, ≤ 2 per slide); serif come voce del fatto; titolo-frase che continua nel corpo in minuscolo.
+- Palette tematica e inversione su fondo senape; una slide chiara ammessa se il logo cade sullo scuro; famiglia visiva come idea che attraversa le slide; gradienti con grana misurati.
+- Illustrazioni: `generate-image` come scelta di progetto (prompt di stile unico approvato) per serie illustrate, dopo aver chiesto al team; scarto delle immagini con scritte inventate.
+- Emoji: ✅/❌ diventano etichette testuali, 📍 l'etichetta luogo; mai finte icone di Instagram.
+
+### Modificato
+- Rapporto titolo/corpo ≥ 1,3 (prima ≥ 1,5); verdetto ≥ 1,3 × tema solo se sono parti distinte; testo grande della copertina ≤ 10 parole.
+- Giallo: slide di testo 0–2% (5–9% solo con numeri giganti); un solo significato per carosello; nelle serie di proposte sul nome della misura; grassetto bianco fino a metà delle parole nelle slide senza giallo.
+- Fonte sotto il dato, 34–40 px, color sabbia, senza "Fonte:".
+- CTA fusa anche per condanne e prese di posizione; CTA sola per lutti e tragedie; OGM p.6 com'è per chiudere sulle proposte; "È ORA! di…" proponibile se l'utente ha scritto la frase.
+- Almeno una delle due copertine senza verdetto giallo quando il testo non ha un giudizio netto.
+- OGM p.4: le note a mano si tengono se l'utente ha scritto una conseguenza; OGM p.2 anche come slide interna.
+- Batteria di test: rubrica e istruzioni del valutatore aggiornate; `atteso.md` dei casi 01, 03 e 14 corretti.
+
+### Rimosso
+- "Scritta a mano: al massimo una chiosa per slide"; "serif solo in copertina"; "numero sempre il testo più grande della slide" come regola generale; "temi delicati → CTA sola".
+
+### Decisioni applicate in modo prudente (da confermare con il team)
+- Campagna "Il voto è tuo": il kit c'è, ma si usa solo quando il team indica il design-modello (e conferma se resta in 4:5).
+- Racconto evento: incluso in forma minima; il collage a 2 foto richiede un modello del team.
+- Pagine nascoste OGM p.8, p.9, p.11: richiesta al team di renderle visibili; la skill non le usa.
+- Segnale di scorrimento ("scorri", freccia curva in copertina): resta vietato, anche se 3 dei 6 caroselli più apprezzati lo hanno.
 
 ## v3.0 (03/12/2026)
 

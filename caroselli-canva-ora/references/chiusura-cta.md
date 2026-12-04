@@ -6,20 +6,24 @@ Indice: 1. Regola (fusa, sola, commento + slogan) · 2. Il modello · 3. Cosa ca
 
 ## 1. Regola
 
-**Ogni carosello finisce con la CTA fissa, sempre**: anche se l'utente non l'ha scritta. La CTA si costruisce **sempre** dal modello `DAHbZG4u9gU` p.2 (non da OGM p.6 né da bonus p.6).
+**Ogni carosello finisce con la CTA fissa, sempre**: anche se l'utente non l'ha scritta. La CTA si costruisce dal modello `DAHbZG4u9gU` p.2, oppure (variante `cta-fusa-proposte`) da **OGM p.6 com'è**, il cui gruppo CTA è identico a quello del modello. Mai da bonus p.6.
 
-**Fusa, sola o con commento e slogan?** Nei pubblicati di settembre–novembre 2026 la CTA è **fusa** con l'ultima slide di contenuto in 5 casi su 8 (Fuga, Bonus sanità, Poveri over 65, Truffarellum, NATO), **sola** in 1 (Bonus mamme), assente in 2 (DDL, Manovra). **Nessun pubblicato ha commento e slogan scritti apposta.** Quindi:
+**Fusa, sola o con commento e slogan?** Nei pubblicati la CTA è **fusa** con l'ultima slide di contenuto in quasi tutti i casi, e in **6 su 6** dei caroselli più apprezzati (anche nella condanna della violenza politica); è **sola** dopo un elenco o un diagramma (Bonus mamme). **Nessun pubblicato ha commento e slogan scritti apposta.** Quindi:
 
 | Ultima slide dell'utente | Chiusura | Layout |
 |---|---|---|
 | frase o sintesi breve (≤ ~120 caratteri, anche due frasi) | la frase diventa il commento, centrato, in grassetto, **senza slogan** | `cta-fusa` (frase breve) |
 | testo medio (120–350 caratteri, titolo compreso) | il testo sta nella metà alta, la CTA sotto | `cta-fusa` (testo medio) |
 | sintesi che si divide da sola in contesto + verdetto ("Alle risorse devono accompagnarsi le riforme. / CHE OGGI MANCANO COMPLETAMENTE") | contesto nel commento, verdetto nello slogan, nell'ordine dell'utente | `cta` con commento + slogan |
+| titolo-domanda o frase-guida ("COSA DEVE FARE L'ITALIA?", "SERVONO") + proposte di 150–300 caratteri con parole gialle | **OGM p.6 com'è**: titolo bicolore + corpo con fino a 5 tratti gialli + il suo gruppo CTA; niente merge del modello | `cta-fusa-proposte` |
 | testo lungo (> 350 caratteri), un `elenco-titoletti` o un diagramma | la slide resta com'è; dopo, la CTA **sola** (commento e slogan eliminati) | `cta` |
-| **tema delicato** (antisemitismo, violenza, tragedie) | la slide resta com'è; dopo, la CTA **sola**, che l'utente può togliere senza perdere contenuto | `cta` |
+| **condanne e prese di posizione** (violenza politica, odio, antisemitismo) | CTA **fusa** con l'ultima tesi, come gli altri casi | `cta-fusa` |
+| **lutti e tragedie con vittime** | la slide resta com'è; dopo, la CTA **sola**, che l'utente può togliere senza perdere contenuto | `cta` |
+| **campagna con kit** (Il voto è tuo) | la chiusura del modello della campagna, non `DAHbZG4u9gU`: adesivo, sottotitolo, bottone, URL | kit §9 |
+| **racconto evento** | CTA standard fusa sull'ultima foto; il prossimo appuntamento dell'utente nel commento | `racconto-evento.md` §9 |
 | CTA specifica dell'utente (campagna, petizione, URL) | il suo testo nei due elementi CTA | come sopra |
 
-- **Commento e slogan scritti da Claude**: solo se l'utente li chiede. Mai frasi inventate, mai parole prese da un elemento grafico dell'originale (test v2: "THE FUTURE / NEXT EXIT"), mai il nome di altre organizzazioni.
+- **Commento e slogan scritti da Claude**: solo se l'utente li chiede. Mai frasi inventate, mai un commento ricavato dalle parole di un elemento grafico (test v2: "THE FUTURE / NEXT EXIT" come slogan; come **immagine** di sfondo, invece, il cartello va bene), mai il nome di altre organizzazioni.
 - Scrivi nel piano quale variante usi e perché.
 
 ## 2. Il modello
@@ -59,6 +63,9 @@ Il blocco CTA è allineato a sinistra a x 108, tra y ≈ 995 e 1277, come in tut
 - **Commento, variante testo medio**: 50–56 px (minimo 48), casella 864 da top 140, fino a y 930.
 - **Slogan** (solo nella variante commento + slogan): 74,7 px heavy nella casella da 807 px ≈ 17 caratteri per riga, quindi **al massimo ~34 caratteri in 2 righe**. **Non restringere mai la casella dello slogan** (test v2: ristretta a 640 px, 4 righe). Lo slogan è una frase **autonoma**, mai la seconda metà di una frase ("per tornare a crescere ORA!" separato dal resto: no), sempre in italiano.
 - La casella dello slogan **rende tutto in maiuscolo**: se l'utente l'aveva scritto in minuscolo, segnalalo nelle Note. Il commento resta in minuscolo normale.
+- **"È ORA! di …"**: se l'ultima frase dell'utente contiene "è ora di" o "è il momento di" seguito da un'azione, proponi nel piano (come proposta da approvare) la forma con il nome del partito: "**È ORA!** di farli finire.", "è **ORA!** di abolire il canone RAI" ("ORA!" maiuscolo, in grassetto, con il punto esclamativo, il resto invariato). È la firma di 3 pubblicati su 7 del lotto editoriale. Mai inventata se l'utente non ha scritto la frase.
+- **Riga d'attacco**: una frase breve dell'utente ("Costruiamo un futuro di crescita per l'Italia") può stare regular ~50 px a x 108, subito sopra "Iscriviti e partecipa".
+- **Varianti della `cta-fusa` nei più apprezzati**: tesi heavy ~66–75 px su 5 righe; titolo a mano + corpo centrato; commento su barre nere (`paragrafo-su-barre`).
 - **Giallo**: nessun giallo sopra la CTA nella variante frase breve (il giallo della pagina è "Iscriviti e partecipa"). Nella variante commento + slogan, lo slogan del modello è tutto bianco (un solo tratto): via API si può solo renderlo tutto bianco o tutto giallo. Se l'utente vuole 2–3 parole gialle, vanno colorate a mano (oppure il team colora una volta l'ultima parola dello slogan nel modello: da lì in poi la skill sostituisce i tratti mantenendo il giallo).
 
 ## 5. Sfondo
@@ -66,6 +73,8 @@ Il blocco CTA è allineato a sinistra a x 108, tra y ≈ 995 e 1277, come in tut
 - La foto della CTA appartiene alla **famiglia visiva** del carosello (`copertine-e-visual.md` §5): la stessa serie degli sfondi neutri, oppure una foto a tema sfocata e scura. Soluzione frequente nei caroselli pubblicati: **riprendere l'immagine della copertina** (o della slide precedente) con un ritaglio diverso e più scura, così il carosello si chiude dove era cominciato. Cercala sul web come le altre (`ricerca-immagini-web.md`).
 - Il testo sta a sinistra e in basso: la foto deve essere scura a sinistra e nella metà bassa (le sfumature del modello aiutano).
 - **Non** si usa più la foto della folla dei template, né il segnaposto (cielo e colline) del modello.
+- L'eco della copertina può essere anche la **texture** del suo oggetto, ingrandita (l'"effetto neve" della TV di "Canone RAI").
+- **Foto di un evento ORA!** (pubblico sfocato in luce calda): è lo sfondo della CTA in 2 dei 6 caroselli più apprezzati (la stessa foto). Se il team la carica una volta in Canva e ne annota il `mediaId` in `immagini-verificate.md`, diventa lo sfondo predefinito della CTA quando il carosello non ha un'immagine migliore. Il divieto della "folla dei template" riguarda la foto di bonus p.6, non le foto degli eventi ORA!.
 - Altre soluzioni dei pubblicati: **il luogo della risposta** (la Commissione europea per la difesa europea) e **un'immagine di ORA!** (bandiera, piazza, banchetto), solo se fornita dall'utente, anche sfocata. La chiusura può essere più luminosa del resto, ma il bianco deve avere contrasto ≥ 4,5:1: scurisci la foto.
 
 ## 6. Come costruirla
@@ -86,7 +95,7 @@ Il blocco CTA è allineato a sinistra a x 108, tra y ≈ 995 e 1277, come in tut
 ## Checklist finale
 
 - [ ] CTA fissa presente, dalla pagina 2 di `DAHbZG4u9gU`, anche se l'utente non l'ha scritta.
-- [ ] Variante scelta secondo la tabella del §1 e scritta nel piano; nei temi delicati CTA sola.
+- [ ] Variante scelta secondo la tabella del §1 e scritta nel piano; CTA sola solo dopo testi lunghi, elenchi, diagrammi e per lutti e tragedie.
 - [ ] Commento e slogan solo con parole dell'utente (o richiesti da lui); slogan ≤ 34 caratteri, frase autonoma, in italiano; casella dello slogan mai ristretta.
 - [ ] Testo fisso CTA, pillola e logo intatti; nessun contenuto sopra y 995 che tocchi la CTA.
 - [ ] Sfondo della famiglia visiva, scuro dietro il testo; niente folla dei template né segnaposto.

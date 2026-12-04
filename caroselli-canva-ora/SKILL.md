@@ -1,11 +1,11 @@
 ---
 name: "caroselli-canva-ora"
-description: "Crea su Canva i caroselli Instagram di ORA! (3:4, 1080x1440) nello stile dei caroselli pubblicati dal partito, partendo dal testo dell'utente (diviso per slide o continuo) e dalle sue eventuali immagini. Ripulisce il testo da asterischi e formattazione Markdown, sceglie per ogni slide un layout (testo, dati, elenco, nota, chiusura) e la pagina visibile più adatta dei brand template ORA, le unisce in un unico design, scrive i testi mantenendo font, giallo #ffd957 e logo, e lascia tutto modificabile. Costruisce sempre 2 copertine (pagine 1 e 2) tra cui scegliere. Visual: immagini dell'utente, poi ricerca web libera da licenza (Unsplash, Pexels, Wikimedia), poi stock Canva, generate-image solo come ultima risorsa. Mai foto dei template. Usala SEMPRE per un carosello, slide Instagram o testo da trasformare in slide, anche senza nominare ORA o Canva. Per reel vale ora-canva, per miniature YouTube copertine-youtube-ora."
+description: "Crea su Canva i caroselli Instagram di ORA! (3:4, 1080x1440) nello stile dei caroselli pubblicati dal partito, partendo dal testo dell'utente (diviso per slide o continuo) e dalle sue eventuali immagini. Ripulisce il testo da asterischi e formattazione Markdown, sceglie per ogni slide un layout (testo, dati, elenco, nota, chiusura) e la pagina visibile più adatta dei brand template ORA, le unisce in un unico design, scrive i testi mantenendo font, giallo #ffd957 e logo, e lascia tutto modificabile. Costruisce sempre 2 copertine (pagine 1 e 2) tra cui scegliere. Gestisce anche campagne con un modello proprio e racconti di eventi con le foto dell'utente. Visual: immagini dell'utente, poi ricerca web libera da licenza (Unsplash, Pexels, Wikimedia), poi stock Canva, generate-image solo come ultima risorsa. Mai foto dei template. Usala SEMPRE per un carosello, slide Instagram o testo da trasformare in slide, anche senza nominare ORA o Canva. Per reel vale ora-canva, per miniature YouTube copertine-youtube-ora."
 ---
 
-# ORA! Caroselli Canva (v3)
+# ORA! Caroselli Canva (v3.1)
 
-Questa skill trasforma un testo (e le eventuali immagini) dell'utente in un carosello Instagram ORA! su Canva, completamente modificabile. Il lavoro passa sempre da un **piano approvato** prima di toccare Canva. Le novità della v3 sono in `CHANGELOG.md`.
+Questa skill trasforma un testo (e le eventuali immagini) dell'utente in un carosello Instagram ORA! su Canva, completamente modificabile. Il lavoro passa sempre da un **piano approvato** prima di toccare Canva. Le novità di ogni versione sono in `CHANGELOG.md`; la v3.0 resta disponibile come checkpoint (`dist/versioni/` nel repository).
 
 Leggi i file di `references/` nei momenti indicati:
 - `references/stile-caroselli.md`: struttura, tipografia, **pulizia dell'input (Markdown, asterischi)**, giallo, dati e fonti, note. **Prima** di scrivere il piano.
@@ -17,6 +17,8 @@ Leggi i file di `references/` nei momenti indicati:
 - `references/immagini-verificate.md`: foto già provate e foto da evitare. **Prima** di cercare immagini nuove.
 - `references/canva-protocollo-caroselli.md`: le chiamate Canva verificate, i limiti e i controlli prima del commit. **Prima** di toccare Canva.
 - `references/riferimenti-storici.md`: i caroselli di riferimento e cosa imparare da ciascuno.
+- `references/kit-campagna-il-voto-e-tuo.md`: solo in modalità campagna (§2-bis).
+- `references/racconto-evento.md`: solo in modalità racconto evento (§2-bis).
 
 ## 1. Dove stanno le cose
 
@@ -34,7 +36,7 @@ Leggi i file di `references/` nei momenti indicati:
 
 Regole fisse:
 - **Formato unico 3:4 (1080×1440).** Il 4:5 solo su richiesta espressa dell'utente.
-- **Le pagine si prendono solo dai 3 template sorgente** (e dal modello CTA). Non usare i template di sistema dell'account (`TEMPLATE_carosello_*`, "commento notizia", "Il voto è tuo"): sono vecchi.
+- **Le pagine si prendono solo dai 3 template sorgente**, dal modello CTA e, nelle modalità campagna ed evento, dai modelli indicati in `catalogo-pagine.md` ("Modelli delle modalità"). Non usare i template di sistema `TEMPLATE_carosello_*` e "commento notizia": sono vecchi. Il template di sistema "Il voto è tuo" si usa solo se il team conferma che è il modello attuale della campagna.
 - **Pagine nascoste**: le pagine nascoste di un brand template arrivano **nascoste** nel carosello e l'API non lo mostra né lo corregge. Nel template OGM sono nascoste le **p.7–p.11** (verificato il 03/12/2026): non usarle mai. Dettagli in `catalogo-pagine.md`.
 - **I template non si modificano mai.** Si lavora su design creati a partire da loro.
 - Titolo del carosello: `Carosello – <tema> – AAAA-MM-GG`.
@@ -46,9 +48,18 @@ Regole fisse:
 - **Immagini** (facoltative): file sul computer, link, oppure nessuna.
 - Facoltativi: tema in due parole (per il titolo), CTA specifica, fonti dei dati, caption del post.
 - **Foto di persone reali**: se il carosello ruota intorno a una persona, chiedi la foto all'utente: non si cerca sul web e non si genera. Lo stesso per collage di screenshot.
-- **Campagne o rubriche con identità propria**: chiedi se esiste già un modello della campagna; se sì, non applicare lo stile standard senza conferma.
+- **Campagne o rubriche con identità propria**: se il tema o l'utente richiamano una campagna con un kit in `references/` (oggi: "Il voto è tuo"), chiedi conferma e lavora in **modalità campagna**. Se il kit non c'è o manca l'ID del modello, chiedilo al team; senza modello proponi un carosello standard e dillo chiaramente.
+- **Serie illustrata o gancio stagionale** (Halloween, Natale…): chiedi se il team ha già le illustrazioni; altrimenti proponi nel piano lo stile e il prompt unico per `generate-image` (`copertine-e-visual.md` §6).
+- **Racconto di un evento**: servono le foto dell'utente, il luogo e il titolo o la domanda dell'incontro (`references/racconto-evento.md`).
 
 Se l'utente ha già dato tutto, non fare domande: passa al piano.
+
+## 2-bis. Tre modalità
+
+Scrivi la modalità in testa al piano.
+- **Standard** (predefinita): tutto questo file. In testa al piano scrivi anche il **tipo**: **argomentativo** (posizione, denuncia, spiegazione: dati come frasi, titoli a corpo costante, giallo scarso) o **di dati** (numeri grandi e grafici) (`stile-caroselli.md`, in testa).
+- **Campagna**: il kit della campagna prevale sulle regole standard su formato, logo, palette, frecce, numerazione e chiusura (`kit-campagna-il-voto-e-tuo.md` §2); restano piano approvato, testo intatto, pulizia del Markdown, fonti, due copertine, controlli prima del commit.
+- **Racconto evento**: foto dell'utente + luogo + titolo, 5–10 pagine, logo, CTA (`references/racconto-evento.md`). Mai foto del web o generate.
 
 ## 3. Flusso
 
@@ -58,9 +69,9 @@ Se l'utente ha già dato tutto, non fare domande: passa al piano.
 3. Capisci il tipo di input:
    - **già diviso per slide**: ogni slide è approvata; la mantieni intatta (vedi §4);
    - **continuo**: lo dividi tu secondo `stile-caroselli.md` §5.
-4. Assegna a ogni slide una **funzione** (copertina, fatto, premessa condivisa, contesto, dati, tesi, proposte, chiusura) e un **layout** (`ricette-impaginazione.md` §2). Ogni riga di soli dati diventa un layout dati.
+4. Decidi modalità e tipo (§2-bis). Assegna a ogni slide una **funzione** (copertina, fatto, premessa condivisa, contesto, dati, tesi, proposte, chiusura) e un **layout** (`ricette-impaginazione.md` §2). Ogni riga di soli dati esce dal paragrafo, con il layout adatto al tipo.
 5. **Copertina**: prepara **2 proposte** con formule diverse (`copertine-e-visual.md` §2–4). Le costruirai **entrambe**, come pagine 1 e 2.
-6. **Chiusura**: scegli la variante (`chiusura-cta.md` §1): di norma `cta-fusa` con l'ultima slide dell'utente; `cta` sola dopo un testo lungo, un elenco o un diagramma, e nei temi delicati. Commento e slogan scritti da te solo se l'utente li chiede.
+6. **Chiusura**: scegli la variante (`chiusura-cta.md` §1): di norma `cta-fusa` con l'ultima slide dell'utente (anche per condanne e prese di posizione); `cta-fusa-proposte` su OGM p.6 se l'ultima slide sono le proposte; `cta` sola dopo un testo lungo, un elenco o un diagramma, e per lutti e tragedie. Commento e slogan scritti da te solo se l'utente li chiede.
 7. **Concept visivo** per ogni slide con immagine (`copertine-e-visual.md` §5–6) e **famiglia visiva** con i suoi 3 parametri. Se l'utente ha dato foto, parti dalle sue.
 
 ### Passo 2: piano (da far approvare)
@@ -79,8 +90,8 @@ Le immagini le cerchi tu dopo l'approvazione del piano (`ricerca-immagini-web.md
 Regole del piano:
 - **Pagina template**: dal `catalogo-pagine.md` (tabella per funzione: una pagina per funzione), per funzione **e** per capienza. Se il testo non entra, dividi su due slide. **Mai OGM p.7–p.11** (nascoste), **mai ddl p.3, bonus p.6**.
 - **Layout** (`ricette-impaginazione.md`): ogni slide ha un tipo; i numeri chiave **non** restano dentro un paragrafo; mai più di 3 slide consecutive dello stesso tipo (salvo una `serie`); le proposte di 2–4 voci con titoletto vanno in `elenco-titoletti`.
-- **Scala tipografica** (`stile-caroselli.md` §4): titoli 74–120 px secondo la lunghezza, corpo 48–64 px secondo la quantità di testo, titolo/corpo ≥ 1,5, uguale su tutte le slide.
-- **Giallo** (`stile-caroselli.md` §9): nei titoli oggetto bianco / giudizio giallo; nel corpo 1–2 tratti, sulla chiusa del paragrafo, oppure una parola-chiave per voce negli elenchi; partendo dalle marcature `**` dell'utente; mai su note, cautele e fonti. Scrivi da dove viene ogni scelta.
+- **Scala tipografica** (`stile-caroselli.md` §4): nei caroselli argomentativi titoli ~75 px su tutte le slide interne in colonna stretta; nei caroselli di dati 74–120 px secondo la lunghezza; corpo 48–64 px; titolo/corpo ≥ 1,3; uguale su tutte le slide.
+- **Giallo** (`stile-caroselli.md` §9): un solo significato per carosello (la proposta, il gruppo del contrasto, il punch, le parole del conflitto), scritto nel piano; nei titoli oggetto bianco / giudizio giallo o 1–3 parole sparse; nel corpo 1–2 tratti, sulla chiusa del paragrafo; partendo dalle marcature `**` dell'utente; mai su note, cautele e fonti. Una slide senza giallo va bene.
 - **Titoli**: con input continuo ogni slide densa ha un titolo ricavato dalle parole dell'utente (`ricette-impaginazione.md` §7); con input diviso una slide senza titolo resta senza titolo.
 - **Maiuscole**: se trasformi in maiuscolo un testo che l'utente ha scritto in minuscolo, scrivilo nelle Note. Le minuscole volute ("tutti PARLANO di…") restano: scegli una casella che non forza il maiuscolo.
 - **Il piano coincide con il risultato**: i testi scritti nel piano sono quelli che costruisci.
@@ -149,6 +160,7 @@ Segui `references/canva-protocollo-caroselli.md`:
 - **Emoji**: solo come icone di una `serie` scritte dall'utente; altrove si tolgono e si segnalano.
 - Chiusura: **sempre** il blocco CTA del modello `DAHbZG4u9gU` p.2 ("Iscriviti e partecipa / per approfondire e sostenere le nostre proposte." + LINK IN BIO), fuso con l'ultima slide o da solo (`references/chiusura-cta.md`).
 - Nessuna dicitura AI sulle slide.
+- In modalità campagna valgono gli elementi fissi del kit: logo-adesivo al posto del logo ORA!, freccia e quadratini del modello, chiusura della campagna.
 - `add_text` solo per la riga "Fonte:" e la nota a piè (34 px, sopra il logo); `insert_shape` solo per gli elementi grafici elencati in `ricette-impaginazione.md` §8.
 
 ## 6. Visual: gerarchia
@@ -156,7 +168,7 @@ Segui `references/canva-protocollo-caroselli.md`:
 1. **Immagini dell'utente**, fornite al lancio della skill.
 2. **Ricerca sul web** (`references/ricerca-immagini-web.md`): se l'utente non ha dato immagini, le trovi tu, senza chiedere, in Unsplash, Pexels, Wikimedia Commons (solo licenze libere) e archivio della Commissione europea; le importi con `upload-asset-from-url`.
 3. **Stock Canva** scelto dall'utente nell'editor, se lo preferisce o se il web non dà niente di adatto; tu posizioni e ritagli.
-4. **`generate-image` di Canva**, solo come ultima risorsa (qualità bassa, consuma crediti).
+4. **`generate-image` di Canva**, solo come ultima risorsa per le foto (qualità bassa, consuma crediti). Eccezione: per le **illustrazioni** (serie illustrate, personaggi, carte reinventate), che non esistono in stock, è una scelta di progetto da proporre nel piano con prompt di stile unico e costo, dopo aver chiesto all'utente se il team le ha già.
 
 Mai:
 - riciclare le foto dei template o dei caroselli di riferimento;
@@ -188,7 +200,7 @@ Mai:
 
 ## Checklist finale (prima del commit)
 
-- [ ] Piano approvato; carosello 1080×1440 nella cartella giusta, con il titolo convenzionale.
+- [ ] Piano approvato con modalità e tipo scritti; carosello 1080×1440 (1080×1350 in modalità campagna) nella cartella giusta, con il titolo convenzionale; in modalità campagna, checklist del kit superata.
 - [ ] **Due copertine costruite**, pagine 1 e 2, secondo le formule approvate; verdetto ≥ 1,3 × tema (salvo copertina "misura"), ≤ 14 parole (formula R ≤ 33), testo su zona scura.
 - [ ] **Nessuna pagina da OGM p.7–p.11** (pagine nascoste), né ddl p.3 o bonus p.6.
 - [ ] **Nessun asterisco, segno Markdown o simbolo di richiamo** sulle slide; note a piè senza simboli.
@@ -196,7 +208,8 @@ Mai:
 - [ ] Layout dichiarato ed effettivo per ogni slide; numeri chiave fuori dai paragrafi; mai più di 3 slide uguali di fila (salvo `serie`).
 - [ ] Scala tipografica unica; accenti che non toccano la riga sopra; ogni casella entro la sua capienza; logo scoperto.
 - [ ] Giallo sul giudizio e sui dati, nei limiti; mai su note, cautele, fonti.
-- [ ] Ogni numero con la fonte dell'utente o "Fonte: [da inserire]".
+- [ ] Ogni numero con la fonte dell'utente (sotto il dato, senza "Fonte:") o "Fonte: [da inserire]".
+- [ ] Nessuna immagine con scritte inventate o storpiate; illustrazioni AI solo con prompt approvato.
 - [ ] Tutte le slide nella stessa famiglia visiva; slide dati su fondo pieno o neutro; nessuna immagine di template.
 - [ ] Nessuna freccia di avanzamento né contatore; emoji solo come icone di una serie dell'utente.
 - [ ] Chiusura con il blocco CTA del modello `DAHbZG4u9gU` p.2, nella variante scelta.

@@ -19,6 +19,7 @@ Nel brand template **OGM le pagine 7, 8, 9, 10 e 11 sono nascoste** (icona dell'
 - **non usare mai OGM p.7, p.8, p.9, p.10, p.11**, nemmeno su richiesta (se l'utente le vuole, deve prima renderle visibili lui nel brand template);
 - ddl_caccia e bonus_200_euro: stato non ancora verificato. Nella consegna chiedi sempre all'utente di controllare la vista griglia (`SKILL.md`, Passo 5); se compare una pagina nascosta, annota qui il template e la pagina.
 - Se il team rende visibili le pagine nel brand template, aggiorna questa sezione e le schede: tornano utilizzabili.
+- Cosa sono (training v3.1): le 6 slide del carosello pubblicato "NGT: basta ideologia" (09/09/2026) sono OGM p.1–p.6, identiche; le p.7–p.11 sono **varianti scartate** dal designer. Tre coprono forme che le pagine visibili non sanno fare e che compaiono in altri pubblicati: **p.8** (foto in alto + foglio strappato con testo nero), **p.9** (due foglietti = elenco a 2 voci), **p.11** (card bianca → card gialla: problema → soluzione). **Richiesta al team**: rendere visibili p.8, p.9 e p.11. Finché non lo sono: `foglio-strappato` → serve pagina modello; elenco a 2 foglietti → `elenco-titoletti`; card con esito → OGM p.4 (2 card bianche).
 
 ## Convenzioni comuni a tutti i template
 - Logo ORA! ((( ORA! ))): rect con immagine mediaId MAHECMARWWA, 328x100, left 376, top 1319 (ddl, bonus) o 1335 (OGM). `isMediaReplaceable:true`; su alcune pagine bonus e' `isLocked:true`. Sempre presente: non si ridimensiona, non si sostituisce, non si copre. Unico intervento ammesso (da verificare): sulle pagine OGM `position_element` del logo a top 1319 (left 376), perche' sfogliando il carosello il logo salta di 16 px tra pagine OGM e le altre. Zona sicura: tutto il contenuto deve finire sopra y 1280.
@@ -233,7 +234,24 @@ Una pagina di partenza per funzione (nei test v2 le "seconde scelte" producevano
 | `confronto-3` a righe, `barre-3` (testi) | bonus p2 | ddl p2 | barre con `insert_shape` |
 | `card` (A/B), `card-nota`, `timeline` | OGM p4 | - | scritte a mano eliminate |
 | Dati dentro un testo (ripiego) | bonus p3 | - | solo se il numero non è il punto della slide |
-| Chiusura | modello `DAHbZG4u9gU` p2 | - | `cta-fusa` o `cta` (`chiusura-cta.md`) |
+| `nuvola-etichette` (cause, sfide) | OGM p2 (com'è, come slide interna) | - | etichette a mano senza maiuscole accentate |
+| `dato-frase` | bonus p3 | OGM p5 | |
+| `numeri-impilati` | ddl p2 | - | |
+| `prima-oggi`, `confronto-paese`, `scaletta`, copertine V e W | OGM p4 | - | note a mano tenute se il piano le usa |
+| `grafico-divergente` | ddl p2 + bonus p2 (testi) | - | barre con `insert_shape`; serve pagina modello |
+| `lavagna-proposte` | OGM p6 | + OGM p3 per il titolo a mano | foto della lavagna dal web |
+| `paragrafo-su-barre`, `serie-carte`, copertina U | OGM p1 | - | evidenziatore nativo del sottotitolo |
+| `corpo-tesi-corpo`, copertina G | OGM p6 | - | |
+| Copertine S, N2 / T, O | ddl p2, bonus p1 / OGM p2 | - | `copertine-e-visual.md` §4 |
+| Chiusura | modello `DAHbZG4u9gU` p2 | OGM p6 com'è (`cta-fusa-proposte`) | `chiusura-cta.md` |
+
+# MODELLI DELLE MODALITÀ (design normali, sorgenti di `merge-designs`)
+
+| Modello | ID | Formato | Pagine | Stato |
+|---|---|---|---|---|
+| Campagna "Il voto è tuo" | [da indicare dal team] | 4:5 | copertina sagoma, copertina foto, proposta numerata, tutorial A e B, riepilogo, chiusura (`kit-campagna-il-voto-e-tuo.md` §3) | da creare o confermare (il template di sistema "Il voto è tuo" dell'account è il modello attuale?) |
+| Racconto evento | [da indicare dal team] | 3:4 | copertina luogo + domanda, doppio luogo, collage 2 foto, foto singola, frase su foto, chiusura | da creare |
+| Ripiego evento senza modello | `DAHbZG4u9gU` p.2 | 3:4 | foto singola (commento, slogan e CTA eliminati) e chiusura | da verificare |
 
 Pagine da non usare:
 - **OGM p7, p8, p9, p10, p11**: nascoste nel template (sezione in testa a questo file);

@@ -142,7 +142,7 @@ Ogni pagina presa da un template porta con sé elementi del vecchio tema. Per og
 - persone scontornate, punti interrogativi disegnati, etichette scritte a mano del vecchio tema: elimina o riscrivi;
 - immagini di sfondo dei template: **sempre** sostituite (§6), comprese le copie ritagliate della stessa foto in primo piano e gli sfondi astratti (sfocato blu/oro di bonus p.2–5, che è anche sfondo della pagina: sostituisci la cornice ruotata e copri lo sfondo pagina con la nuova immagine o con il rettangolo nero);
 - caselle di testo in più rispetto al piano: `delete_element`, **insieme alla loro forma di fondo** (nel DDL pubblicato resta un rettangolo scuro vuoto);
-- scritte a mano di OGM p.4: `delete_element` per impostazione predefinita;
+- scritte a mano di OGM p.4: si tengono solo se il piano vi mette una nota dell'utente (`ricette-impaginazione.md`, `card`); altrimenti `delete_element`;
 - **sfondo pagina di bonus p.2–5** (immagine `MAGIb1GOecI`): via API non si elimina; va coperto al 100% dalla nuova foto o da un fondo pieno a opacità 1. Elenca nella consegna le pagine dove resta coperto;
 - note del relatore: sostituite (§4).
 

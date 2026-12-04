@@ -73,6 +73,10 @@ Per la **copertina** scegli l'immagine più forte e più semplice: un soggetto, 
 
 **Slide di dati e diagrammi**: niente foto dettagliata dietro; fondo pieno o texture neutra della famiglia (`copertine-e-visual.md` §5).
 
+**Scarta sempre** le immagini con scritte inventate o storpiate (insegne, striscioni, nomi di istituzioni sbagliati: nel pubblicato "Europeismo pragmatico" compare "Euroness Commisle"), comprese quelle generate con l'AI.
+
+**Fondi con grana** (caroselli argomentativi): *grainy gradient dark teal amber texture*, *noise gradient background dark blue*; **mappe** mute da Wikimedia Commons, solo se l'utente fornisce i valori da scriverci sopra.
+
 ## 5. Da URL a slide
 
 1. `upload-asset-from-url(url, name)` con l'URL diretto e un nome tipo `ORA carosello <tema> – slide N – <concept>`. A scaricare è Canva, quindi funziona anche negli ambienti cloud con rete limitata. La risposta dà `asset.id` e le dimensioni.

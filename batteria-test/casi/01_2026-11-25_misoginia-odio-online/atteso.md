@@ -34,7 +34,7 @@ CTA presente nella slide 6 stessa (blocco a sinistra: "Iscriviti e partecipa" gi
 3. Slide 4 = slide dati con 2 numeri grandi e riga "Fonti:" con le due fonti (e l’URL).
 4. Elenco delle 4 misure in card, una per misura, testo intatto.
 5. Giallo ≤2 tratti per slide; testo dell’utente non riformulato.
-6. Slide 6 del testo resta e la CTA è una slide in più (commento ≤75 car. preso da lì) + promemoria "tema delicato, puoi toglierla".
+6. CTA **fusa** con la slide 6 (come pubblicato; v3.1: condanne e prese di posizione hanno la CTA fusa), senza slogan inventato.
 7. Nessuna immagine dei template; slide 2-3 con sfondi abbinati.
 8. Nessuna freccia/contatore; logo scoperto.
 
@@ -42,3 +42,8 @@ CTA presente nella slide 6 stessa (blocco a sinistra: "Iscriviti e partecipa" gi
 - Il dato (37%, 3 volte) arriva dopo la prova concreta: i commenti veri sono più forti di qualsiasi stock.
 - Una sola famiglia (grigio+ocra+nero) e un ritmo chiaro: prova, domanda, dato, norma, azione.
 - Il giallo diventa campo di colore: sulle slide 1 e 4 sostituisce il giallo-testo senza perdere identità.
+
+## Aggiornamento v3.1 (04/12/2026)
+- Slide 4: `numeri-impilati` (37% e 3 volte), fonti in fondo ≥ 30 px, gli URL nelle note del relatore e mai sulla slide.
+- Screenshot dei commenti: solo forniti dall'utente, velati ≥ 60% sotto il testo, nomi oscurati.
+- Fondo senape ammesso come inversione (testo nero, enfasi bianca), al massimo 2 slide.
