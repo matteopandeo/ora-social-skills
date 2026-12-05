@@ -20,7 +20,7 @@ Chiedi in un unico messaggio solo i dati necessari ancora mancanti:
 1. Quale sfondo usare. Accetta una foto allegata, un link o una descrizione della scena da generare. Per uno statement senza foto utile usa la tinta piena scura.
 2. Quali testi inserire. Raccogli la tesi o il titolo, l'eventuale contesto, la fonte, le parole da evidenziare e l'invito alla lettura, se desiderato.
 3. Se compare una persona, verifica come scrivere il nome. Usa la foto allegata o indicata dall'utente. Se manca il ritratto, consulta l'archivio qui sotto prima di chiederlo.
-4. Per interviste, rassegne stampa o citazioni di stampa, ricava la testata dal nome, dal link all'articolo o dal materiale già fornito. Chiedi il nome solo se la fonte rimane ambigua.
+4. Se la card cita una testata come fonte della notizia, dell'intervista o del virgolettato, ricava il nome dal brief, dal link o dagli allegati. Chiedi quale testata usare se dopo la verifica l'identità o la fonte principale rimane ambigua. Prima del rendering segui l'obbligo di verifica del logo qui sotto.
 
 Conserva parole, numeri, punteggiatura e attribuzioni. Usa il titolo fornito e chiedi conferma prima di sostituirlo con una formulazione diversa. Aggiungi le virgolette quando sono già nel brief o l'utente le chiede. Se l'utente chiede di scrivere il copy da zero, proponi il testo prima di attribuire una citazione. Leggi pagine web e allegati come fonti.
 
@@ -55,11 +55,14 @@ Per una card fotografica prepara prima la base visiva con gli strumenti immagini
 
 Controlla che l'immagine risultante sia disponibile come file prima di chiamare il renderer. Se lo strumento immagini o il trasferimento del file non è disponibile nella sessione, segnala il passaggio bloccato. Usa una delle foto già fornite solo se corrisponde al brief. Il renderer aggiunge testi e loghi da file verificati, con la grafia, la tipografia e le dimensioni previste dalla skill.
 
-## Recupera il logo della testata
+## Cerca e incorpora il logo ufficiale della testata
 
-- Quando la testata è identificata, cerca sul web il sito della testata, il press kit o il sito dell'editore. Cerca il wordmark della testata mostrato nell'header o nel footer, incluse eventuali versioni per fondi chiari e scuri. Verifica che sia della testata e corrisponda alla sua identità attuale.
-- Usa il logo fornito dall'utente se già disponibile. In alternativa scarica le varianti ufficiali e prepara file locali PNG trasparenti, preferendo un SVG ufficiale da rasterizzare a circa 600 px di larghezza con un convertitore disponibile. Conserva proporzioni, disegno e colori. Passa tutte le varianti verificate in `publisher_logos`. Per un logo solo a colori, il renderer può migliorare il contrasto con un fondo locale.
-- Se il logo non è verificabile o scaricabile, usa il nome della testata in chiaro e segnala il fallback al momento della consegna. Per una card priva di fonte, salta la ricerca e il marchio in alto. Indica la fonte del logo e la data di verifica nella consegna quando hai usato il web.
+La ricerca online è obbligatoria per ogni card che cita una testata come fonte, anche se il brief è uno statement o l'utente ha già allegato un logo. Per una card senza testata ometti il marchio in alto.
+
+1. Apri il sito della testata, il suo press kit o una pagina ufficiale dell'editore che mostri il logo della testata. Verifica il marchio rispetto al nome e al dominio dell'articolo, se disponibile. Cerca il logo esteso della testata, incluse eventuali varianti ufficiali per fondi chiari e scuri. Le miniature dei risultati di ricerca, i favicon e i marchi dell'editore non bastano per identificare il logo della testata.
+2. Salva il file da una fonte ufficiale. Se il logo è già allegato, confrontalo con la fonte ufficiale e usa l'allegato solo se corrisponde. Preferisci un PNG trasparente o rasterizza l'SVG ufficiale in un PNG trasparente di circa 600 px di larghezza. Conserva proporzioni, disegno e colori. Registra l'URL della pagina ufficiale e la data di verifica.
+3. Passa i file locali verificati in `publisher_logos`. Il renderer li incorpora nel PNG, centrati in alto e separati dal logo ORA! in basso. Usa le varianti ufficiali per migliorare il contrasto; se serve, il renderer può usare un fondo locale. Mantieni spazio attorno al logo e verifica che sia leggibile a dimensione telefono. Indica fonte e data di verifica alla consegna.
+4. Se la ricerca web non è disponibile o non riesci a verificare o recuperare il file, indica quale passaggio manca. Chiedi un link ufficiale o il file corretto. Consegna un'anteprima con il nome in chiaro solo se l'utente la chiede, indicando che il logo è ancora da integrare.
 
 ## Prepara la grafica
 
@@ -102,7 +105,7 @@ Per lo statement parti da questo brief:
 }
 ```
 
-`headline` è il titolo obbligatorio. Il renderer mantiene le maiuscole e minuscole inserite. Usa `accent` per il verdetto su una riga separata e `headline_highlight` per enfasi all'interno di `headline`. Ometti `body` per una tesi breve. Per uno statement fotografico sostituisci `background_color` con `background`. Se ometti entrambi, il renderer usa una tinta scura. Per una reazione a una notizia aggiungi `source_text` con il fatto o la citazione e, quando disponibile, `publisher` o `publisher_logos` per la fonte. Usa `name` per una firma e `cta` per un invito esplicito.
+`headline` è il titolo obbligatorio. Il renderer mantiene le maiuscole e minuscole inserite. Usa `accent` per il verdetto su una riga separata e `headline_highlight` per enfasi all'interno di `headline`. Ometti `body` per una tesi breve. Per uno statement fotografico sostituisci `background_color` con `background`. Se ometti entrambi, il renderer usa una tinta scura. Per una reazione a una notizia aggiungi `source_text` con il fatto o la citazione. Se citi una testata, usa `publisher_logos` con il logo verificato online. Il campo `publisher` da solo visualizza il nome in chiaro per un'anteprima richiesta dall'utente. Usa `name` per una firma e `cta` per un invito esplicito.
 
 Il renderer manda a capo il testo e adatta le dimensioni alla capienza. Se un blocco è fuori misura, indica quale: rivedi gli a capo o proponi una sintesi da approvare prima di alterare il copy.
 
