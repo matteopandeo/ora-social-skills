@@ -6,7 +6,7 @@ import json
 import re
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
+from PIL import Image, ImageColor, ImageDraw, ImageFilter, ImageFont, ImageOps
 
 SIZE = (1080, 1440)
 WHITE = "#FFFFFF"
@@ -15,6 +15,8 @@ BLACK = "#000000"
 ASSETS = Path(__file__).resolve().parents[1] / "assets"
 POPPINS = "Poppins-Black.ttf"
 SERIF = {"regular": "DroidSerif-Regular.ttf", "bold": "DroidSerif-Bold.ttf"}
+SANS = {"regular": POPPINS, "bold": POPPINS}
+TEXT_COLORS = {"regular": WHITE, "bold": YELLOW}
 
 
 def open_image(path, mode):
@@ -243,6 +245,116 @@ def draw_cta(canvas, cta):
     draw_lines(canvas, lines, fonts, pitch, 540, 1296 - len(lines) * pitch, {"white": WHITE})
 
 
+def shade_statement(canvas, bands):
+    rows = Image.new("L", (1, SIZE[1]))
+    for y in range(SIZE[1]):
+        distance = min(max(top - y, y - bottom, 0) for top, bottom in bands)
+        rows.putpixel((0, y), round(92 + 96 * max(0, 1 - distance / 140)))
+    canvas.paste(BLACK, (0, 0, *SIZE), rows.resize(SIZE))
+
+
+def render_statement(brief, headline, accent, body, name, cta, header):
+    photo = brief.get("background")
+    color = brief.get("background_color")
+    if photo and color:
+        raise ValueError("Per lo statement scegli una foto oppure un colore di sfondo.")
+    if brief.get("portrait"):
+        raise ValueError("Per lo statement con un ritratto, includilo nella foto di sfondo.")
+    if photo:
+        canvas = ImageOps.fit(
+            open_image(photo, "RGB"), SIZE, Image.Resampling.LANCZOS,
+            centering=tuple(brief.get("background_focus", (0.5, 0.5))),
+        ).convert("RGBA")
+    else:
+        color = color or "#161616"
+        rgb = ImageColor.getrgb(color)
+        if len(rgb) != 3 or (luminance(ImageColor.getrgb(YELLOW)) + 0.05) / (luminance(rgb) + 0.05) < 4.5:
+            raise ValueError("Scegli una tinta piena scura che dia contrasto al bianco e al giallo.")
+        canvas = Image.new("RGBA", SIZE, color)
+
+    source = brief.get("source_text", "").strip()
+    blocks = []
+    bands = [(1350, 1395)]
+    if header:
+        bands.append((47, 120))
+    top = 184 if header else 132
+    if source:
+        quote = layout_blocks(
+            [[(source, "regular")]], SERIF, 910, 250, range(69, 41, -1), 1.03, "richiamo alla fonte"
+        )
+        blocks.append((quote, top))
+        end = top + len(quote[0]) * quote[2]
+        bands.append((top, end))
+        top = end + 76
+
+    bottom = 1154 if cta else 1266
+    context = None
+    context_height = 0
+    if body:
+        context = layout_blocks(
+            [highlighted_runs(body, brief.get("highlight", ""))],
+            SANS, 886, 220, range(51, 34, -1), 1.12, "contesto",
+        )
+        context_height = len(context[0]) * context[2] + 38
+    name_height = 98 if name else 0
+    title_height = min(462, bottom - top - context_height - name_height)
+
+    title_runs = highlighted_runs(headline, brief.get("headline_highlight", []))
+    if accent:
+        minimum_title, _, minimum_pitch = layout_blocks(
+            [title_runs], SANS, 944, title_height, [44], 1.03, "tesi"
+        )
+        emphasis_budget = min(242, title_height - len(minimum_title) * minimum_pitch)
+        emphasis = layout_blocks(
+            [[(accent, "bold")]], SANS, 944, emphasis_budget,
+            range(112, 55, -1), 0.98, "verdetto",
+        )
+        emphasis_height = len(emphasis[0]) * emphasis[2]
+    else:
+        emphasis = None
+        emphasis_height = 0
+    title = layout_blocks(
+        [title_runs], SANS, 944, title_height - emphasis_height,
+        range(76 if accent else 112, 43 if accent else 53, -1), 1.03, "tesi",
+    )
+    stack_height = len(title[0]) * title[2] + emphasis_height + context_height + name_height
+    center = 810 if source else 658
+    y = max(top, min(center - stack_height // 2, bottom - stack_height))
+    stack_top = y
+    blocks.append((title, y))
+    y += len(title[0]) * title[2]
+    if emphasis:
+        blocks.append((emphasis, y))
+        y += emphasis_height
+    if context:
+        blocks.append((context, y + 38))
+        y += context_height
+    bands.append((stack_top, y + name_height))
+    if cta:
+        bands.append((1170, 1305))
+    if photo:
+        shade_statement(canvas, bands)
+    for (lines, fonts, pitch), block_top in blocks:
+        draw_lines(canvas, lines, fonts, pitch, 540, block_top, TEXT_COLORS)
+    if name:
+        draw_name(canvas, name, 540, y + 22, 886, 40)
+    return canvas
+
+
+def finish_card(canvas, publisher, publisher_logos, cta):
+    if publisher_logos:
+        draw_logo(canvas, publisher_logos, 50, (244, 64))
+    elif publisher:
+        lines, fonts, pitch = layout_blocks(
+            [[(publisher, "white")]], {"white": POPPINS}, 620, 64, range(34, 21, -1), 0.95, "testata"
+        )
+        draw_lines(canvas, lines, fonts, pitch, 540, 65, {"white": WHITE})
+    if cta:
+        draw_cta(canvas, cta)
+    draw_logo(canvas, [ASSETS / "ora-white.png", ASSETS / "ora-black.png"], 1334, (220, 68))
+    return canvas.convert("RGB")
+
+
 def render(brief):
     headline = brief["headline"].strip()
     if not headline:
@@ -255,8 +367,12 @@ def render(brief):
     publisher = brief.get("publisher", "").strip()
     publisher_logos = brief.get("publisher_logos", [])
     layout = brief.get("layout", "landscape")
+    header = bool(publisher_logos or publisher)
+    if layout == "statement":
+        canvas = render_statement(brief, headline, accent, body, name, cta, header)
+        return finish_card(canvas, publisher, publisher_logos, cta)
     if layout not in {"portrait", "landscape", "press"}:
-        raise ValueError("layout deve essere portrait, landscape o press.")
+        raise ValueError("layout deve essere portrait, landscape, press o statement.")
     portrait = brief.get("portrait")
     if portrait and layout == "landscape":
         raise ValueError("Usa layout portrait o press per inserire il ritratto separato.")
@@ -284,23 +400,12 @@ def render(brief):
     if cta:
         apply_shade(canvas, [(0, 0), (1070, 0), (1190, 140), (1300, 165), (1439, 108)])
 
-    header = bool(publisher_logos or publisher)
     if press:
         draw_press(canvas, brief, headline, accent, body, name, header)
     else:
         draw_legacy(canvas, headline.upper(), accent.upper(), body, highlight, name, with_face, header, cta)
 
-    if publisher_logos:
-        draw_logo(canvas, publisher_logos, 50, (244, 64))
-    elif publisher:
-        lines, fonts, pitch = layout_blocks(
-            [[(publisher, "white")]], {"white": POPPINS}, 620, 64, range(34, 21, -1), 0.95, "testata"
-        )
-        draw_lines(canvas, lines, fonts, pitch, 540, 65, {"white": WHITE})
-    if cta:
-        draw_cta(canvas, cta)
-    draw_logo(canvas, [ASSETS / "ora-white.png", ASSETS / "ora-black.png"], 1334, (220, 68))
-    return canvas.convert("RGB")
+    return finish_card(canvas, publisher, publisher_logos, cta)
 
 
 def draw_legacy(canvas, headline, accent, body, highlight, name, with_face, header, cta):

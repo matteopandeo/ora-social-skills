@@ -86,6 +86,8 @@ Si richiama per nome, per esempio `$ora-single-card`, oppure basta chiedere *"Fa
 2. Carica la **cartella** della skill: scarica il repository come zip da GitHub (**Code → Download ZIP**), estrailo e scegli la cartella `skills/ora-single-card`. ChatGPT vuole la cartella intera, non solo il `SKILL.md`.
 3. Attendi la verifica di ChatGPT, poi attiva la skill e provala in una nuova chat.
 
+Se usi la schermata di importazione dei **plugin**, carica [ora-single-card-plugin.zip](scarica/ora-single-card-plugin.zip).
+
 Le skill in ChatGPT dipendono dal piano e dalle impostazioni dello spazio di lavoro: se non vedi la voce, chiedi all'amministratore. **Single Card** è pensata anche per ChatGPT. **Caroselli Canva** su ChatGPT non è stata provata: richiede il connettore Canva con gli strumenti di modifica dei design.
 
 ---

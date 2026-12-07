@@ -11,7 +11,7 @@ Una skill è una cartella di istruzioni che insegna all'assistente un lavoro pre
 | Skill | Cosa fa | Cosa serve | Funziona con | Scarica |
 |---|---|---|---|---|
 | **[Caroselli Canva](skills/caroselli-canva-ora/)** (v3.2) | Trasforma un testo in un **carosello Instagram** 3:4 su Canva, con i brand template ORA!, giallo #ffd957, logo, due copertine tra cui scegliere e la CTA "Iscriviti e partecipa". Tutto resta modificabile in Canva. | il **connettore Canva** collegato a un account con accesso ai brand template di ORA! | Claude (app e web), Claude Code. Codex e ChatGPT: non testato | [caroselli-canva-ora.zip](scarica/caroselli-canva-ora.zip) |
-| **[Single Card](skills/ora-single-card/)** (v1) | Crea una **card Instagram singola** 3:4 (foto + titolo, oppure intervista e rassegna stampa con il logo della testata) e la consegna come PNG. | un assistente che può eseguire codice Python (Pillow) | Codex, ChatGPT, Claude Code, Claude con l'esecuzione di codice attiva | [ora-single-card.zip](scarica/ora-single-card.zip) |
+| **[Single Card](skills/ora-single-card/)** (v3.2.1) | Crea una **card Instagram singola** 3:4. Include i ritratti ORA! e la verifica del logo ufficiale delle testate citate. Consegna un PNG. | Python con Pillow e, per la generazione o il ritocco, uno strumento immagini | Codex, ChatGPT, Claude Code, Claude con l'esecuzione di codice attiva | [Skill](scarica/ora-single-card.zip) · [Plugin ChatGPT](scarica/ora-single-card-plugin.zip) |
 
 Per reel e miniature di YouTube il team ha altre skill (`ora-canva`, `copertine-youtube-ora`): le copie di riferimento sono in [`sviluppo/riferimenti/03-ORA-e-Canva/`](sviluppo/riferimenti/03-ORA-e-Canva/), ma non sono mantenute in questo repository.
 
@@ -31,7 +31,7 @@ Ogni versione delle skill viene congelata, così puoi sempre tornare a quella ch
 | Skill | Ultima versione | Versioni precedenti | Novità |
 |---|---|---|---|
 | Caroselli Canva | v3.2 (07/12/2026) | [`scarica/versioni/`](scarica/versioni/): v3.0, v3.1, v3.2 | [CHANGELOG](skills/caroselli-canva-ora/CHANGELOG.md) |
-| Single Card | v1 | — | — |
+| Single Card | v3.2.1 | [v1](scarica/versioni/ora-single-card-v1.zip) | Archivio dei ritratti ORA! e verifica obbligatoria del logo della testata |
 
 Per tornare indietro: scarica lo zip della versione da `scarica/versioni/` e ricaricalo al posto di quello attuale. Le istruzioni sono nella [guida](INSTALLAZIONE.md#aggiornare-o-tornare-a-una-versione-precedente).
 
