@@ -10,4 +10,4 @@ Caroselli e post ORA! pubblicati su Instagram, forniti dal team come materiale d
 | `1792948039…`, `1793295866…`, `1793984313…` | post singoli | tesi + corpo con grassetto, foto metaforica scurita con soggetto in basso |
 | `1795518025-poster-4x5.jpg` | poster statico (video) | formato 4:5: solo riferimento tipografico |
 
-L'analisi completa slide per slide è in `riferimenti/analisi-discovery/caroselli-pubblicati-analisi.md` (nella repo).
+L'analisi completa slide per slide è in `sviluppo/riferimenti/analisi-discovery/caroselli-pubblicati-analisi.md` (nella repo).

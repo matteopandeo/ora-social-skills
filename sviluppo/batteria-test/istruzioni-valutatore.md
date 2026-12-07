@@ -4,11 +4,11 @@ Valuti un carosello prodotto dalla skill `caroselli-canva-ora` per un caso della
 
 ## Cosa leggere
 
-1. `batteria-test/rubrica.md` (punteggio e errori bloccanti).
+1. `sviluppo/batteria-test/rubrica.md` (punteggio e errori bloccanti).
 2. Del caso: `atteso.md`, `fonte.txt`, l'input usato (`input-diviso.md`, `input-continuo.md` o `input-markdown.md`, indicato in `esecuzione.md`) e le slide pubblicate in `riferimento/` (guardale tutte).
-3. Del risultato (`batteria-test/risultati/<data>/<caso>/`): `piano.md` ed `esecuzione.md` (compreso il messaggio di consegna).
+3. Del risultato (`sviluppo/batteria-test/risultati/<data>/<caso>/`): `piano.md` ed `esecuzione.md` (compreso il messaggio di consegna).
 4. Il carosello prodotto su Canva: `read-design` con `filter.fields:["page_metadata","thumbnails","presenter_notes"]` e `thumbnail_pages` su tutte le pagine; guarda ogni miniatura. Poi `read-design` con `open_transaction:true` e `fields:["design_content","thumbnails"]`, 2 pagine alla volta, per leggere testi, corpi, colori e posizioni; alla fine chiudi **sempre** con `edit-design finalize:"cancel"` senza operazioni.
-5. Della skill: `caroselli-canva-ora/references/catalogo-pagine.md` (per riconoscere da quale pagina di template viene ogni pagina).
+5. Della skill: `skills/caroselli-canva-ora/references/catalogo-pagine.md` (per riconoscere da quale pagina di template viene ogni pagina).
 
 Nota: valuta solo rispetto a ciò che l'esecutore aveva: il file di input indicato. Informazioni presenti solo in `fonte.txt` non vanno pretese nel carosello prodotto.
 
@@ -56,7 +56,7 @@ L'API non espone lo stato nascosto di una pagina: si verifica dall'origine.
 
 ## Cosa scrivere
 
-`batteria-test/risultati/<data>/<caso>/valutazione.md` con:
+`sviluppo/batteria-test/risultati/<data>/<caso>/valutazione.md` con:
 - **Feedback del team**: la tabella delle quattro verifiche obbligatorie (pagine nascoste con la mappa pagina → template, due copertine, asterischi e Markdown, posizione del logo pagina per pagina).
 - **Errori bloccanti**: elenco (o "nessuno"), con la slide.
 - **Punteggio per area** (tabella della rubrica), con una motivazione di una riga per area.

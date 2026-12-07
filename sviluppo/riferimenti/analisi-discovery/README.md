@@ -11,7 +11,7 @@ Report grezzi prodotti durante la progettazione della skill `caroselli-canva-ora
 | `test-tecnico.md` | prova reale su copie usa-e-getta: unione pagine, testo, immagini, commit, export |
 | `prova-carosello-patrimoniali.md` | primo carosello reale costruito con la skill (26/11/2026) e correzioni emerse |
 
-Il catalogo delle pagine è stato spostato direttamente nella skill: `caroselli-canva-ora/references/catalogo-pagine.md`.
+Il catalogo delle pagine è stato spostato direttamente nella skill: `skills/caroselli-canva-ora/references/catalogo-pagine.md`.
 
 Decisioni prese con il team in discovery:
 - formato unico 3:4 (1080×1440);

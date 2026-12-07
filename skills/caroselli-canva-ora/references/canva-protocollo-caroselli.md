@@ -2,7 +2,7 @@
 
 Indice: 1. Regole generali · 2. Assemblare il carosello · 3. Leggere il design · 4. Transazione di modifica · 5. Testo · 6. Immagini · 7. Frecce ed emoji · 8. Pulizia delle pagine · 9. Commit, anteprime, export · 10. Rete e ambienti cloud · 11. Errori frequenti · Checklist finale
 
-Tutto ciò che segue è stato **verificato con una prova reale** sui brand template ORA! (26/11/2026), salvo dove è scritto "non verificato". Per i protocolli generali del team (transazioni, cartelle, scontorno) vale anche `riferimenti/03-ORA-e-Canva/ora-canva/references/canva-api-protocollo.md`.
+Tutto ciò che segue è stato **verificato con una prova reale** sui brand template ORA! (26/11/2026), salvo dove è scritto "non verificato". Per i protocolli generali del team (transazioni, cartelle, scontorno) vale anche `sviluppo/riferimenti/03-ORA-e-Canva/ora-canva/references/canva-api-protocollo.md`.
 
 ---
 

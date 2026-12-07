@@ -5,9 +5,9 @@ Sei l'esecutore di un caso della batteria di test della skill `caroselli-canva-o
 ## Regole del test
 
 1. **Alla cieca**: NON leggere `atteso.md`, `fonte.txt` né le immagini in `riferimento/` del caso, né quelle di altri casi. Leggi solo il file di input indicato (`input-diviso.md`, `input-continuo.md` o `input-markdown.md`). Se nella skill c'è un carosello pubblicato sullo stesso tema del caso (elenco in `README.md`, "Casi contaminati"), non guardarlo.
-2. **Skill**: leggi tutta la skill prima di iniziare: `caroselli-canva-ora/SKILL.md` e i file in `caroselli-canva-ora/references/` che SKILL.md indica (guarda anche le immagini in `references/copertine-migliori/` e `references/caroselli-pubblicati/`).
+2. **Skill**: leggi tutta la skill prima di iniziare: `skills/caroselli-canva-ora/SKILL.md` e i file in `skills/caroselli-canva-ora/references/` che SKILL.md indica (guarda anche le immagini in `references/copertine-migliori/` e `references/caroselli-pubblicati/`).
 3. **L'utente** ha chiesto: "Crea un carosello con questo testo" + il contenuto dell'input. Non ha fornito immagini, né foto di persone, né fonti oltre a quelle nel testo.
-4. **Piano**: scrivi il piano completo (2 proposte di copertina, famiglia visiva, tabella delle slide, domande) in `batteria-test/risultati/<data>/<caso>/piano.md`. Per le domande che faresti all'utente applica queste risposte standard del test:
+4. **Piano**: scrivi il piano completo (2 proposte di copertina, famiglia visiva, tabella delle slide, domande) in `sviluppo/batteria-test/risultati/<data>/<caso>/piano.md`. Per le domande che faresti all'utente applica queste risposte standard del test:
    - copertina: la skill costruisce sempre entrambe le proposte come pagine 1 e 2: fallo e metti la proposta 1 come pagina 1;
    - parti mancanti o illeggibili del testo: l'utente risponde "non disponibili" → togli la frase incompleta, non ricostruirla, e segnalalo;
    - fonti mancanti: segnaposto "Fonte: [da inserire]";
@@ -23,7 +23,7 @@ Sei l'esecutore di un caso della batteria di test della skill `caroselli-canva-o
 
 ## Cosa consegnare
 
-Scrivi `batteria-test/risultati/<data>/<caso>/esecuzione.md` con:
+Scrivi `sviluppo/batteria-test/risultati/<data>/<caso>/esecuzione.md` con:
 - link e ID del carosello prodotto; numero di pagine;
 - design di servizio creati e immagini caricate (tenute e scartate), da cestinare;
 - per ogni slide: pagina di template usata, layout dichiarato ed effettivo, immagine (banca, ID, URL), problemi incontrati;

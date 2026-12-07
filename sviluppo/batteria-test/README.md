@@ -48,10 +48,10 @@ I caroselli prodotti dai test vanno nella cartella post prodotti con il titolo `
 
 - **Verifiche dei feedback del team** (dalla v3): in ogni valutazione il valutatore controlla esplicitamente pagine nascoste, due copertine, asterischi e Markdown (`istruzioni-valutatore.md`).
 - **Casi contaminati**: la skill contiene caroselli pubblicati sullo stesso tema di alcuni casi. L'esecutore non deve guardarli e il valutatore non premia la somiglianza:
-  - **03 DDL antisemitismo**: `caroselli-canva-ora/references/caroselli-pubblicati/1795021541-ddl-antisemitismo-*.jpg` e `copertine-migliori/01-ddl-antisemitismo.webp` (nel test del 27/11 l'esecutore ha completato il testo copiandolo da lì: escluso dalla batteria rapida);
+  - **03 DDL antisemitismo**: `skills/caroselli-canva-ora/references/caroselli-pubblicati/1795021541-ddl-antisemitismo-*.jpg` e `copertine-migliori/01-ddl-antisemitismo.webp` (nel test del 27/11 l'esecutore ha completato il testo copiandolo da lì: escluso dalla batteria rapida);
   - **07 Manovra**: `copertine-migliori/05-manovra-crescita.webp`;
   - tema "over 65" (non è un caso, ma è stato provato il 27/11): `copertine-migliori/03-poveri-over65.webp`.
-- **Caso 07 non del tutto alla cieca**: la sua copertina pubblicata ("UN'ALTRA MANOVRA / SENZA UNA STRATEGIA PER CRESCERE") è anche in `caroselli-canva-ora/references/copertine-migliori/05-manovra-crescita.webp`. Valuta la copertina del 07 sui suoi meriti, senza premiare la somiglianza.
+- **Caso 07 non del tutto alla cieca**: la sua copertina pubblicata ("UN'ALTRA MANOVRA / SENZA UNA STRATEGIA PER CRESCERE") è anche in `skills/caroselli-canva-ora/references/copertine-migliori/05-manovra-crescita.webp`. Valuta la copertina del 07 sui suoi meriti, senza premiare la somiglianza.
 
 - I testi e le immagini dei caroselli pubblicati sono materiale di valutazione: la skill **non** deve riusare queste immagini nei caroselli che produce.
 - `fonte.txt` riporta i testi come pubblicati, senza correzioni né verifica dei dati.

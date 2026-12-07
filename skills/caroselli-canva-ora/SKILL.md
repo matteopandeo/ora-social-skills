@@ -5,7 +5,7 @@ description: "Crea su Canva i caroselli Instagram di ORA! (3:4, 1080x1440) nello
 
 # ORA! Caroselli Canva (v3.2)
 
-Questa skill trasforma un testo (e le eventuali immagini) dell'utente in un carosello Instagram ORA! su Canva, completamente modificabile. Il lavoro passa sempre da un **piano approvato** prima di toccare Canva. Le novità di ogni versione sono in `CHANGELOG.md`; la v3.0 resta disponibile come checkpoint (`dist/versioni/` nel repository).
+Questa skill trasforma un testo (e le eventuali immagini) dell'utente in un carosello Instagram ORA! su Canva, completamente modificabile. Il lavoro passa sempre da un **piano approvato** prima di toccare Canva. Le novità di ogni versione sono in `CHANGELOG.md`; la v3.0 resta disponibile come checkpoint (`scarica/versioni/` nel repository).
 
 Leggi i file di `references/` nei momenti indicati:
 - `references/stile-caroselli.md`: struttura, tipografia, **pulizia dell'input (Markdown, asterischi)**, giallo, dati e fonti, note. **Prima** di scrivere il piano.

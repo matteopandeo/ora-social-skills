@@ -66,7 +66,7 @@ Lezioni:
 | **V. Scaletta a registri** | 4–6 righe centrate di 1–3 parole, ognuna in un registro: minuscolo 60–75 px / HEAVY 110–140 px per l'oggetto / etichetta gialla con testo nero / scritta a mano | "cosa si fa / *all'* / ASSEMBLEA DI RIMINI ?" | domande e annunci (evento, decisione); temi in cui il verdetto è una sfumatura |
 | **W. "N cose"** | il numero e "cose" su etichetta gialla con testo nero, poi la promessa heavy bianca ~150 px su 2 righe | "7 cose / CHE FANNO PAURA" (3.753 like) | copertina di una `serie`: N = numero delle slide-voce che seguono |
 
-### Formule viste nella batteria di test (`batteria-test/casi/`, nella repo)
+### Formule viste nella batteria di test (`sviluppo/batteria-test/casi/`, nella repo)
 
 | Formula | Struttura | Caso | Quando |
 |---|---|---|---|

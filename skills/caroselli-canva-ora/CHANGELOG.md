@@ -12,7 +12,7 @@ Correzione richiesta dal team dopo la batteria di test v3.1: **il logo ORA! era 
 
 ## v3.1 (04/12/2026)
 
-Basata sul training v3.1: 30 caroselli pubblicati da @ora__italia (agosto–dicembre 2026, 210 slide, con i like), trascritti con Claude in Chrome e analizzati da 3 subagenti. Checkpoint per tornare indietro: `dist/versioni/caroselli-canva-ora-v3.0.zip` (commit `2897abd`).
+Basata sul training v3.1: 30 caroselli pubblicati da @ora__italia (agosto–dicembre 2026, 210 slide, con i like), trascritti con Claude in Chrome e analizzati da 3 subagenti. Checkpoint per tornare indietro: `scarica/versioni/caroselli-canva-ora-v3.0.zip` (commit `2897abd`).
 
 ### Aggiunto
 - **Due tipi di carosello**: argomentativo (i più apprezzati, 4.600–8.900 like: dati come frasi, titoli a corpo costante ~75 px, giallo scarso con un solo significato) e di dati (numeri grandi e grafici, come nella v3).
