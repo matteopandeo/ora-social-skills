@@ -52,5 +52,5 @@ Copertina senza testo; più di 10–12 pagine; slide di foto quasi uguali in ser
 - [ ] Solo foto dell'utente; nessun volto identificato senza nome dato da lui.
 - [ ] Copertina con luogo e titolo (2 proposte).
 - [ ] 5–10 pagine; collage solo con il modello; nessuna griglia 2×2.
-- [ ] Testi dell'utente, riletti; logo coerente su tutte le pagine.
+- [ ] Testi dell'utente, riletti; logo nella stessa posizione su tutte le pagine (left 376, top 1319,34: protocollo §8-bis).
 - [ ] CTA standard in chiusura.

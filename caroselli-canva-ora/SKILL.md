@@ -3,7 +3,7 @@ name: "caroselli-canva-ora"
 description: "Crea su Canva i caroselli Instagram di ORA! (3:4, 1080x1440) nello stile dei caroselli pubblicati dal partito, partendo dal testo dell'utente (diviso per slide o continuo) e dalle sue eventuali immagini. Ripulisce il testo da asterischi e formattazione Markdown, sceglie per ogni slide un layout (testo, dati, elenco, nota, chiusura) e la pagina visibile più adatta dei brand template ORA, le unisce in un unico design, scrive i testi mantenendo font, giallo #ffd957 e logo, e lascia tutto modificabile. Costruisce sempre 2 copertine (pagine 1 e 2) tra cui scegliere. Gestisce anche campagne con un modello proprio e racconti di eventi con le foto dell'utente. Visual: immagini dell'utente, poi ricerca web libera da licenza (Unsplash, Pexels, Wikimedia), poi stock Canva, generate-image solo come ultima risorsa. Mai foto dei template. Usala SEMPRE per un carosello, slide Instagram o testo da trasformare in slide, anche senza nominare ORA o Canva. Per reel vale ora-canva, per miniature YouTube copertine-youtube-ora."
 ---
 
-# ORA! Caroselli Canva (v3.1)
+# ORA! Caroselli Canva (v3.2)
 
 Questa skill trasforma un testo (e le eventuali immagini) dell'utente in un carosello Instagram ORA! su Canva, completamente modificabile. Il lavoro passa sempre da un **piano approvato** prima di toccare Canva. Le novità di ogni versione sono in `CHANGELOG.md`; la v3.0 resta disponibile come checkpoint (`dist/versioni/` nel repository).
 
@@ -114,11 +114,12 @@ Segui `references/canva-protocollo-caroselli.md`:
    - dimensioni secondo la scala del piano (`format_text`); interlinea ≥ 1,05 nei titoli con maiuscole accentate dopo la prima riga;
    - elementi del layout: riga Fonte e nota a piè con `add_text`; barre, separatori, box, fondi pieni con `insert_shape` (`ricette-impaginazione.md` §8);
    - immagine: `update_fill` + `crop_media` (soggetto libero da testo e logo), scurita se serve; fonte della foto nelle note del relatore;
+   - **logo**: `position_element` a top 1319.34, left 376 (e `resize_element` 328 × 100.24 se serve) sul `rect` MAHECMARWWA della pagina, nella stessa chiamata (protocollo §8-bis): obbligatorio sulle pagine OGM, da controllare su tutte;
    - note del relatore sostituite con il testo completo della slide e la fonte (sulle copertine: "COPERTINA – PROPOSTA 1/2, formula …: tieni questa oppure l'altra ed elimina quella che non usi").
    Dopo ogni chiamata **guarda la miniatura**: testo uscito dalla casella, sovrapposizioni, accenti che toccano la riga sopra, logo coperto, foto sbagliata. Correggi prima di passare alla pagina successiva.
 5. **Nessuna immagine di template resta nel carosello**: né foto con soggetto né sfondi astratti (lo sfondo pagina di bonus p.2–5 va coperto al 100%). Ogni sfondo viene dalla famiglia visiva del carosello.
 6. **Copertine**: costruiscile secondo le formule scelte (`copertine-e-visual.md` §4). Controlla le miniature con particolare cura: sono le slide che contano di più.
-7. **Controlli prima del commit** (protocollo §9): nessun segno Markdown o asterisco sulle slide; testo identico al piano carattere per carattere; layout effettivo vario; nessuna pagina da OGM p.7–p.11; nessun segnaposto salvo "Fonte: [da inserire]".
+7. **Controlli prima del commit** (protocollo §9): logo nella stessa posizione su tutte le pagine (rileggi il `design_content` e confronta top e left del logo pagina per pagina); nessun segno Markdown o asterisco sulle slide; testo identico al piano carattere per carattere; layout effettivo vario; nessuna pagina da OGM p.7–p.11; nessun segnaposto salvo "Fonte: [da inserire]".
 8. **Anteprima e salvataggio**: mostra le miniature di tutte le pagine (o descrivile una per una se non puoi mostrarle), poi `edit-design` `finalize:"commit"`. Non dire "salvato" prima del commit riuscito.
 
 ### Passo 4: revisione dei visual (solo se l'utente chiede cambi)
@@ -155,7 +156,7 @@ Segui `references/canva-protocollo-caroselli.md`:
 
 ## 5. Elementi fissi
 
-- Logo ((ORA!)) già presente in basso al centro: non si ridimensiona e non si copre; niente testo né forme sotto y 1280.
+- **Logo ((ORA!)) in una sola posizione su tutte le pagine: left 376, top 1319,34, 328 × 100,24**, in primo piano. Le pagine OGM lo hanno a top 1335,34: vanno sempre corrette, altrimenti nello scorrimento il logo salta di 16 px (`canva-protocollo-caroselli.md` §8-bis). Non si sostituisce e non si copre; niente testo né forme sotto y 1280.
 - **Nessuna freccia di avanzamento** e nessun contatore di pagina (decisione del team, confermata il 03/12/2026). Ammesse solo, se le ha scritte l'utente, la freccia dentro un dato ("85.000 → 100.000 €") e un solo `ponte` per carosello; le frecce disegnate a mano dei template si possono tenere accanto a un dato.
 - **Emoji**: solo come icone di una `serie` scritte dall'utente; altrove si tolgono e si segnalano.
 - Chiusura: **sempre** il blocco CTA del modello `DAHbZG4u9gU` p.2 ("Iscriviti e partecipa / per approfondire e sostenere le nostre proposte." + LINK IN BIO), fuso con l'ultima slide o da solo (`references/chiusura-cta.md`).
@@ -194,6 +195,7 @@ Mai:
 - **Testo diventato tutto bianco o tutto giallo**: `replace_text` o `format_text` su una casella bicolore. Prima del commit: `cancel` e rifai con `find_and_replace_text`.
 - **Grassetti o corsivi non voluti**: tratti del template riempiti con il testo dell'utente; svuotali (protocollo §5.1).
 - **Accento che tocca la riga sopra**: interlinea del titolo < 1,05 con una maiuscola accentata dopo la prima riga.
+- **Logo che "salta" tra le slide**: una o più pagine OGM con il logo a top 1335,34 invece di 1319,34. Passata logo del protocollo §8-bis su tutte le pagine prima del commit.
 - **Casella che scende sul logo**: testo oltre la capienza. Riduci di poco la dimensione o dividi la slide.
 - **Foto davanti al testo**: `insert_fill` senza `layer_element back`; sulle pagine con cornice usa `update_fill`.
 - **Upload 403**: rete dell'ambiente cloud (protocollo §10).
@@ -206,7 +208,8 @@ Mai:
 - [ ] **Nessun asterisco, segno Markdown o simbolo di richiamo** sulle slide; note a piè senza simboli.
 - [ ] Testo dell'utente intatto salvo gli interventi segnalati nel piano; nessuna parte ricostruita; nessun segnaposto salvo "Fonte: [da inserire]".
 - [ ] Layout dichiarato ed effettivo per ogni slide; numeri chiave fuori dai paragrafi; mai più di 3 slide uguali di fila (salvo `serie`).
-- [ ] Scala tipografica unica; accenti che non toccano la riga sopra; ogni casella entro la sua capienza; logo scoperto.
+- [ ] **Logo identico su tutte le pagine: left 376, top 1319,34, 328 × 100,24**, in primo piano e scoperto.
+- [ ] Scala tipografica unica; accenti che non toccano la riga sopra; ogni casella entro la sua capienza.
 - [ ] Giallo sul giudizio e sui dati, nei limiti; mai su note, cautele, fonti.
 - [ ] Ogni numero con la fonte dell'utente (sotto il dato, senza "Fonte:") o "Fonte: [da inserire]".
 - [ ] Nessuna immagine con scritte inventate o storpiate; illustrazioni AI solo con prompt approvato.

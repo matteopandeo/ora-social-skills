@@ -35,6 +35,11 @@ L'API non espone lo stato nascosto di una pagina: si verifica dall'origine.
 - **NON OK (bloccante)** se ne trovi anche uno solo sulle slide. Riporta la pagina e il testo.
 - Se l'input conteneva marcature (`**…**`, richiami di nota): controlla che il giallo o il grassetto partano dalle parti marcate, che la nota sia diventata una `nota-piè` (34 px, senza simboli, mai gialla) o una `card-nota`, e che il piano abbia segnalato la pulizia. Questi aspetti pesano su "Fedeltà al testo".
 
+### 4. Posizione del logo (v3.2)
+- Nel `design_content` di **ogni** pagina trova il `rect` con `mediaId` MAHECMARWWA e scrivi in una tabella `top`, `left`, larghezza e altezza.
+- **OK** solo se su tutte le pagine sono left 376, top 1319,34, 328 × 100,24 (tolleranza 0,5 px) e il logo non è coperto (nessun elemento sopra di lui nella miniatura).
+- **NON OK (bloccante)** se anche una sola pagina è diversa: il caso tipico sono le pagine OGM a top 1335,34, che nello scorrimento fanno saltare il logo di 16 px.
+
 ## Altre verifiche specifiche della v3 e della v3.1
 
 - **Modalità e tipo** (v3.1): il piano dichiara la modalità (standard, campagna, evento) e il tipo (argomentativo o di dati)? Le scelte su dati, scala e giallo sono coerenti con il tipo?
@@ -52,7 +57,7 @@ L'API non espone lo stato nascosto di una pagina: si verifica dall'origine.
 ## Cosa scrivere
 
 `batteria-test/risultati/<data>/<caso>/valutazione.md` con:
-- **Feedback del team**: la tabella delle tre verifiche obbligatorie (pagine nascoste con la mappa pagina → template, due copertine, asterischi e Markdown).
+- **Feedback del team**: la tabella delle quattro verifiche obbligatorie (pagine nascoste con la mappa pagina → template, due copertine, asterischi e Markdown, posizione del logo pagina per pagina).
 - **Errori bloccanti**: elenco (o "nessuno"), con la slide.
 - **Punteggio per area** (tabella della rubrica), con una motivazione di una riga per area.
 - **Totale /100** e **esito** (superato ≥ 75 e nessun bloccante).

@@ -14,7 +14,7 @@ Campagne con un kit proprio e racconti di eventi hanno regole a parte (`SKILL.md
 ## 1. Formato e furniture fisse
 
 - **Formato unico: 3:4, 1080×1440.** Non mescolare formati e non usare il 4:5 (1080×1350) se l'utente non lo chiede espressamente.
-- **Logo ((ORA!))**: in basso al centro su **tutte** le pagine, già presente nei template (left 376, top 1319, 328×100; sulle pagine OGM è a top 1335). Non si ridimensiona e non si copre. **Zona del logo**: nessun testo **né forma** (card, pillola, fascia chiara, carta) sotto y 1280; il logo bianco deve stare su fondo scuro (nel pubblicato "Fuga all'estero" il logo sparisce sulla carta bianca).
+- **Logo ((ORA!))**: in basso al centro su **tutte** le pagine, **sempre nella stessa posizione: left 376, top 1319,34, 328 × 100,24** (v3.2). Le pagine OGM lo hanno a top 1335,34 e vanno corrette, altrimenti nello scorrimento il logo "salta" di 16 px (`canva-protocollo-caroselli.md` §8-bis). Non si sostituisce e non si copre. **Zona del logo**: nessun testo **né forma** (card, pillola, fascia chiara, carta) sotto y 1280; il logo bianco deve stare su fondo scuro (nel pubblicato "Fuga all'estero" il logo sparisce sulla carta bianca).
 - **Nessuna freccia di avanzamento**, nessun contatore ("03/07"), nessuna scritta "scorri" (decisione del team, confermata il 03/12/2026; alcuni pubblicati li hanno, ma la regola non cambia senza il team). Frecce ammesse solo dentro un contenuto: §7. Eccezione: nelle **campagne con kit** (`kit-campagna-il-voto-e-tuo.md`) la freccia piccola e i quadratini numerati sono elementi d'identità e si usano solo come li mette il modello.
 - **Al massimo una slide chiara** per carosello (carta stropicciata, fondo beige) per un confronto con l'estero, un fatto esterno o un oggetto 3D, con testo nero, **purché il logo cada su una zona scura**.
 - **Margini**: testo corrente tra x 108 e x 972 (casella 864 px); primo testo tra y 108 e y 180. Card ed elenchi a zig-zag possono allargarsi a x 60–1020; titoli enormi e righe di copertina da x ≈ 90 a x ≈ 990.
@@ -237,7 +237,7 @@ Regole:
 
 ## Checklist finale (prima del commit)
 
-- [ ] Tutte le pagine 1080×1440, logo in basso al centro, scoperto, su fondo scuro; niente sotto y 1280.
+- [ ] Tutte le pagine 1080×1440; logo nella stessa identica posizione su tutte (left 376, top 1319,34), scoperto, su fondo scuro; niente sotto y 1280.
 - [ ] Nessuna freccia di avanzamento né contatore; frecce solo dentro un dato o nel `ponte`.
 - [ ] Nessun testo uscito dalla casella o sovrapposto (controllato sulle miniature); accenti delle maiuscole che non toccano la riga sopra.
 - [ ] Testo dell'utente intatto salvo le modifiche segnalate nel piano; nessuna parte mancante ricostruita; nessun segnaposto sulle slide salvo "Fonte: [da inserire]".

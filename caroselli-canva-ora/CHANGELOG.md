@@ -1,5 +1,15 @@
 # Changelog della skill "ORA! Caroselli Canva"
 
+## v3.2 (07/12/2026)
+
+Correzione richiesta dal team dopo la batteria di test v3.1: **il logo ORA! era in posizioni diverse tra le slide** e nello scorrimento "saltava".
+
+- **Causa**: le pagine del template OGM hanno il logo a top 1335,34, quelle di ddl, bonus e del modello CTA a top 1319,34 (stesso left 376 e stessa dimensione). Ogni carosello che mescola pagine OGM e altre pagine aveva il logo sfalsato di 16 px (verificato su "TEST v3.1 – Visti alla Russia – 4": copertina 1 a 1319,34, copertina 2 a 1335,34).
+- **Posizione corretta**, misurata su 154 slide dei caroselli pubblicati: lettere del logo a y 1337–1338 e centro x 540 in 19 caroselli su 25, cioè il `rect` a **left 376, top 1319,34, 328 × 100,24**. Anche alcuni pubblicati hanno il salto (pagine a 1335 e chiusura a 1319): è un difetto da non imitare.
+- **Regola**: il logo sta in quella posizione su **tutte** le pagine. Nuova "passata logo" obbligatoria (`canva-protocollo-caroselli.md` §8-bis): su ogni pagina `position_element` del `rect` MAHECMARWWA a top 1319,34, left 376 (sempre sulle pagine OGM), `resize_element` se la dimensione è diversa, `layer_element front` se è coperto. Controllo pagina per pagina prima del commit.
+- **Test**: nuovo errore bloccante "logo non allineato" in `rubrica.md`; nuova verifica obbligatoria 4 in `istruzioni-valutatore.md` (tabella con la posizione del logo di ogni pagina).
+- File toccati: `SKILL.md` (§3 Passo 3, §5, §8, checklist), `canva-protocollo-caroselli.md` (§3, §8-bis, §9, checklist), `catalogo-pagine.md` (convenzioni e scheda OGM p.2), `stile-caroselli.md` (§1 e checklist), `racconto-evento.md` (checklist).
+
 ## v3.1 (04/12/2026)
 
 Basata sul training v3.1: 30 caroselli pubblicati da @ora__italia (agosto–dicembre 2026, 210 slide, con i like), trascritti con Claude in Chrome e analizzati da 3 subagenti. Checkpoint per tornare indietro: `dist/versioni/caroselli-canva-ora-v3.0.zip` (commit `2897abd`).

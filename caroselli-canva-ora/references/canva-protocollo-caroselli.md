@@ -56,7 +56,7 @@ Subito dopo, per ciascuno:
   - `shape`: sfumature (`linear_gradient`), box neri "pennarello", card tratteggiate (con `textContents` se contengono testo).
   - `group`: `children[]`.
 - `locator_id` = `"<PBpagina>-<LBelemento>"`; per un figlio di gruppo `"<PB>-<LBgruppo>-<LBfiglio>"`. Usa sempre il `locator_id` completo.
-- Il logo è un `rect` immagine in basso al centro (top ≈ 1319, 328×100): bloccato in alcune pagine, non in altre. **Non toccarlo mai**, bloccato o no.
+- Il logo è un `rect` immagine (`mediaId` **MAHECMARWWA**) in basso al centro. Nei template sta a top 1319,34 (ddl, bonus, modello CTA) **oppure a top 1335,34 (tutte le pagine OGM)**: senza correzione il logo salta di 16 px tra una slide e l'altra. Non si sostituisce, non si ricolora, non si copre; l'**unico** intervento ammesso è riportarlo alla posizione standard (§8-bis).
 - La lettura **senza** transazione restituisce solo testo piatto non ordinato: per lavorare serve la transazione.
 
 ## 4. Transazione di modifica
@@ -146,6 +146,34 @@ Ogni pagina presa da un template porta con sé elementi del vecchio tema. Per og
 - **sfondo pagina di bonus p.2–5** (immagine `MAGIb1GOecI`): via API non si elimina; va coperto al 100% dalla nuova foto o da un fondo pieno a opacità 1. Elenca nella consegna le pagine dove resta coperto;
 - note del relatore: sostituite (§4).
 
+## 8-bis. Logo: una sola posizione su tutte le pagine (v3.2)
+
+**Posizione standard** (misurata sui caroselli pubblicati: in 19 su 25 il logo non si sposta mai, ed è a questa posizione; è anche quella del modello CTA e delle pagine ddl e bonus):
+
+| Proprietà | Valore |
+|---|---|
+| elemento | `rect` con immagine `mediaId` MAHECMARWWA |
+| left | **376** (375,9996) |
+| top | **1319,34** (1319,3445…) |
+| larghezza × altezza | **328 × 100,24** |
+| livello | in primo piano (niente lo copre) |
+
+Sul pubblicato le lettere "((ORA!))" occupano x 432–648 e y 1338–1400 (centro x 540, centro y 1369).
+
+**Passata logo, obbligatoria su tutte le pagine**: dopo aver finito i testi e le immagini di ogni pagina, e prima dei controlli del §9, per **ogni** pagina del carosello:
+1. trova nel `design_content` il `rect` con `mediaId` MAHECMARWWA (riconoscilo da questo, non dall'ID dell'elemento);
+2. se `top` non è 1319,34 o `left` non è 376 (tolleranza 0,5 px): `position_element(locator_id, top: 1319.34, left: 376)`;
+3. se la dimensione non è 328 × 100,24: `resize_element(locator_id, width: 328, height: 100.24)`;
+4. `layer_element(locator_id, position: "front")` se un'immagine o un velo inserito dopo lo copre.
+Si fa nella stessa chiamata `edit-design` della pagina, così non costa chiamate in più. Le pagine **OGM** vanno **sempre** corrette (da 1335,34 a 1319,34); ddl, bonus e modello CTA di norma sono già a posto, ma si controllano lo stesso.
+
+Casi particolari:
+- **pagina senza logo** (OGM p.10, foto inserita con `insert_fill` sopra tutto, logo eliminato per errore): non si consegna: via API non si copia un elemento da una pagina all'altra, quindi rifai la slide partendo da una pagina di template che ha il logo;
+- **logo bloccato** (`isLocked:true`, alcune pagine bonus): se è già a 1319,34 va bene; se non lo è e `position_element` fallisce, segnalalo nella consegna con il numero di pagina;
+- **logo diverso** (bonus p.6: 271×83, altra immagine): pagina da non usare;
+- il contenuto resta sopra y 1280 su tutte le pagine (la zona del logo inizia a 1319).
+- In modalità **campagna** il logo ORA! non c'è: vale la posizione dell'adesivo indicata nel kit, identica su tutte le pagine interne.
+
 ## 9. Commit, anteprime, export
 
 - **Controlli prima del commit** (sulle `textRegions` e sulle miniature di tutte le pagine):
@@ -153,7 +181,8 @@ Ogni pagina presa da un template porta con sé elementi del vecchio tema. Per og
   2. testo di ogni casella confrontato **carattere per carattere** con il piano (refusi nati in impaginazione);
   3. **layout effettivo** di ogni pagina scritto guardando le miniature: mai più di 3 uguali di fila (salvo `serie`);
   4. nessuna pagina presa da OGM p.7–p.11;
-  5. nessun segnaposto sulle slide salvo "Fonte: [da inserire]".
+  5. nessun segnaposto sulle slide salvo "Fonte: [da inserire]";
+  6. **logo**: su ogni pagina il `rect` MAHECMARWWA è a left 376, top 1319,34, 328 × 100,24 (§8-bis). Scrivi nella tabella dei controlli la posizione del logo pagina per pagina: deve essere identica.
 - L'anteprima per l'utente sono le **miniature** restituite da `read-design`/`edit-design` dentro la transazione: mostrale (o descrivile pagina per pagina) prima di chiedere il commit.
 - Dopo il commit: `export-design(design_id, format:{type:"png", pages:[1…N], width:1080})` → un URL per pagina (validi ~15 ore). Scarica con `canva_file.py scarica URL --out <cartella>/slide-01.png` se l'ambiente lo permette; altrimenti consegna il link Canva.
 - L'export legge solo la versione salvata: esporta **dopo** il commit.
@@ -185,6 +214,7 @@ Soluzioni: lavorare dall'app desktop / Claude Code sul computer dell'utente (ret
 
 - [ ] Template mai modificati; carosello e design di servizio in `FAHZ-Xyh_6Y`.
 - [ ] Nessuna pagina da OGM p.7–p.11; copertine alle pagine 1 e 2.
+- [ ] Logo a left 376, top 1319,34, 328 × 100,24 su **tutte** le pagine, in primo piano (§8-bis).
 - [ ] Ogni pagina riletta dopo l'unione; `add_text` solo per Fonte e nota a piè.
 - [ ] Controlli prima del commit (§9) fatti: niente segni Markdown, testo identico al piano, layout effettivo vario.
 - [ ] Caselle bicolore modificate con `find_and_replace_text`; giallo al posto giusto.

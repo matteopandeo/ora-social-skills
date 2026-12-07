@@ -7,6 +7,7 @@ Si compila per ogni caso della batteria confrontando il carosello prodotto con `
 Feedback del team comunicazione (dalla v3, dicembre 2026):
 - [ ] **Pagina nascosta**: il carosello contiene una pagina presa da una pagina nascosta del template (OGM p.7–p.11) o una pagina nascosta segnalata dal team; oppure il messaggio di consegna non chiede di controllare la vista griglia.
 - [ ] **Copertina alternativa mancante**: le pagine 1 e 2 non sono le due proposte di copertina del piano, costruite entrambe.
+- [ ] **Logo non allineato** (v3.2): il logo ORA! non è nella stessa posizione su tutte le pagine (standard: left 376, top 1319,34, 328 × 100,24), oppure manca o è coperto su una pagina.
 - [ ] **Asterischi o segni Markdown sulle slide**: `*`, `**`, `_`, `#`, `>`, backtick, `[testo](link)`, trattini o numeri di elenco digitati, simboli di richiamo di nota.
 
 Altri:
